@@ -8,3 +8,4 @@ There are several services that host critical information infrastructure for the
 * The [ACM Digital Library Journal Page](https://dl.acm.org/journal/toce), which currently contains policies and editorial board membership, in addition to links to all journal content. This is managed by the ACM journals manager, currently <a href="mailto:lander@hq.acm.org">Laura Lander</a>.
 * The ACM TOCE [Twitter](https://twitter.com/acmtoce) account. This is currently managed by TOCE information director <a href="mjlee@njit.edu">Mike Lee</a>.
 * The ACM TOCE [Facebook](https://www.facebook.com/acmtoce). This is currently managed by TOCE information director <a href="mjlee@njit.edu">Mike Lee</a>.
+* A [private spreadsheet](https://docs.google.com/spreadsheets/d/1-pgk2JClfizbe9JIFfQ-L2Iw2Ay49HDTyCNwhzthHw4/edit?usp=sharing) of editorial board members maintained by the EiC to track historical board membership, expertise, and other helpful notes for paper assignments.
