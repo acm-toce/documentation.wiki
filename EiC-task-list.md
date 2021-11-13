@@ -4,6 +4,8 @@ In addition to the weekly and monthly tasks of editing, the EiC has some annual 
 
 * **Process submissions**. New submissions on the first Friday of the month, all other submissions on a weekly basis, following [this process](https://github.com/acm-toce/documentation/wiki/How-submissions-are-handled).
 
+* **Recruit new associate editors**. Send thank you notes to board members whose terms are over, identify any gaps in editorial board expertise, and identify potential new board members to recruit.
+
 # February
 
 * **Process submissions**. New submissions on the first Friday of the month, all other submissions on a weekly basis, following [this process](https://github.com/acm-toce/documentation/wiki/How-submissions-are-handled).
