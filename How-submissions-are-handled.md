@@ -19,3 +19,7 @@ New submissions are processed as follows:
   * Review the paper's automatically generated plagiarism check to see if issues need further investigation. If there is an issue, the EiC will research the overlap and communicate with authors or ACM as necessary.
   * Review the submission's abstract to ensure that the paper is within scope of the journal charter. If it is out of scope, then the EiC returns without review, sending an email explaining the rationale.
   * Identify AE that have fewer than 2 active assignments and are not on leave, assigning one with sufficient expertise to review the paper's methods and novelty, and identify suitable reviewers for the work.
+
+AEs are allowed to submit to the journal. Since this creates an obvious conflict of interest, the EiC ensures that AEs are never assigned to edit their own submissions and that they have no visibility into the confidential review process.
+
+The Editor-in-Chief is also allowed to submit to the journal. Since this creates an obvious conflict of interest, these papers are handled  by the EiC selecting an AE to act as proxy EiC, who follows the new submission process above. The EiC has no visibility into the confidential review process.
