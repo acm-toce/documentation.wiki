@@ -1,3 +1,5 @@
+# Weekly handling of recommendations and questions
+
 Each Friday, the Editor-in-Chief (EiC) conducts editing activities. On a weekly basis, they will:
 
 * Review recommendations on papers in review from Associate Editors (AEs)
@@ -8,6 +10,8 @@ Each Friday, the Editor-in-Chief (EiC) conducts editing activities. On a weekly 
 * Identify any reviews or recommendations that are substantially late, and reach out to AEs if they need assistance in finding reviewers or drafting recommendations.
 
 On the first Friday of each month, the EiC will also review new submissions. This happens monthly for a few reasons: 1) it gives a deadline for authors to target, 2) it helps keep the editing workload more predictable for the EiC and Associate Editors (AEs), and 3) it sets a healthy pace for review assignment (which should take about 1 month), reviewing (which should take about 1 month), and recommendation (which should take less than a month). Overall, this pace creates a roughly 3-month cycle for a paper.
+
+# Monthly handling of submissions
 
 New submissions are processed by the EiC as follows:
 
@@ -23,9 +27,11 @@ New submissions are processed by the EiC as follows:
 After an AE is assigned and accepts, the process the paper as follows:
 
 * Review the content of the paper and choose from one of three actions:
-  1. *Desk reject*. The paper is deemed to have a poor chance of being favorably peer reviewed without substantial revision. If the authors want to resubmit it, they must do so in a new submission. To make this decision, an AE must invite a secondary AE from the editorial board a reviewer of the paper in Manuscript Central and setting the “# reviews needed to make decision" to “1”. In the invitation letter to the secondary AE, the primary AE should state that they are seeking a second opinion on the paper to decide whether it is suitable for peer review. The secondary AE should return their opinion, which can be brief, within three days. Taking into consideration the opinion of the secondary AE, the primary AE can choose either to (a) desk reject the paper by returning that decision to the EiC with a brief rationale, (b) “unsubmit” the paper by returning that decision to the EiC with a list of specific, clearly stated recommendations, or (c) send the paper out for peer review (rare, but possible).
-  2. *Unsubmit*. The paper is deemed to have the potential to be favorably peer reviewed, but there are obvious changes that should be made before the paper can be sent out for peer review. (Note that authors receive only one chance to resubmit a paper that has been unsubmitted.) The AE sets the “# reviews needed to make a decision” to “0” in Manuscript Central and include in their decision letter a set of specific, clearly stated recommendations that authors must address if they choose to resubmit. Primary AEs are expected to return this type of decision to the EiC within one week.
-  3. *Peer review*. The paper is deemed to be ready for peer review as is. They will assign at least three suitable reviewers and make a recommendation to the EiC after receiving reviews.
+  1. *Desk reject*. If the AE deems the paper having a poor chance of being favorably peer reviewed without substantial revision, they may attempt to desk reject it as follows. First, they must invite a secondary AE from the editorial board a reviewer of the paper in Manuscript Central and setting the “# reviews needed to make decision" to “1”. In the invitation letter to the secondary AE, the primary AE should state that they are seeking a second opinion on the paper to decide whether it is suitable for peer review. The secondary AE should return their opinion within one week. Taking into consideration the opinion of the secondary AE, the primary AE can choose either to (a) desk reject the paper by returning that decision to the EiC with a brief rationale, (b) “unsubmit” the paper by returning that decision to the EiC with a list of specific, clearly stated recommendations, or (c) send the paper out for peer review. This desk reject process should take no more than **2 weeks**.
+  2. *Unsubmit*. The paper is deemed to have the potential to be favorably peer reviewed, but there are obvious changes that should be made before the paper can be sent out for peer review. (Note that authors receive only one chance to resubmit a paper that has been unsubmitted.) The AE sets the “# reviews needed to make a decision” to “0” in Manuscript Central and include in their decision letter a set of specific, clearly stated recommendations that authors must address if they choose to resubmit. Primary AEs are expected to return this type of decision to the EiC within *one week*.
+  3. *Peer review*. The paper is deemed to be ready for peer review as is. They will assign at least three suitable reviewers and make a recommendation to the EiC after receiving reviews. Assigning reviewers should take no more than 2 weeks, and reviews should ideally be returned within 4 weeks of assignment. Overall, AEs should submit a recommendation to the EiC in no more than 2 months.
+
+# Conflicts of interest
 
 AEs are allowed to submit to the journal. Since this creates an obvious conflict of interest, the EiC ensures that AEs are never assigned to edit their own submissions and that they have no visibility into the confidential review process.
 
