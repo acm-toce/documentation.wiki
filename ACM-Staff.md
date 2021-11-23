@@ -1,8 +1,8 @@
 The journal and its EiC are supported by the ACM Publications Department staff, including:
 
-* Journals Manager (currently [Laura Lander](mailto:lander@hq.acm.org))
-* Senior Associate Editor (currently Allison DeVille)
-* Associate Editor (currently Stacey Schick)
+* Journals Manager (currently [Laura Lander](mailto:lander@hq.acm.org)), oversees all ACM journals, keeps workflows consistent, offers ACM supports in consultation with the EiC, including journal promotion.
+* Senior Associate Editor (currently Allison DeVille). Supports Journals Manager.
+* Associate Editor (currently Stacey Schick). Supports Journals Manager.
 * Journal Production Manager (currently Chris Miller of Aptara)
 * Journal Administrator (currently Gita Delsing), who manages Manuscript Central and ensures that issues get sent to production.
 * Information Director (currently Starratt Sheetz), who manages the [ACM TOCE website](http://toce.acm.org).
