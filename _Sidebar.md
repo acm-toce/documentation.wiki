@@ -1,5 +1,5 @@
 Authors
-* [How the board handles submissions](https://github.com/acm-toce/documentation/wiki/How-the-board-handles-submissions)
+* [How are submissions reviewed?](https://github.com/acm-toce/documentation/wiki/How-are-submissions-reviewed%3F)
 
 Reviewers
 * [How do I become an Associate Editor?](https://github.com/acm-toce/documentation/wiki/How-do-I-become-an-Associate-Editor%3F)
