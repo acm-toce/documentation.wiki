@@ -1,5 +1,3 @@
-# ACM TOCE Infrastructure
-
 There are several services that host critical information infrastructure for the journal. These include:
 
 * The [acm-toce](https://github.com/acm-toce) GitHub organization, which hosts this repository.
