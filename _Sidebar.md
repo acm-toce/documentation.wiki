@@ -2,6 +2,7 @@ Authors
 * [How are submissions reviewed?](https://github.com/acm-toce/documentation/wiki/How-are-submissions-reviewed%3F)
 
 Reviewers
+* [How should I review?](https://github.com/acm-toce/documentation/wiki/How-should-I-review-a-submission%3F)
 * [How do I become an Associate Editor?](https://github.com/acm-toce/documentation/wiki/How-do-I-become-an-Associate-Editor%3F)
 * [How do special issues work?](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
