@@ -1,3 +1,5 @@
+The EiC is actively developing a communication model for the journal using email and other social media platforms. Stay tuned for details.
+
 The journal currently recruits an AE to also act as an Information Director, whose responsibilities are:
 
 * Making requested changes to the TOCE website
