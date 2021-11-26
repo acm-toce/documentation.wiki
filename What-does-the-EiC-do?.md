@@ -1,4 +1,4 @@
-In addition to the weekly and monthly tasks of editing, the EiC has some annual duties to attend to.
+The EiC's primary duty is to oversee how submissions are reviewed and what gets published. But there are several other duties they have related to this. Here's a calendar of their work:
 
 # January
 
