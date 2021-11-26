@@ -6,7 +6,7 @@ Reviewers
 * [How do I become an Associate Editor?](https://github.com/acm-toce/documentation/wiki/How-do-I-become-an-Associate-Editor%3F)
 * [How do special issues work?](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
-How the Journal Works
+About the journal
 * [What does the Editor-in-Chief do?](https://github.com/acm-toce/documentation/wiki/What-does-the-EiC-do%3F)
 * [How does the journal manage change?](https://github.com/acm-toce/documentation/wiki/How-does-the-journal-manage-change%3F)
 * [What infrastructure does the journal use?](https://github.com/acm-toce/documentation/wiki/What-infrastructure-does-the-journal-use%3F)
