@@ -1,17 +1,14 @@
-# Weekly handling of recommendations and questions
-
 Each Friday, the Editor-in-Chief (EiC) conducts editing activities. On a weekly basis, they will:
 
+* Identify any recommendations that are substantially late, and reach out to AEs if they need assistance in finding reviewers or drafting recommendations.
+* Identify any reviews that are substantially late, and reach out to AEs if they need assistance in finding reviewers.
 * Review recommendations on papers in review from Associate Editors (AEs)
   * Review the email drafted by the AE.
   * Review the reviews obtained by the AE.
   * Communicate with the AE via Manuscript Central if their recommendation or the reviews are out of compliance with the journal's reviewing guidelines or there are other concerns.
   * Once the AE's draft email is final, correct any typos and send the decision to the corresponding authors.
-* Identify any reviews or recommendations that are substantially late, and reach out to AEs if they need assistance in finding reviewers or drafting recommendations.
 
 On the first Friday of each month, the EiC will also review new submissions. This happens monthly for a few reasons: 1) it gives a deadline for authors to target, 2) it helps keep the editing workload more predictable for the EiC and Associate Editors (AEs), and 3) it sets a healthy pace for review assignment (which should take about 1 month), reviewing (which should take about 1 month), and recommendation (which should take less than a month). Overall, this pace creates a roughly 3-month cycle for a paper.
-
-# Monthly handling of submissions
 
 New submissions are processed by the EiC as follows:
 
