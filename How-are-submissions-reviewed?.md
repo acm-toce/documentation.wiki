@@ -15,7 +15,8 @@ On the first Friday of each month, the EiC will also review new submissions. Thi
 
 New submissions are processed by the EiC as follows:
 
-* The EiC vsisit [ACM TOCE Manuscript Central](https://mc.manuscriptcentral.com/toce), logs in, and visits the EiC-Admin tab, which provides a view of all submissions for which the EiC does not have a conflict of interest.
+* All submissions are first reviewed by the journal admin for formatting and anonymity requirements. If they find problems with these, the submission will be "unsubmitted." Authors have a week to resubmit a properly formatted and anonymized submission, otherwise they will have to wait for a future submission deadline.
+* After submissions are reviewed by the admin, the EiC visits [ACM TOCE Manuscript Central](https://mc.manuscriptcentral.com/toce), logs in, and visits the EiC-Admin tab, which provides a view of all submissions for which the EiC does not have a conflict of interest.
 * For each paper that is waiting AE assignment in the "Awaiting Checklist Completion" status, they:
   * Review the documents to ensure that the paper is complete. If documents are missing, then the EiC returns without review, sending an email explaining what was missing.
   * Review the paper's cover letter and history of submission to gather any context about the submission.
