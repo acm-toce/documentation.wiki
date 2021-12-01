@@ -1,8 +1,9 @@
 Each Friday, the Editor-in-Chief (EiC) conducts editing activities. On a weekly basis, they will:
 
-* Identify any recommendations that are substantially late, and reach out to AEs if they need assistance in finding reviewers or drafting recommendations.
-* Identify any reviews that are substantially late, and reach out to AEs if they need assistance in finding reviewers.
-* Review recommendations on papers in review from Associate Editors (AEs)
+* Identify any "Awaiting AE Preliminary Decision" recommendations that are substantially late, and reach out to AEs if they need assistance drafting recommendations.
+* Identify any "Awaiting Referee Assignment" papers that are substantially late and reach out to AEs to see if they need help finding reviewers.
+* Identify any "Overdue Reviewer Response", "Overdue Referee Invitation", or "Awaiting Referee Selection" papers that are substantially late, and reach out to AEs if they need assistance in getting reviewers to review.
+* Review any "Awaiting Decision Approval" recommendations from Associate Editors (AEs)
   * Review the email drafted by the AE.
   * Review the reviews obtained by the AE.
   * Communicate with the AE via Manuscript Central if their recommendation or the reviews are out of compliance with the journal's reviewing guidelines or there are other concerns.
