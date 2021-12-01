@@ -3,7 +3,6 @@ Each Friday, the Editor-in-Chief (EiC) conducts editing activities on the [ACM T
 On a weekly basis, they will:
 
 * Identify any "Awaiting AE Preliminary Decision" recommendations that are substantially late, and reach out to AEs if they need assistance drafting recommendations.
-* Identify any "Awaiting Referee Assignment" papers that are substantially late and reach out to AEs to see if they need help finding reviewers.
 * Identify any "Overdue Reviewer Response", "Overdue Referee Invitation", or "Awaiting Referee Selection" papers that are substantially late, and reach out to AEs if they need assistance in getting reviewers to review.
 * Review any "Awaiting Decision Approval" recommendations from Associate Editors (AEs)
   * Review the email drafted by the AE.
