@@ -2,5 +2,6 @@ Welcome to ACM TOCE documentation! Here you'll find everything you need to contr
 
 Do you have a question for the editor?
 
-* Mention or direct message [@acmtoce](http://twitter.com/acmtoce) on Twitter
+* Tweet at [@acmtoce](http://twitter.com/acmtoce) on Twitter. (Making your question public will help others! And they're probably wondering the same thing).
+* Direct message [@acmtoce](http://twitter.com/acmtoce) on Twitter. (It's okay, some questions are private).
 * Email the [current Editor-in-Chief](https://dl.acm.org/journal/toce/editorial-board).
