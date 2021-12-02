@@ -1,9 +1,9 @@
 The EiC's primary duty is to oversee how submissions are reviewed and what gets published. This includes:
 
 * [Handling submissions](https://github.com/acm-toce/documentation/wiki/How-are-submissions-reviewed%3F)
-* Inviting and training new Associate Editors (AEs)
-* Communicating regularly with AEs, reviewers, and authors, as necessary
-* Soliciting proposals for special issues
+* [Inviting and training new Associate Editors](https://github.com/acm-toce/documentation/wiki/How-do-I-become-an-Associate-Editor%3F) (AEs)
+* Communicating regularly with AEs about [journal changes](https://github.com/acm-toce/documentation/wiki/How-does-the-journal-manage-change%3F)
+* Soliciting proposals for [special issues](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
 But there are several other duties they have related to this. Here's a calendar of their work:
 
