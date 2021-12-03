@@ -16,12 +16,10 @@ New submissions are processed by the EiC as follows:
 
 * All submissions are first reviewed by the journal admin for formatting and anonymity requirements. If they find problems with these, the submission will be "unsubmitted." Authors have a week to resubmit a properly formatted and anonymized submission, otherwise they will have to wait for a future submission deadline.
 * After submissions are reviewed by the admin, the EiC will:
-  * Review the documents to ensure that the paper is complete. If documents are missing, then the EiC returns without review, sending an email explaining what was missing.
-  * Review the paper's cover letter and history of submission to gather any context about the submission.
-  * Review the paper's PDF to ensure it complies with the journal's style template.
-  * Review the paper's automatically generated plagiarism check to see if issues need further investigation. If there is an issue, the EiC will research the overlap and communicate with authors or ACM as necessary.
   * Review the submission's abstract to ensure that the paper is within scope of the journal charter. If it is out of scope, then the EiC returns without review, sending an email explaining the rationale.
-  * Identify AE that have fewer than 2 active assignments and are not on leave, assigning one with sufficient expertise to review the paper's methods and novelty, and identify suitable reviewers for the work.
+  * Review the paper's cover letter and history of submission to gather any context about the submission.
+  * Review the paper's automatically generated plagiarism check to see if issues need further investigation. If there is an issue, the EiC will research the overlap and communicate with authors or ACM as necessary.
+  * Identify an AE that do not have active assignments, assigning one with sufficient expertise to review the paper's methods and novelty, and identify suitable reviewers for the work.
 
 After an AE is assigned and accepts, the process the paper as follows:
 
