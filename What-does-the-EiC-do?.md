@@ -5,7 +5,7 @@ The EiC's primary duty is to oversee how submissions are reviewed and what gets 
 * Communicating regularly with AEs about [journal changes](https://github.com/acm-toce/documentation/wiki/How-does-the-journal-manage-change%3F)
 * Soliciting proposals for [special issues](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
-But there are several other duties they have related to this. Here's a calendar of their work:
+But there are several other duties they have related to this. Here's a calendar of their ad-hoc work each year:
 
 # January
 
