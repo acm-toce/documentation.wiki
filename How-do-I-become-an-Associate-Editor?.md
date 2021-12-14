@@ -1,3 +1,3 @@
 There is not currently a process for recruiting or onboarding new Associate Editors, but Amy intends to create one, and it will be documented here. For now, email Amy if you're interested.
 
-Before Amy can approve, she must have the ACM Journals Manager run your name through the [ACM Violations database](https://www.acm.org/publications/policies/publications-violation), to ensure you're eligible to serve.
+Before Amy can approve, she must have the [ACM Journals Manager](https://github.com/acm-toce/documentation/wiki/Who-at-ACM-supports-the-journal%3F) run your name through the [ACM Violations database](https://www.acm.org/publications/policies/publications-violation), to ensure you're eligible to serve.
