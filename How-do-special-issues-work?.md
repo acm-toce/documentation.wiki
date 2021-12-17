@@ -1,3 +1,15 @@
-There is currently no predefined process for special issues of the journal, aside from a norm for structuring them: guest editors act as the EiC and AE for submissions and review, and the EiC approves final paper acceptance decisions and reviews guest editor introductions. We expect to make a more formal special issue process in the future. 
+Special issues are a way that TOCE brings attention to new research areas and topics. All special issues for the journals are guest edited by one or more editors other than the Editor-in-Chief (EiC), but all articles still go through a normal review process, and are ultimately approved by the EiC.
 
-For now, if you're interested, write the EiC with ideas. Please ensure that your proposal somehow connects with the teaching and/or learning of computing. Proposals about using computers for learning in general or about educational technologies for non-computing disciplines are out of scope.
+Are you interested in proposing a special issue? 
+
+* First, verify that your topic is in the [journal's scope](https://dl.acm.org/journal/toce/scope). The EiC receives many proposals that concern applications of computing technology to learning and teaching, but not in any way that concerns the teaching and learning of computing.
+* If your topic is in scope, write the EiC with a short <1 page proposal describing 1) the focus of the proposed special, 2) other proposed content for the special issue beyond research articles, 3) an overview of your proposed research process, 4) the timeline for key milestones of your review process, and 5) your qualifications for guest editing the special issue.
+* The EiC will consider your proposal, including its relevance to the journal scope, the broader computing education research community, and the journal's capacity for overseeing special issues during the prpoosed timeline.
+
+If your proposal is approved:
+
+1. ACM staff will set up an account in Manuscript Central for processing the special issue submissions
+2. Finalize your call-for-papers, which will be posted on the ACM TOCE website. Guest editors are responsible for circulating it, though the journal will also help.
+3. After your deadline, run your review process through Manuscript Central, recruiting reviewers and making recommendations to the EiC. Many special issues rely on the authors of submissions to review to ensure reviewing capacity.
+4. Work with the EiC and ACM staff to finalize your special issue for publication.
+5. Work with the EiC to share and publicize your special issue.
