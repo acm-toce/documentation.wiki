@@ -1,10 +1,12 @@
 Authors
 * [How are submissions reviewed?](https://github.com/acm-toce/documentation/wiki/How-are-submissions-reviewed%3F)
+* [How do special issues work?](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
 Reviewers
 * [How should I review?](https://github.com/acm-toce/documentation/wiki/How-should-I-review-a-submission%3F)
+
+Associate Editors
 * [How do I become an Associate Editor?](https://github.com/acm-toce/documentation/wiki/How-do-I-become-an-Associate-Editor%3F)
-* [How do special issues work?](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
 About the journal
 * [What does the Editor-in-Chief do?](https://github.com/acm-toce/documentation/wiki/What-does-the-EiC-do%3F)
