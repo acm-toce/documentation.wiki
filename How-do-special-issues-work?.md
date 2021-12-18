@@ -13,3 +13,5 @@ If your proposal is approved:
 3. After your deadline, run your review process through Manuscript Central, recruiting reviewers and making recommendations to the EiC. Many special issues rely on the authors of submissions to review to ensure reviewing capacity.
 4. Work with the EiC and ACM staff to finalize your special issue for publication, including any introductions or other items for inclusion in the issue. The EiC will review and approve this.
 5. Work with the EiC to share and publicize your special issue.
+
+This whole process can take up to a year.
