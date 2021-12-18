@@ -4,7 +4,7 @@ An ACM TOCE Associate Editor (AE) has three responsibilities:
 2. Contributing to new and revised journal policy
 3. Helping attract submission and dissemination the journal's published work
 
-Most of the role's effort goes to #1, but #2 and #3 can be quite important to the broader mission of the journal. Below we discuss how to do each well, in detail.
+Most of the role's effort goes to #1, but #2 and #3 can be quite important to the broader mission of the journal. Below we discuss how to do each well.
 
 # Editing submissions
 
@@ -134,3 +134,19 @@ Use Manuscript Central to enter your meta-review and recommendation. You'll crea
 ## Handling revisions
 
 If the authors decide to make revisions, they submit a revised manuscript along with a detailed cover letter that summarizes changes and responds to the points raised in the reviews and meta-review. Read the cover letter, review the summary of changes, and repeat the process above again, defaulting to the original AE and reviewers, until either the author does not return with a satisfactory revision or the paper is accepted. If you need to recruit a new reviewer, return to your ranked list of potential reviewers for ideas.
+
+## Managing information
+
+Throughout all of the processes above, one key question is where to store all of writing and communication you generate. It's tempting to just write reviewers directly and circumvent Manuscript Central, for example, or to store your ranked lists of potential reviewers in local file somewhere.
+
+In general, don't. Try to keep everything in Manuscript Central, as clunky as it is. There are a few reasons for this:
+
+* If you become unable to complete your AE duties, someone else will need to pick up the work (another AE or the EiC), and will need to build off of all of your work
+* If correspond with reviewers outside of Manuscript Central, the EiC has no record of this, and might send concerned emails about late reviews or unassigned reviewers
+* In the rare chance that there is a publication ethics concern that escalates to ACM, it's important to have an audit trail of everything in the system for review.
+
+The best practice is therefore:
+
+* Store your potential reviewers in the _Referee List_ for a paper
+* Always send emails via Manuscript Central
+* Use Manuscript Central's notes feature to keep notes about a submission
