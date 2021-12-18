@@ -3,7 +3,7 @@ Special issues are a way that TOCE brings attention to new research areas and to
 Are you interested in proposing a special issue? 
 
 * First, verify that your topic is in the [journal's scope](https://dl.acm.org/journal/toce/scope). The EiC receives many proposals that concern applications of computing technology to learning and teaching, but not in any way that concerns the teaching and learning of computing.
-* If your topic is in scope, write the EiC with a short <1 page proposal describing 1) the focus of the proposed special, 2) other proposed content for the special issue beyond research articles, 3) an overview of your proposed research process, 4) the timeline for key milestones of your review process, and 5) your qualifications for guest editing the special issue.
+* If your topic is in scope, write the EiC with a short <1 page proposal describing 1) the focus of the proposed special, 2) other proposed content for the special issue beyond research articles, 3) an overview of your proposed research process, 4) the timeline for key milestones of your review process, and 5) your qualifications for guest editing the special issue. For guidance, refer to this [exemplary proposal](https://github.com/acm-toce/documentation/raw/main/Examples/Theory%20Special%20Issue.docx) by Josh Tenenburg and Lauri Malmi.
 * The EiC will consider your proposal, including its relevance to the journal scope, the broader computing education research community, and the journal's capacity for overseeing special issues during the prpoosed timeline.
 
 If your proposal is approved:
