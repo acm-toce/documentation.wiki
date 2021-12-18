@@ -22,7 +22,21 @@ Each of these contains some important steps.
 
 ## Step 1. Read the paper
 
-When you first receive an assignment from the EiC, log in to Manuscript Central, where you should see your assignment under the "Awaiting Referee Selection" filter. Find the *View Submission* link under the paper title to see the submission's PDF.
+When you first receive an assignment from the EiC, log in to Manuscript Central:
+
+<img alt="The Manuscript Central login page" src="https://github.com/acm-toce/documentation/raw/main/Images/mc-login.png" width="75%" />
+
+Click the Associate Editor Center link:
+
+<img alt="A screenshot of the Manuscript Central Manage menu." src="https://github.com/acm-toce/documentation/raw/main/Images/mc-ae-center.png" width="640" />
+
+Look for the "Awaiting Referee Selection" link in the Associate Editor list:
+
+<img alt="A screenshot of the Associate Editor list" src="https://github.com/acm-toce/documentation/raw/main/Images/mc-ae-list.png" width="640" />
+
+Find the *View Submission* link under the paper title to see the submission's PDF:
+
+<img alt="A screenshot of a Manuscript Central view submission link" src="https://github.com/acm-toce/documentation/raw/main/Images/mc-view-submission.png" width="200px" />
 
 You want to first verify a few things:
 
@@ -36,7 +50,7 @@ You want to first verify a few things:
 
 Assuming you're eligible, available, and sufficiently expert, you'll next make one of three decisions.
 
-The first possible decision is *Desk Reject*. There are several justifications for desk rejecting a paper at this stage. They include:
+The first possible decision is **Desk Reject**. There are several justifications for desk rejecting a paper at this stage. They include:
 
 * The paper seems out of scope. (The EiC checks this, but may have overlooked a scoping issue).
 * The paper is incomplete.
@@ -44,23 +58,37 @@ The first possible decision is *Desk Reject*. There are several justifications f
 * The paper does not appear to be research.
 * The paper appears to have a plagiarism issue within the scope of [ACM plagiarism policy](https://www.acm.org/publications/policies/plagiarism-overview); Manuscript Central provides a report of potential plagiarism that might help detect some issues.
 
-If you choose to desk reject, you'll need to *triangulate* this decision with a second AE of your choice (review the [editorial board](https://dl.acm.org/journal/toce/editorial-board) for a list). Use Manuscript Central to find the secondary AE and assign them as a reviewer, then set the “_# reviews needed to make decision_" to “1”. Press the invite button to invite the second AE and modify the invitation letter to state that you are seeking a second opinion on the paper to decide whether it is suitable for peer review. Request that the opinion be returned within 14 days. When you receive the secondary AE's opinion, you can choose either to (a) desk reject the paper by returning the "Reject without Review" decision to the EiC with a brief rationale, (b) “unsubmit” the paper (see below), or (c) send the paper out for peer review by assigning reviewers (see below).
+If you choose to desk reject, you'll need to triangulate this decision with a second AE of your choice (review the [editorial board](https://dl.acm.org/journal/toce/editorial-board) for a list). Use Manuscript Central's person search to find the secondary AE (email is the most reliable query):
 
-If a paper doesn't justify desk reject, you might also consider recommending *Unsubmit*. This applies to papers that should not be desk rejected, but that have obvious changes that should be made before the paper can be sent out for peer review. Reasons to unsubmit a paper include:
+<img alt="A screenshot of the referee search form." src="https://github.com/acm-toce/documentation/raw/main/Images/mc-person-search.png" />
+
+Once you've found them, assign them as a reviewer by clicking the checkbox next to their result and pressing the _add_ button:
+
+<img alt="A screenshot of a referee search result" src="https://github.com/acm-toce/documentation/raw/main/Images/mc-add-referee.png" width="75%" />
+
+Set the “_# reviews needed to make decision_" to “1”:
+
+<img alt="A screenshot of the reviews required control." src="https://github.com/acm-toce/documentation/raw/main/Images/mc-reviews-required.png" width="200px" />
+
+Find the referee list at the top of the page and press the _invite_ button to invite the second AE. A popup window will appear with a draft email; modify it to state that you are seeking a second opinion on the paper to decide whether it is suitable for peer review. Request that the opinion be returned within **14 days**. When you receive the secondary AE's opinion, you can choose either to (a) desk reject the paper by returning the "Reject without Review" decision to the EiC with a brief rationale, (b) “unsubmit” the paper (see below), or (c) send the paper out for peer review by assigning reviewers (see below).
+
+If a paper doesn't justify desk reject, you might also consider recommending **Unsubmit**. This applies to papers that should not be desk rejected, but that have obvious changes that should be made before the paper can be sent out for peer review. Reasons to unsubmit a paper include:
 
   * Unjustified length
   * Obvious missing citations of seminal work
   * An anonymization issue that was overlooked
 
-You can "Unsubmit" the paper through the Manuscript Files tab. When you choose this option, you will be presented with a template letter to the authors. Modify the letter to include a list of specific, clearly stated recommendations that need to be addressed if the authors choose to resubmit. You are expected to return this decision type to authors within **one week**.
+You can unsubmit the paper through the Manuscript Files tab. When you choose this option, you will be presented with a template letter to the authors. Modify the letter to include a list of specific, clearly stated recommendations that need to be addressed if the authors choose to resubmit. You are expected to return this decision type to authors within **one week**.
 
 If neither of the above are appropriate, then you'll start a peer review process.
 
 ## Step 3. Invite reviewers
 
-If you've decided to review a paper, your first job is to solicit **three high quality reviews** that offer expert opinions on the work and do not have a conflict of interest with the author. Ideally, all three reviewers would be world experts on the topic, though this is rarely possible.
+If you've decided to review a paper, your first job is to solicit **three high quality reviews** within **1 month** of submission. The goal is to find reviewers that can offer expert opinions on the work and do not have a conflict of interest with the author. Ideally, all three reviewers would be world experts on the topic (though this is frequently not possible).
 
-To begin, start by making a list of at least 6 potential reviewers, ideally more, as some might be conflicts and some might decline. You can identify reviewers in many ways:
+To begin, start by making a list of at least 6 potential reviewers, ideally more, as some might be conflicts and some might decline. Construct your list entirely in Manuscript Central so that if someone else needs to take over your work, they have access to the research you've done to find potential reviewers.
+
+You can identify reviewers in many ways:
 
 * Your own network
 * Suggested reviewers from the authors, which might be available in Manuscript Central
@@ -81,14 +109,14 @@ Rank the list by expertise, and then assign the top three on your list in Manusc
 * Once you've found them, you add them to the "Referee List"
 * Once added to the list, you must press the "Invite" button, which will create a popup and a draft email. Revise the email, personalizing it if you know the reviewer, and send when you're ready.
 
+**Send all email through Manuscript Central**. This ensures that if anyone needs to manage the paper other than you, they have a record of communication with reviewers that they can refer to before writing them again.
+
 After sending out three invitations, your task is done until you hear back from reviewers.
 
 * _If someone declines_, invite the next person on your ranked list as soon as your are able. Ask for suggestions you are out of people on your list.
 * _If someone accepts_, thank them and say that you're looking forward to their review.
 * _If someone asks for more time_, it is okay to grant it. It's more important that we get reviews on a timeline compatible with reviewers' lives than that we get it after a precise time period.
 * _If someone does not reply within a week_, reach out again and see if you can get an answer either way.
-
-The goal is to secure three reviewers within a month of submission. 
 
 If you run out of potential reviewers, and everyone is declining, there are a few options: 
 
@@ -99,7 +127,7 @@ If you run out of potential reviewers, and everyone is declining, there are a fe
 
 ## Step 4. Remind reviewers
 
-Ideally, reviewers would return reviews within 30 days. This allows the journal to make a recommendation within about 2 months of submission. However, this frequently does not happen. Manuscript Central will send out some automated reminders to reviewers, but if a reviewer is more than 2 weeks late, write them through Manuscript Central and see if they need an extension. It is okay to negotiate a new date; you can use the "Grant extension" link in Manuscript Central to note this.
+Ideally, reviewers would return reviews within 30 days. This allows the journal to make a recommendation within about 2 months of submission. However, this frequently does not happen. Manuscript Central will send out some automated reminders to reviewers, but if a reviewer is more than 2 weeks late, write them through Manuscript Central and see if they need an extension. It is okay to negotiate a new date; you can use the _Grant an Extension_ link in the _Referee List_, so that Manuscript Central sends reminders at the appropriate time.
 
 If they do reply or submit a review within a month of when they first agreed, consider inviting another reviewer from your list, assuming that they will not ultimately submit a review. If a substantial amount of time has passed and an AE has received two thoughtful reviews, it is acceptable to make a recommendation based on only those two reviews, provided that the two reviews are in good agreement. 
 
@@ -138,22 +166,6 @@ Use Manuscript Central to enter your meta-review and recommendation. You'll crea
 ## Step 7. Handle revisions
 
 If the authors decide to make revisions, they submit a revised manuscript along with a detailed cover letter that summarizes changes and responds to the points raised in the reviews and meta-review. Read the cover letter, review the summary of changes, and repeat the process above again, defaulting to the original AE and reviewers, until either the author does not return with a satisfactory revision or the paper is accepted. If you need to recruit a new reviewer, return to your ranked list of potential reviewers for ideas.
-
-## Manage information
-
-Throughout all of the processes above, one key question is where to store all of writing and communication you generate. It's tempting to just write reviewers directly and circumvent Manuscript Central, for example, or to store your ranked lists of potential reviewers in local file somewhere.
-
-In general, don't. Try to keep everything in Manuscript Central, as clunky as it is. There are a few reasons for this:
-
-* If you become unable to complete your AE duties, someone else will need to pick up the work (another AE or the EiC), and will need to build off of all of your work
-* If correspond with reviewers outside of Manuscript Central, the EiC has no record of this, and might send concerned emails about late reviews or unassigned reviewers
-* In the rare chance that there is a publication ethics concern that escalates to ACM, it's important to have an audit trail of everything in the system for review.
-
-The best practice is therefore:
-
-* Store your potential reviewers in the _Referee List_ for a paper
-* Always send emails via Manuscript Central
-* Use Manuscript Central's notes feature to keep notes about a submission
 
 # Contributing to journal policy
 
