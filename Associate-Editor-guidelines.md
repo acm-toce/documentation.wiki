@@ -8,7 +8,7 @@ Most of the role's effort goes to #1, but #2 and #3 can be quite important to th
 
 # Editing submissions
 
-This is the core job of an AE. It generally involves three activities:
+This is the core job of an AE. It generally involves the following steps:
 
 1. Reading the paper
 2. Deciding whether to review
