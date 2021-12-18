@@ -101,25 +101,23 @@ If they do reply or submit a review within a month of when they first agreed, co
 
 ## Verify reviews
 
-It is important that reviewers use the latest review form, last updated in January of 2016. As of July, 2016, this form is directly integrated into the Manuscript Central System. This means that reviewers will have to use the form to complete their reviews. 
+When a review arrives, check it for a few things:
 
-There are three primary reasons reviewers need to use our form. One is because the form tends to prompt more helpful and comprehensive reviews. Second, the review form is linked to the journal's review criteria, so it helps authors to see that they need to write their papers to the published criteria. Third, the form makes it is easier for the AE and the EiC to understand the reviewer's rationale.
+* Ensure it uses the review form integrated into the Manuscript Central System. If reviewers ignored certain criteria, write them back and ask them to complete the review.
+* Ensure it complies with our (forthcoming) reviewer guidelines. There are a number of ways it might.
+* Ensure it is sufficiently clear that authors who are non-native English speakers will understand it.
+* Ensure it is free of major spelling and grammar errors.
 
-To provide some history, here is what Josh Tenenberg and Robert McCartney wrote about the review criteria in their first editorial for JERIC as EiCs.
-
-Our review criteria were developed from those in the Journal of Engineering Education, Computer Science Education, and the International Computing Education Research Conference. Common among these is that scholarship must address a question or issue of significance, that it is linked to previous relevant research, that the methods of investigation are appropriate to the problem studied, that the results are important, and that the reporting of the research is honest and careful. Additional and distinct scholarly characteristics of a journal on computing education are that the articles have a broad appeal to computing instructors and curriculum designers, provide sufficient details for these educational practitioners to replicate the approaches taken, and establish a clear connection to student learning that occurs in the use of whatever educational approach is described.
-These criteria reflect a scholarly approach to teaching and learning within the disciplines. Adhering to this standard (or one like it) is one of the key things that distinguishes TOCE papers from those of other conferences and journals.
-
-It is not necessary for every paper to satisfy all criteria. However, there should be a good reason if some criteria is weak or overlooked; there should be significant strengths elsewhere.
-
+Don't hesitate to write reviewers back and ask for revisions. It is important that authors see ACM TOCE as a source of highly insightful, constructive, and fair critique.
 
 ## Recommend
 
 Once you receive all three reviews, within 1 week, re-read the paper and the reviews and write a meta-review, along with a recommendation to the EiC for publication. Your meta-review should include:
 
-* A summary of the reviews, including both strengths and weaknesses of the submission
-* Your own opinion of the submission, if you have sufficient expertise to weigh in
-* A recommendation to the EiC and rationale for the recommendation, linked to the reviews and your opinion.
+* A summary of the reviews, including both strengths and weaknesses of the submission against the evaluation criteria.
+* Your own opinion of the submission relative to the evaluation criteria, if you have sufficient expertise to weigh in.
+* If you are recommending revisions, a clear enumeration of the revisions you believe are necessary to make the work acceptable.
+* A recommendation to the EiC and rationale for the recommendation, linked to the reviews and your opinion. It is not necessary for every paper to satisfy all criteria. However, there should be a good reason if some criteria is weak or overlooked; there should be significant strengths elsewhere.
 
 Possible recommendations include:
 
@@ -135,49 +133,4 @@ Use Manuscript Central to enter your meta-review and recommendation. You'll crea
 
 ## Handling revisions
 
-If the authors decide to make revisions, they submit a revised manuscript along with a detailed cover letter that summarizes changes and responds to the points raised in the reviews and meta-review. The cycle continues, defaulting to the original AE and reviewers, until either the author does not return with a satisfactory revision or the paper is accepted.
-
-Do your best to recruit the original reviewers; generally most will say yes. If you need to recruit a new reviewer, return to your ranked list of potential reviewers for ideas.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-The reviewers recommendations
-
-Although TOCE's review criteria are explicit, everyone will interpret them through their existing conceptual framework. Because we do not have the kind of common ground in our knowledge, experience, and practice in computing education as we do in disciplinary aspects of computing (such as theory, databases, and programming languages), all of us will need to make much more of our reasoning explicit than we might if serving similar roles for one of the mainstream 3 disciplinary journals. Reviewers thus need to make comments that are thorough (they adequately cover all aspects of the paper), specific (they provide concrete, actionable recommendations that authors can carry out and reviewers can check), and justified (there is a reasoned rationale). They also need to provide concrete suggestions for improvement. These reviews form the basis for the AE’s meta-review, and are also seen by the EiC and the authors.
-
-You may sometimes receive reviews that are perfunctory and provide little basis for making a recommendation. In these cases, consider one or both of the following. First, ask the reviewers for a more thorough review, explaining to them the importance of making their reasoning explicit. If they have not used the review form, we ask that they do so, since it often allows them to see the range of criteria on which we would like them to comment.
-
-If the reviewer is unwilling to do this, or if you do not believe that this will yield a better review, then it is important to solicit an additional review.
-
-The AE’s recommendation
-
-AEs provide a recommendation (into one of the four categories mentioned above) to the EiC along with a detailed rationale. This is in the form of a draft letter to the authors. The AEs do not sign this letter with their names, and do not send this letter to the author. Rather, the EIC makes the final decision as to whether to accept this recommendation. If so (the most common case), the EiC adds an introduction to the letter, communicates the decision to the author, and signs this letter as EiC. If not, the EiC and AE will discuss the paper, and hopefully reach an agreement concerning publication. As indicated above, it is important for the AE to provide a detailed rationale for their recommendation. In the case of major revisions, it is important for the AE to clearly state what changes need to be made before the paper can be considered for re-review. In the case of minor revisions, it is important for the AE to clearly state what changes need to be made in order for the paper to be published. Please use the existing templates of these recommendation letters provide by Manuscript Central.
-
-Revisions
-
-The default assignment is for the original AE to continue as AE through the first and subsequent revisions. Please let us know immediately if you unwilling or unable to carry out one or more revision cycles.
-
-We require that authors provide a cover letter with their revision that summarizes the changes that they made as well as provides a response to each of the actionable items by the AE and each reviewer. If they have not provided this, or if this letter is inadequate, please contact the reviewer and indicate that you will not re-review the paper until they provide this detailed cover.
-
-Summary of the key AE responsibilities
-
-Assign at least 3 reviewers with relevant expertise within 1 week of receipt;
-Ensure that reviewers complete these reviews within a reasonable timeframe, optimally within 30 days of assignment;
-Make a recommendation within 1 week of receiving the reviews;
-Handle revisions in a similar manner.
-Joining the ACM TOCE Editorial Board
-
-If you are an established researcher in the field of computing education, becoming a member of the ACM TOCE editorial board is a great way serve, and to influence the trajectory of, the computing education research community. While becoming a member of the ACM TOCE editorial board is an honor, it is also an important responsibility: we need members who excel at finding qualified reviewers, synthesizing reviews into coherent recommendations, and turning around decisions quickly.
-
-If you feel you have what it takes to be an ACM TOCE Editorial Board Member, please e-mail the editor in chief. If the need for a new editorial board member arises and the editor-in-chief determines you would be a good fit, you will be given the opportunity to serve as the associate editor for one paper on a trial basis. If the trial paper works out well for both you and the editor-and-chief, you will then be invited to join the editorial board. 
+If the authors decide to make revisions, they submit a revised manuscript along with a detailed cover letter that summarizes changes and responds to the points raised in the reviews and meta-review. Read the cover letter, review the summary of changes, and repeat the process above again, defaulting to the original AE and reviewers, until either the author does not return with a satisfactory revision or the paper is accepted. If you need to recruit a new reviewer, return to your ranked list of potential reviewers for ideas.
