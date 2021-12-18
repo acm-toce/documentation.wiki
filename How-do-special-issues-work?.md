@@ -14,4 +14,4 @@ If your proposal is approved:
 4. Work with the EiC and ACM staff to finalize your special issue for publication, including any introductions or other items for inclusion in the issue. The EiC will review and approve this.
 5. Work with the EiC to share and publicize your special issue.
 
-This whole process can take up to a year.
+This whole process can take a year or more depending on how much advance notice authors receive about the call, how long the review process runs, and how much time is given for revisions.
