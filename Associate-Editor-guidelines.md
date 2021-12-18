@@ -2,24 +2,25 @@ An ACM TOCE Associate Editor (AE) has three responsibilities:
 
 1. Editing submissions assigned by the EiC
 2. Contributing to new and revised journal policy
-3. Helping attract submission and dissemination the journal's published work
+3. Helping attract submissions and disseminate published work
 
-Most of the role's effort goes to #1, but #2 and #3 can be quite important to the broader mission of the journal. Below we discuss how to do each well.
+Most of the role's effort goes to #1. However, #2 and #3, while small amounts of time, can be quite important to the broader mission of the journal. Below we discuss how to do each well.
 
 # Editing submissions
 
 This is the core job of an AE. It generally involves the following steps:
 
-1. Reading the paper
-2. Deciding whether to review
-3. Inviting reviewers
-4. Reminding reviewers
-5. Reviewing reviews
-6. Making a recommendation
+1. Read the paper
+2. Decide whether to review
+3. Invite reviewers
+4. Remind reviewers
+5. Review reviews
+6. Make a recommendation
+7. Handle revisions
 
 Each of these contains some important steps.
 
-## Step 1. Reading the paper
+## Step 1. Read the paper
 
 When you first receive an assignment from the EiC, log in to Manuscript Central, where you should see your assignment under the "Awaiting Referee Selection" filter. Find the *View Submission* link under the paper title to see the submission's PDF.
 
@@ -31,7 +32,7 @@ You want to first verify a few things:
 
 * *Are you available to edit?*  As an AE, you should commit to editing assignments from the EiC, but there are many reasons why you might not be available. Don't hesitate to reply to the EiC and explain the situation; burnout is the last thing we want to drive a peer review process.
 
-## Step 2. Deciding whether to review
+## Step 2. Decide whether to review
 
 Assuming you're eligible, available, and sufficiently expert, you'll next make one of three decisions.
 
@@ -96,13 +97,13 @@ If you run out of potential reviewers, and everyone is declining, there are a fe
 * _Invite the EiC to review_. If they have sufficient expertise, it is ultimately their responsibility to evaluate submissions, and so are one fallback.
 * _Unsubmit the paper_. If it really is impossible to review the work, it is reasonable for the EiC to notify the authors that they were unable to find volunteers to review, and return the work to the authors for potential submission elsewhere.
 
-## Step 4. Reminding reviewers
+## Step 4. Remind reviewers
 
 Ideally, reviewers would return reviews within 30 days. This allows the journal to make a recommendation within about 2 months of submission. However, this frequently does not happen. Manuscript Central will send out some automated reminders to reviewers, but if a reviewer is more than 2 weeks late, write them through Manuscript Central and see if they need an extension. It is okay to negotiate a new date; you can use the "Grant extension" link in Manuscript Central to note this.
 
 If they do reply or submit a review within a month of when they first agreed, consider inviting another reviewer from your list, assuming that they will not ultimately submit a review. If a substantial amount of time has passed and an AE has received two thoughtful reviews, it is acceptable to make a recommendation based on only those two reviews, provided that the two reviews are in good agreement. 
 
-## Step 5. Reviewing reviews
+## Step 5. Review reviews
 
 When a review arrives, check it for a few things:
 
@@ -134,11 +135,11 @@ Possible recommendations include:
 
 Use Manuscript Central to enter your meta-review and recommendation. You'll create a draft email that includes these, and then submit it to the EiC for review and approval. The EiC makes a final decision on the paper, based on the reviews and the meta-review, generally within one week of receipt of the AE’s recommendation. The EiC ultimately communicates this decision to the authors, along with the reviews and AE meta-review. 
 
-## Handling revisions
+## Step 7. Handle revisions
 
 If the authors decide to make revisions, they submit a revised manuscript along with a detailed cover letter that summarizes changes and responds to the points raised in the reviews and meta-review. Read the cover letter, review the summary of changes, and repeat the process above again, defaulting to the original AE and reviewers, until either the author does not return with a satisfactory revision or the paper is accepted. If you need to recruit a new reviewer, return to your ranked list of potential reviewers for ideas.
 
-## Managing information
+## Manage information
 
 Throughout all of the processes above, one key question is where to store all of writing and communication you generate. It's tempting to just write reviewers directly and circumvent Manuscript Central, for example, or to store your ranked lists of potential reviewers in local file somewhere.
 
@@ -153,3 +154,19 @@ The best practice is therefore:
 * Store your potential reviewers in the _Referee List_ for a paper
 * Always send emails via Manuscript Central
 * Use Manuscript Central's notes feature to keep notes about a submission
+
+# Contributing to journal policy
+
+There are countless ideas about how to make peer review better; we've captured many of these priorities in this repositories [issue tracker](https://github.com/acm-toce/documentation/issues). The EiC captures, prioritizes, and works through these issues through a [lightweight change process](https://github.com/acm-toce/documentation/wiki/How-does-the-journal-manage-change%3F) that involves feedback from the editorial board and the broader community. 
+
+Part of your role as an AE is responding to change proposals brought forth by the EiC. If a change proposal is particularly exciting to you, volunteer to collaborate with the EiC to help shape, revise, and implement the change.
+
+# Helping attract submissions and share published work
+
+On occasion, the EiC will ask the board to help share the journal to the computing education research community and also share work published in the journal. This might include:
+
+* Sharing calls for submissions
+* Sharing events and content related to published articles or issues
+* Amplifying tweets by the [@acmtoce Twitter](http://twitter.com/acmtoce) account
+
+Not everyone is active on social media, but if you are, your help in disseminating the journal's activities and work is greatly appreciated!
