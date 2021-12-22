@@ -129,7 +129,9 @@ If you run out of potential reviewers, and everyone is declining, there are a fe
 
 Ideally, reviewers would return reviews within 30 days. This allows the journal to make a recommendation within about 2 months of submission. However, this frequently does not happen. Manuscript Central will send out some automated reminders to reviewers, but if a reviewer is more than 2 weeks late, write them through Manuscript Central and see if they need an extension. It is okay to negotiate a new date; you can use the _Grant an Extension_ link in the _Referee List_, so that Manuscript Central sends reminders at the appropriate time.
 
-If they do reply or submit a review within a month of when they first agreed, consider inviting another reviewer from your list, assuming that they will not ultimately submit a review. If a substantial amount of time has passed and an AE has received two thoughtful reviews, it is acceptable to make a recommendation based on only those two reviews, provided that the two reviews are in good agreement. 
+If they do reply or submit a review within a month of when they first agreed, consider inviting another reviewer from your list, assuming that they will not ultimately submit a review. 
+
+If a substantial amount of time has passed and an AE has received two thoughtful reviews, it is acceptable to make a recommendation based on only those two reviews, provided that the two reviews are in good agreement. To make a recommendation with fewer than 3 reviewers, find the "# reviews required to make decision" field, change it to 2, and then submit a recommendation to the EiC.
 
 ## Step 5. Review reviews
 
