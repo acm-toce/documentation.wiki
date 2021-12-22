@@ -54,8 +54,9 @@ The first possible decision is **Desk Reject**. There are several justifications
 
 * The paper seems out of scope. (The EiC checks this, but may have overlooked a scoping issue).
 * The paper is incomplete.
-* The paper does not meet basic standards of coherence.
+* The paper does not meet the most basic standards of coherence.
 * The paper does not appear to be research.
+* The paper is not sufficiently anonymized. (See the guidance in the author guide on what "sufficient") means.
 * The paper appears to have a plagiarism issue within the scope of [ACM plagiarism policy](https://www.acm.org/publications/policies/plagiarism-overview); Manuscript Central provides a report of potential plagiarism that might help detect some issues.
 
 If you choose to desk reject, you'll need to triangulate this decision with a second AE of your choice (review the [editorial board](https://dl.acm.org/journal/toce/editorial-board) for a list). Use Manuscript Central's person search to find the secondary AE (email is the most reliable query):
@@ -132,6 +133,8 @@ Ideally, reviewers would return reviews within 30 days. This allows the journal 
 If they do reply or submit a review within a month of when they first agreed, consider inviting another reviewer from your list, assuming that they will not ultimately submit a review. 
 
 If a substantial amount of time has passed and an AE has received two thoughtful reviews, it is acceptable to make a recommendation based on only those two reviews, provided that the two reviews are in good agreement. To make a recommendation with fewer than 3 reviewers, find the "# reviews required to make decision" field, change it to 2, and then submit a recommendation to the EiC.
+
+If in the middle of the review process, you or an author notices an issue that should have been identified before inviting reviewers (plagiarism, anonymity), consult with the EiC about whether to continue the review process or whether the EiC needs to coordinate with the authors to potentially withdraw the paper from review. In general, anonymity issues not caught prior to review, while introducing some potential for bias toward or against the authors, is on the editorial board, not the authors, and so the paper will remain in review. This avoids punishing authors for the board's oversight.
 
 ## Step 5. Review reviews
 
