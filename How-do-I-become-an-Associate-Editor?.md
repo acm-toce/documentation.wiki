@@ -7,8 +7,9 @@ Are you interested in becoming an Associate Editor? E-mail the editor to express
 
 The EiC will chat with you, perhaps have a meeting, and if it seems like a good fit, they will suggest your name to ACM, who has the [ACM Journals Manager](https://github.com/acm-toce/documentation/wiki/Who-at-ACM-supports-the-journal%3F) run your name through the [ACM Violations database](https://www.acm.org/publications/policies/publications-violation), to ensure you're eligible to serve. 
 
-If you are eligible, then the EiC will have you added to the ACME TOCE website and Manuscript Central, then schedule a 30 minute onboarding meeting with you to discuss:
+If you are eligible, then the EiC will have you added to the ACME TOCE website and Manuscript Central. Once the EiC communicates that you're added:
 
-* The journal's reviewing criteria
-* The AE responsibilities
-* The Manuscript Central workflow
+1) Optionally join our [TOCE Discord server](https://discord.gg/ynPWqSYVgt), where you can chat with other AEs and get support
+2) Read the [AE guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-guidelines) and write down any questions.
+3) Email or Discord DM the EiC with any questions you have about the guidelines, and if you like, schedule a time with them to talk through your questions.
+4) Once you feel prepared, the EiC will assign your first paper once they receive one within your expertise.
