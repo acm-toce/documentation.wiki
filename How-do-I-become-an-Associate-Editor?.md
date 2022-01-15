@@ -10,6 +10,7 @@ The EiC will chat with you, perhaps have a meeting, and if it seems like a good 
 If you are eligible, then the EiC will have you added to the ACME TOCE website and Manuscript Central. Once the EiC communicates that you're added:
 
 1) Optionally join our [TOCE Discord server](https://discord.gg/ynPWqSYVgt), where you can chat with other AEs and get support
-2) Read the [AE guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-guidelines) and write down any questions.
-3) Email or Discord DM the EiC with any questions you have about the guidelines, and if you like, schedule a time with them to talk through your questions.
-4) Once you feel prepared, the EiC will assign your first paper once they receive one within your expertise.
+2) Read the [Author Guidelines](https://dl.acm.org/journal/toce/author-guidelines), so that you're familiar with standards and policies that submissions are subject to. 
+3) Read the [AE guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-guidelines) and write down any questions.
+4) Email or Discord DM the EiC with any questions you have about the guidelines, and if you like, schedule a time with them to talk through your questions.
+5) Once you feel prepared, the EiC will assign your first paper once they receive one within your expertise.
