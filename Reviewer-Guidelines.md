@@ -54,7 +54,7 @@ There are likely many other reasons why you might decide to decline after accept
 
 ## Remind yourself of the reviewing criteria
 
-Before reading the paper, it's important to remind yourself of the [ACM TOCE reviewing criteria](TBD). Not all journals or research communities have the same criteria or define them in the same ways, so it's important not to simply assume that your own personal criteria align perfectly with the journal's. This is especially important if you think of criteria that are important to *you* but are *not* a consideration for the journal (e.g., how much the paper would increase the "prestige" of the journal), or criteria that you typically *don't* evaluate, but that the journal does consider.
+Before reading the paper, it's important to remind yourself of the [ACM TOCE reviewing criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria). Not all journals or research communities have the same criteria or define them in the same ways, so it's important not to simply assume that your own personal criteria align perfectly with the journal's. This is especially important if you think of criteria that are important to *you* but are *not* a consideration for the journal (e.g., how much the paper would increase the "prestige" of the journal), or criteria that you typically *don't* evaluate, but that the journal does consider.
 
 There are a few other benefits to reading the review criteria before reading the paper:
 
@@ -75,8 +75,40 @@ There are many different reading practices. Here are some that reviewers have sh
 
 The journal doesn't advocate any particular strategy; use whatever practice is best for you, as long as it aligns with the journal's reviewing criteria.
 
-## Evaluate the paper against the reviewer criteria
+## Write a review that evaluates the paper against the reviewer criteria
 
+We recommend structuring your review against the reviewing criteria, with a heading for each criterion. This is important for a few reasons:
+
+* Authors will have read the criteria and tried to align their submission with them.
+* Recommendations should be based on the criteria, and so structuring your critiques against the criteria makes the rationale for your judgement more transparent
+* It will help you focus your critiques on the criteria, without unintentionally letting other considerations enter into your reasoning.
+
+A typical review might therefore be structured as:
+
+```
+SUMMARY OF CONTRIBUTION
+
+[1-2 sentences describing the question or topic the paper poses and the answers or insights it contributed]
+
+PRIOR WORK
+
+[A few paragraphs critiquing and/or praising how the paper address prior work, listing any prior work it missed, or praise for its coverage and insightfulness]
+
+SOUNDNESS
+
+[A few paragraphs critiquing and/or praising how the submission answered its research questions, noting methodological gaps, flaws, opportunities, and questions]
+
+SIGNIFICANCE
+
+[A few paragraphs critiquing and/or praising the importance, novelty, and interestingness of the submission relative to prior work]
+
+CLARITY
+
+[A few paragraphs critiquing and/or praising the submission's writing, including any structural recommendations and lower level revisions]
+
+RECOMMENDATION
+
+[A paragraph explaining how you weighed the four considerations above to arrive at your final recommendation to the AE.]
 
 # How do I submit my review?
 
@@ -85,6 +117,7 @@ When you are ready to submit your review in Manuscript Central:
 1. Return to your **Referee Center**. 
 2. Click on the **Review** button.
 3. Click on **Score Manuscript**
-4. Complete the online reviewer form and submit your review. 
+4. Complete the online reviewer form using your draft review
+5. Submit
 
-You might find it useful to construct a review in a word processor and then copy and paste it into the comments box.  You may leave the review open if you are not finished submitting your review, or submit your review to the Associate Editor.
+Your AE will read your review, ensure that it is aligned with the journal's criteria and standards and is sufficiently constructive, and then your job is done. You will receive a notification on the decision on the paper after the AE has received all reviews, made a recommendation to the EiC, and the EiC has made the final decision.
