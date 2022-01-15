@@ -3,8 +3,8 @@ Authors
 * [How do special issues work?](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
 Reviewers
-* [Reviewer Guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-guidelines)
-* [Reviewing Criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-criteria)
+* [Reviewer Guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines)
+* [Reviewing Criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria)
 
 Associate Editors
 * [How do I become an Associate Editor?](https://github.com/acm-toce/documentation/wiki/How-do-I-become-an-Associate-Editor%3F)
