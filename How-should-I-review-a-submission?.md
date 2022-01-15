@@ -1,1 +1,0 @@
-We're working on a reviewer training guide for TOCE reviewers. For now, review the [guidelines](https://dl.acm.org/journal/toce/reviewers) on the journal website.
