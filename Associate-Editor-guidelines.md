@@ -6,9 +6,18 @@ An ACM TOCE Associate Editor (AE) has three responsibilities:
 
 Most of the role's effort goes to #1. However, #2 and #3, while small amounts of time, can be quite important to the broader mission of the journal. Below we discuss how to do each well.
 
+# Understanding the journal standards
+
+All academic communities have evolving standards about rigor. The best way to understand the standards we try to uphold for ACM TOCE is to read two things:
+
+* The [Author Guidelines](https://dl.acm.org/journal/toce/author-guidelines). Read these to understand how we communicate our expectations to authors. These evolve over time as the board discusses and debates new standards.
+* The Reviewer Guidelines (forthcoming). Read these to understand the reviewing criteria we expect reviewers and AEs to evaluate papers against. Ideally, these mirror the author guidelines that we provide.
+
+When you first join as n AE, read this carefully. But they will change, so also be sure to participate in discussions about changes.
+
 # Editing submissions
 
-This is the core job of an AE. It generally involves the following steps:
+This is the core job of an AE and builds upon an understanding of the journal's reviewing standards. It generally involves the following steps:
 
 1. Read the paper
 2. Decide whether to review
