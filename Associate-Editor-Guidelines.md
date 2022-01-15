@@ -28,6 +28,8 @@ This is the core job of an AE and builds upon an understanding of the journal's 
 6. Make a recommendation
 7. Handle revisions
 
+Steps 1-6 above should ideally take no more than **90 days**.
+
 Each of these contains some important steps. **Note**: feel free to reach out to the EiC at _any_ time for guidance on any of these steps (Discord or email). It's better that we collaborate on this process than do it alone.
 
 ## Step 1. Read the paper
