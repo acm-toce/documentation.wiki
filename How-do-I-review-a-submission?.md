@@ -3,13 +3,13 @@ As a group of volunteers ourselves, the ACM TOCE editorial board is incredibly g
 1) Make your job easier, by scaffolding reviewing tips and strategies
 2) Ensure your review aligns with our reviewing standards, which aim to provide timely, constructive, expert feedback.
 
-# Why we chose you
+# Why did we choose you?
 
 Associate Editors (AEs) are charged with finding reviewers that have expertise in some aspect of a submission. You likely don't have expertise for *every* aspect of the submission, and it's okay to only speak to the aspects for which you have expertise. Trust that the AE will try to solicit complementary expertise from other reviewers, and combine your various judgements into a holistic recommendation to the Editor-in-Chief (EiC) for a final decision.
 
 Sometimes, our community does not have sufficient expertise to review something, or the experts aren't available to review. If we've asked you to review something that's on the edges of your expertise, do your best to use your expertise to make a judgement, but also be mindful to avoid speaking to issues for which you don't have expertise. There's nothing more frustrating than receiving a review that seems to be *performing* expertise where there is none, simply because a reviewer was asked to review.
 
-# Why did we choose you?
+# When is my review due?
 
 Our goal is that every submission receives a recommendation within **90 days of the monthly submission deadline**. The journal staff reviews for basic anonymity and formatting, which takes a few days. The EiC reviews for scope, plagiarism, and high level quality, and then assigns an AE to manage the paper; this takes at least a week, sometimes two if multiple AEs need to be asked. The AE reviews for quality, optimally making desk reject decisions with another AE of their choice, or if they believe it might be publishable, they begin recruiting reviewers. This can take a few weeks.
 
