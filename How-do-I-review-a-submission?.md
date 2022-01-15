@@ -40,7 +40,43 @@ We manage submissions in [Manuscript Central](http://mc.manuscriptcentral.com/to
 
 First, note that there are many [ACM peer review policies](https://www.acm.org/publications/policies). It's important to be aware of these in general, but we will try to include the most relevant ones here.
 
-*Details forthcoming*
+## Verify eligibility
+
+Before reviewing a paper (but shortly after you agree to review it), there are some important eligibility checks to do. (Don't save these for right before the deadline, as they may require finding an alternate reviewer).
+
+While all of our submissions are *double-anonymous* (you don't know the authors identity and the authors don't know yours), you may realize as you first start reading that you actually do know the authors. If you have a [conflict of interest](https://www.acm.org/publications/policies/conflict-of-interest) with them, email the AE immediately so that they can unassign you from the paper and invite someone else. However, if you merely know the identity of the authors, you do not necessarily need to recuse yourself from reviewing: breached anonymity risks introducing bias towards or against the authors, but perhaps your expertise is essential reviewing and this is a worthwhile compromise. If you're not confident you can manage this bias, you are free to ask the AE to find a different reviewer.
+
+Some source of bias aren't necessarily conflicts of interest, but **expertise gaps**. Perhaps you start reading the paper and realize you don't have the expertise to evaluate it after all. If this is the case, write the AE and consult with them. Your expertise may still be valuable given the lack of other available expertise, or you may have a recommendation for a better reviewer. We can't optimize expertise alignment for every submission, but if you see a way to do so without significant delay, it may be worth it.
+
+Another source of bias is **categorical opposition**. Perhaps now that you've seen the paper up closely, you realize you have a deep opposition to its premises, its methods, or its values. In some cases of conflict values, it might be appropriate for you to review anyway: for example, if a submission perpetuated hate in a way that the EiC and AE overlooked, it might be important for you to strongly critique the work for its positions and argue for its rejection on those grounds. But in other cases of conflicting opinions, it might *not* be appropriate for you to review: for example imagine a paper explored a learning context that involved the C++ programming language, which you despise. That might color your opinion of the work so much that you wouldn't be able to evaluate its merits, which might have nothing to do with the language choice. If you don't feel you can be objective because of such strong feelings, it might be appropriate to recuse yourself.
+
+There are likely many other reasons why you might decide to decline after accepting. Consult with your AE as any arise (and remember to do so immediately after accepting, to prevent significant delays in the review process).
+
+## Remind yourself of the reviewing criteria
+
+Before reading the paper, it's important to remind yourself of the [ACM TOCE reviewing criteria](TBD). Not all journals or research communities have the same criteria or define them in the same ways, so it's important not to simply assume that your own personal criteria align perfectly with the journal's. This is especially important if you think of criteria that are important to *you* but are *not* a consideration for the journal (e.g., how much the paper would increase the "prestige" of the journal), or criteria that you typically *don't* evaluate, but that the journal does consider.
+
+There are a few other benefits to reading the review criteria before reading the paper:
+
+* It can help you read the paper from the perspective of the criteria.
+* It can help you structure notes while reading in ways that align with the reviewing criteria.
+* It can help structure your review against the criteria, helping AEs and authors more easily under your critiques.
+
+## Read the paper
+
+There are many different reading practices. Here are some that reviewers have shared with us:
+
+* Printing the paper and marking it up with colored pens
+* Using a PDF reader and annotating it with notes
+* Creating a text file to store and organize notes
+* Reading the paper from beginning to end, taking notes while reading
+* Reading the paper non-linearly (e.g., abstract, intro, discussion, then methods and results)
+* Reading the paper multiple times, once for each reviewing criterion
+
+The journal doesn't advocate any particular strategy; use whatever practice is best for you, as long as it aligns with the journal's reviewing criteria.
+
+## Evaluate the paper against the reviewer criteria
+
 
 # How do I submit my review?
 
