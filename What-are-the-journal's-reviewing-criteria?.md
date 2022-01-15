@@ -1,0 +1,84 @@
+Below we discuss the criteria that all reviewers and Associate Editors should use to evaluate submissions and why we use those criteria. For a paper to be accepted, it should generally meet *all four* of these criteria well. Meeting any one criterion poorly is grounds for rejection.
+
+# Grounding in Prior Work
+
+*The submission is grounded in relevant prior work.*
+
+Papers should both cite relevant prior work and explicitly show how it relates to the paper’s research questions. This includes any available theory, which can be a can be an informative guide in shaping a research question. If there’s theory that’s relevant to a submission, the submission should discuss it. That said, not all types of research will have relevant theory to discuss.
+
+After reading the paper, you should feel more informed about prior literature and how that literature is related to the paper’s contributions. Such coverage of related work might come before a work’s contributions, or it might come after (e.g, connecting a new theory derived from observations to prior work). Don't worry about exactly where it is placed; the important thing is that the work is done in the context of the most relevant prior discoveries.
+
+Identify related work the authors might have missed and include it in your review. Missing a paper that is relevant, but would not dramatically change the paper, is not sufficient grounds for rejecting a paper. Focus on missing prior work that would significantly alter research questions, analysis, or interpretation of results.
+
+**Do not** critique work for...
+
+* Missing 1 or 2 peripherally related papers. Just note them, helping the authors to broaden their citations.
+* Not citing your own work, unless it really is objectively highly relevant.
+* Not having a related work section. Sometimes a dedicated section is appropriate, sometimes it is not. Sometimes prior work is better addressed at the end of a paper, not at the beginning.
+* For making discoveries inconsistent with theory. The point of empirical work is to test and refine theories, not conform to them.
+* Not building upon theory when there’s no sufficient theory available.
+* Not using the same interpretation of a theory as you; many theories have multiple competing interpretations and multiple distinct facets that can be seen from multiple perspectives.
+
+**Do** critique work for...
+
+** ... simply listing papers without meaningfully addressing their relevance to the paper’s questions or innovations. Lists and summaries of work are not sufficient; there should be interpretation and synthesis of prior work in relation to the research question posed.
+
+# Soundness
+
+*The submission’s methods and/or innovations soundly address its research questions.*
+
+The paper should answer the questions it poses, and it should do so with rigor, broadly construed. This is the single most important difference between research papers and other kinds of knowledge sharing in computing education (e.g., experience reports), and the source of certainty researchers can offer.
+
+Note that soundness is relative to claims. For example, if a paper claims to have provided evidence of causality, but its methods did not do that, that would be grounds for critique. But if a paper only claimed to have found a correlation, and that correlation is a notable discovery that future work could explain, critiquing it for not demonstrating causality would be inappropriate.
+
+A key part of assessing soundness is having the necessary details about methods and/or how an innovation was constructed. You should be able to understand most of the key details about how the authors conducted their work or made their invention possible. This is key for replication and meta-analysis of studies that come from positivist or post-positivist epistemologies. For interpretivist works, it is also key for what Checkland and Howell called “recoverability” (See Tracy et al. 2010 for a detailed overview for evaluating qualitative work). Focus your critiques on omissions of research process or innovation details that would significantly alter your judgement of the paper’s validity. 
+
+**Do not critique a paper for**...
+
+* Not describing every detail. There are an infinite number of details to include; the goal is to include the most significant ones for replication, recoverability, meta-analysis, and comprehension.
+* Not including a method section when one isn't appropriate. Papers that contribute new theories, novel arguments, or new innovations do not need them, as they are not necessarily empirical.
+* Failing to follow quantitative methods standards for qualitative methods (e.g., critiquing a case study for a “small N” makes no sense; that is the point of a case study).
+* A lack of a statistically significant difference if the study demonstrates sufficient power to detect a difference; a lack of difference can be discovery too.
+* Not doing more; if the demonstrated claims are sufficiently publishable, then we should publish them (e.g., Don't say “I would publish this if it had also demonstrated knowledge transfer”).
+* Discovering something inconsistent with your experience (e.g., no inexpert, anecdotal judgements such as “I don’t know much about this but I played with it once and it didn’t work”).
+
+**Do** critique a paper for:
+
+* Omitting details that would support replication or meta-analysis for positivist or post-positivist works, and recoverability for interpretivist works using qualitative methods.
+* Overlooking research published in communities outside of computing education research; just because a method hasn’t been used in computing education literature that it isn’t standard somewhere else. The field draws upon methods from many communities. Look for evidence that the method is used elsewhere.
+
+# Significance
+
+*The submission advances knowledge of computing education of potential interest.*
+
+A submission can meet the previous criteria and still fail to advance what we know about the phenomena (e.g., a paper well-situated in prior work with sound methods can discover something we already knew with certainty). It is up to the authors to convince you that the discoveries advance our knowledge in some way, whether it’s as incremental as confirming uncertain prior work, or adding a significant new idea.
+
+Also, there should be someone who might find the discovery interesting. It does not have to be interesting to you, and you do not have to be 100% confident that an audience exists. A *possible* audience is sufficient for publication, as reviewers and the editorial board likely does not perfectly reflect the broader audience of readers (especially future readers).
+
+Part of articulating how a submission advances our understanding is offering *interpretations* the significance of a paper’s discoveries. If it makes significant advances, but does not explain what those advances are and why they matter, the paper is not ready for publication. 
+
+**Do not** critique a submission... 
+
+* Because a single prior work has already published on the topic. Discoveries accumulate over many papers, not just one.
+* For “only” being a replication. Replications are important.
+* That contributes a new idea but does not yet have everything figured out. Such insight can require multiple papers.
+* For not being generalizable enough; generalizability takes time, and some types of qualitative work don’t intend to be generalizable.
+* For advancing knowledge about a phenomena you personally don’t like (e.g., “I hate object-oriented languages, this work doesn’t matter”).
+
+**Do** critique a submission for...
+
+* Not summarizing its discoveries
+* Not discussing the significance of its discoveries
+* Interpreting its discoveries in ways that go beyond its evidence and/or arguments
+
+# Clarity
+
+*The submission is written clearly enough to publish.*
+
+Papers need to be clear and concise, both to be comprehensible to diverse audiences, but also to ensure the community is not overburdened by verboseness.  We recognize that not all authors are fluent English writers; however, if the paper requires significant editing to be comprehensible to fluent English readers, or it is unnecessarily verbose, it is not yet ready for publication. 
+
+*Do not* critique a paper for...
+
+* Having easily fixed spelling and grammar issues. They can just fix them in revisions.
+* Merely being too short. Some papers don't need a lot of space to clearly convey their discoveries. (Of course, a short paper might be critiqued on other grounds, such as omitting methodological details).
+* Merely being too long. Some papers (especially qualitative work) need more words to convey their discoveries. They shouldn't be penalized for their choice of method. (Of course, a long paper might be critiqued on other grounds, such as being too verbose).
