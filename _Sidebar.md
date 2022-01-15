@@ -3,7 +3,7 @@ Authors
 * [How do special issues work?](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
 Reviewers
-* [How should I review?](https://github.com/acm-toce/documentation/wiki/How-should-I-review-a-submission%3F)
+* [Reviewer Guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-guidelines)
 * [What are the journal's reviewing criteria?](https://github.com/acm-toce/documentation/wiki/What-are-the-journal's-reviewing-criteria%3F)
 
 Associate Editors
