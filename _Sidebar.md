@@ -4,6 +4,7 @@ Authors
 
 Reviewers
 * [How should I review?](https://github.com/acm-toce/documentation/wiki/How-should-I-review-a-submission%3F)
+* [What are the journal's reviewing criteria?](https://github.com/acm-toce/documentation/wiki/What-are-the-journal's-reviewing-criteria%3F)
 
 Associate Editors
 * [How do I become an Associate Editor?](https://github.com/acm-toce/documentation/wiki/How-do-I-become-an-Associate-Editor%3F)
