@@ -88,27 +88,41 @@ A typical review might therefore be structured as:
 ```
 SUMMARY OF CONTRIBUTION
 
-[1-2 sentences describing the question or topic the paper poses and the answers or insights it contributed]
+A few sentences describing:
+1. The question or topic the paper poses
+2. The answers or insights it contributed
 
 PRIOR WORK
 
-[A few paragraphs critiquing and/or praising how the paper address prior work, listing any prior work it missed, or praise for its coverage and insightfulness]
+A few paragraphs critiquing and/or praising:
+1. How the paper address prior work
+2. Any prior work it missed, or praise for its coverage and insightfulness
 
 SOUNDNESS
 
-[A few paragraphs critiquing and/or praising how the submission answered its research questions, noting methodological gaps, flaws, opportunities, and questions]
+A few paragraphs critiquing and/or praising:
+1. How the submission answered its research questions
+2. Methodological gaps, flaws, opportunities, and questions
 
 SIGNIFICANCE
 
-[A few paragraphs critiquing and/or praising the importance, novelty, and interestingness of the submission relative to prior work]
+A few paragraphs critiquing and/or praising:
+1. The importance, novelty, and interestingness of the submission relative to prior work
+2. The submission's discussion of implications
 
 CLARITY
 
-[A few paragraphs critiquing and/or praising the submission's writing, including any structural recommendations and lower level revisions]
+A few paragraphs critiquing and/or praising:
+1. The submission's writing
+2. Structural issues
+3. Possible errors
+4. Spelling + grammar issues
 
 RECOMMENDATION
 
-[A paragraph explaining how you weighed the four considerations above to arrive at your final recommendation to the AE.]
+A paragraph summarizing your recommendation and how the four criteria were weighed.
+
+```
 
 # How do I submit my review?
 
