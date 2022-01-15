@@ -11,7 +11,7 @@ Most of the role's effort goes to #1. However, #2 and #3, while small amounts of
 All academic communities have evolving standards about rigor. The best way to understand the standards we try to uphold for ACM TOCE is to read two things:
 
 * The [Author Guidelines](https://dl.acm.org/journal/toce/author-guidelines). Read these to understand how we communicate our expectations to authors. These evolve over time as the board discusses and debates new standards.
-* The Reviewer Guidelines (forthcoming). Read these to understand how reviewers are guided to work with you and conduct their review.
+* The [Reviewer Guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines). Read these to understand how reviewers are guided to work with you and conduct their review.
 * The [Reviewing Criteria](https://github.com/acm-toce/documentation/wiki/What-are-the-journal's-reviewing-criteria%3F). Read these to understand the judgments we expect you and reviewers to make about submissions. These are mirrored in the author guidelines.
 
 When you first join as n AE, read this carefully. But they will change, so also be sure to participate in discussions about changes.
