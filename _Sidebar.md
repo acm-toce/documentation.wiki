@@ -3,7 +3,7 @@ Authors
 * [How do special issues work?](https://github.com/acm-toce/documentation/wiki/How-do-special-issues-work%3F)
 
 Reviewers
-* [How can I volunteer to review?](https://github.com/acm-toce/documentation/wiki/How-can-I-volunteer-to-review%3F)
+* [Volunteer to review](https://github.com/acm-toce/documentation/wiki/Volunteer-to-review)
 * [Reviewer guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines)
 * [Reviewing criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria)
 
