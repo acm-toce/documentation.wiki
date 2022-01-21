@@ -107,6 +107,7 @@ You can identify reviewers in many ways:
 * Suggested reviewers from the authors, which might be available in Manuscript Central
 * Authors cited in the submission
 * Suggestions from other AEs, which you can solicit on the journal's Discord #board channel
+* Our [Reviewer Pool](https://docs.google.com/spreadsheets/d/19H15ojpSA1bwwgiAWx6Y07_EZ0vnPmg1LQSOe3nTjJs/edit?resourcekey#gid=520898705), which is a simple spreadsheet of people who have expressed interest in reviewing
 * Doing a lightweight literature review to understand the important work on the research topic
 
 Once you have a list of potential reviewers, verify a few things for each one:
