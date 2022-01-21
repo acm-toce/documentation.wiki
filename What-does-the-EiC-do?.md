@@ -11,6 +11,8 @@ But there are several other duties they have related to this. Here's a calendar 
 
 # February
 
+* Plan informal SIGCSE gathering
+
 # March
 
 # April
@@ -19,11 +21,13 @@ But there are several other duties they have related to this. Here's a calendar 
 
 # June
 
-# June
-
 * **Documentation audit**. Year-round documentation maintenance will only go so far in preventing this documentation from going stale. Each June, the Editor-in-Chief will review all of these pages for accuracy, and coordinate any revisions with the editorial board and broader research community.
 
+* Plan informal ITiCSE gathering
+
 # July
+
+* Plan informal ICER gathering
 
 # August
 
