@@ -115,6 +115,7 @@ Once you have a list of potential reviewers, verify a few things for each one:
 * They do not have an institutional conflict with an author
 * They are not a TOCE AE (AE's are not expected to review, though they can if expertise is scarce)
 * The group of reviewers cover the necessary expertise for evaluating the work (literature, methods, phenomena)
+* They are not already reviewing more than 1 or 2 papers for the journal
 
 Rank the list by expertise, and then assign the top three on your list in Manuscript Central. The assignment process in the system is a bit odd:
 
