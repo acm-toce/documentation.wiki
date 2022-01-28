@@ -12,7 +12,7 @@ All academic communities have evolving standards about rigor. The best way to un
 
 * The [Author Guidelines](https://dl.acm.org/journal/toce/author-guidelines). Read these to understand how we communicate our expectations to authors. These evolve over time as the board discusses and debates new standards.
 * The [Reviewer Guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines). Read these to understand how reviewers are guided to work with you and conduct their review.
-* The [Reviewing Criteria](https://github.com/acm-toce/documentation/wiki/What-are-the-journal's-reviewing-criteria%3F). Read these to understand the judgments we expect you and reviewers to make about submissions. These are mirrored in the author guidelines.
+* The [Reviewing Criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria). Read these to understand the judgments we expect you and reviewers to make about submissions. These are mirrored in the author guidelines.
 
 When you first join as n AE, read this carefully. But they will change, so also be sure to participate in discussions about changes.
 
