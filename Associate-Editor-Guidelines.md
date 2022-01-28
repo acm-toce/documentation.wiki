@@ -163,12 +163,14 @@ Don't hesitate to write reviewers back and ask for revisions. It is important th
 
 ## Step 6. Recommend
 
-Once you receive all three reviews, within 1 week, re-read the paper and the reviews and write a meta-review, along with a recommendation to the EiC for publication. Your meta-review should include:
+Once you receive all three reviews, within 1 week, re-read the paper and the reviews and write a meta-review, along with a recommendation to the EiC for publication. Your meta review should include:
 
 * A summary of the reviews, including both strengths and weaknesses of the submission against the evaluation criteria.
 * Your own opinion of the submission relative to the evaluation criteria, if you have sufficient expertise to weigh in.
 * If you are recommending revisions, a clear enumeration of the revisions you believe are necessary to make the work acceptable.
 * A recommendation to the EiC and rationale for the recommendation, linked to the reviews and your opinion. It is not necessary for every paper to satisfy all criteria. However, there should be a good reason if some criteria is weak or overlooked; there should be significant strengths elsewhere.
+
+Try to frame your critiques as constructively as possible, focusing on the merits of the work and coupling any critiques with concrete suggestions for how to address them.
 
 Possible recommendations include:
 
