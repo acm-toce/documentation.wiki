@@ -124,6 +124,8 @@ A paragraph summarizing your recommendation and how the four criteria were weigh
 
 ```
 
+See the Associate Editor guidelines for details on the [four possible recommendation categories](https://github.com/acm-toce/documentation/wiki/Associate-Editor-guidelines#step-5-review-reviews).
+
 # How do I submit my review?
 
 When you are ready to submit your review in Manuscript Central:
