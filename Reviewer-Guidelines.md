@@ -54,7 +54,9 @@ There are likely many other reasons why you might decide to decline after accept
 
 ## Remind yourself of the reviewing criteria
 
-Before reading the paper, it's important to remind yourself of the [ACM TOCE reviewing criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria). Not all journals or research communities have the same criteria or define them in the same ways, so it's important not to simply assume that your own personal criteria align perfectly with the journal's. This is especially important if you think of criteria that are important to *you* but are *not* a consideration for the journal (e.g., how much the paper would increase the "prestige" of the journal), or criteria that you typically *don't* evaluate, but that the journal does consider.
+First, familiarize yourself with the [Author Guidelines](https://dl.acm.org/journal/toce/author-guidelines). Authors are instructed to comply with those and ideally you are consistent with them.
+
+Before reading the paper, it's also important to remind yourself of the [ACM TOCE reviewing criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria). Not all journals or research communities have the same criteria or define them in the same ways, so it's important not to simply assume that your own personal criteria align perfectly with the journal's. This is especially important if you think of criteria that are important to *you* but are *not* a consideration for the journal (e.g., how much the paper would increase the "prestige" of the journal), or criteria that you typically *don't* evaluate, but that the journal does consider.
 
 There are a few other benefits to reading the review criteria before reading the paper:
 
