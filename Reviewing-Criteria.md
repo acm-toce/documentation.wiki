@@ -27,7 +27,7 @@ Identify related work the authors might have missed and include it in your revie
 
 *The submission’s methods and/or innovations soundly address its research questions.*
 
-The paper should answer the questions it poses, and it should do so with rigor, broadly construed. This is the single most important difference between research papers and other kinds of knowledge sharing in computing education (e.g., experience reports), and the source of certainty researchers can offer.
+Obviously, this isn't possible if the submission does not have a research question, or the research question isn't clear. But even if it does, the paper should answer the questions it poses, and it should do so with rigor (broadly construed). This is the single most important difference between research papers and other kinds of knowledge sharing in computing education (e.g., experience reports), and the source of certainty researchers can offer.
 
 Note that soundness is relative to claims. For example, if a paper claims to have provided evidence of causality, but its methods did not do that, that would be grounds for critique. But if a paper only claimed to have found a correlation, and that correlation is a notable discovery that future work could explain, critiquing it for not demonstrating causality would be inappropriate.
 
