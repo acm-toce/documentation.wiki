@@ -3,6 +3,8 @@ As a group of volunteers ourselves, the ACM TOCE editorial board is incredibly g
 1) Make your job easier, by scaffolding reviewing tips and strategies
 2) Ensure your review aligns with our reviewing standards, which aim to provide timely, constructive, expert feedback.
 
+Most reviewers report needing anywhere from 1 to 3 hours to read a paper and write a sufficiently detailed and insightful review. We hope the guide below helps you share your expertise with minimal overhead.
+
 # Why did we choose you?
 
 Associate Editors (AEs) are charged with finding reviewers that have expertise in some aspect of a submission. You likely don't have expertise for *every* aspect of the submission, and it's okay to only speak to the aspects for which you have expertise. Trust that the AE will try to solicit complementary expertise from other reviewers, and combine your various judgements into a holistic recommendation to the Editor-in-Chief (EiC) for a final decision.
@@ -13,11 +15,11 @@ Sometimes, our community does not have sufficient expertise to review something,
 
 Our goal is that every submission receives a recommendation within **90 days of the monthly submission deadline**. The journal staff reviews for basic anonymity and formatting, which takes a few days. The EiC reviews for scope, plagiarism, and high level quality, and then assigns an AE to manage the paper; this takes at least a week, sometimes two if multiple AEs need to be asked. The AE reviews for quality, optimally making desk reject decisions with another AE of their choice, or if they believe it might be publishable, they begin recruiting reviewers. This can take a few weeks.
 
-This means that by the time you receive the invite, the paper might have been received up to a month ago. Therefore, we prefer that all aim for all papers to be reviewed within **30 days** of accepting an invite. This ensures that once all reviews are received, the AE has at least 2 weeks to read the reviews, ask for revisions, and write a recommendation to the EiC, and at least a 2 week for the EiC to make the final decision, or further discuss the recommendation with the AE. Therefore, the 30 day review window is essential to keeping the review cycle to 90 days.
+This means that by the time you receive the invite, the paper might have been received up to a month ago. Therefore, we prefer that all aim for all papers to be reviewed within **30 days** of accepting an invite. This ensures that once all reviews are received, the AE has at least 2 weeks to read the reviews, ask for revisions, and write a recommendation to the EiC, and at least 2 weeks for the EiC to make the final decision, or further discuss the recommendation with the AE. Therefore, the 30 day review window is essential to keeping the review cycle to 90 days.
 
 Of course, if the timing isn't right, and you need more time, it's entirely appropriate to ask for an extra week or two. We'd much rather have your expertise on a paper a few weeks later than not have at it all. After all, expertise is scarce, and so we're happy to work around your schedule to make it feasible for you to review.
 
-We expect you to submit your review on the timeline you agreed to, whether 30 days or an extended timeline. When you're late, it creates work for AEs to remind you, it delays recommendations to the EiC, it leads authors to inquire to the EiC about the status of the paper. Because lateness creates work for everyone else, please do your best to avoid whenever possible. Obviously, this isn't always possible, and so please do your best to only commit to reviewing timelines that are actually feasible for you. (Most reviewers report needing anywhere from 1 to 3 hours to read a paper and write a sufficiently detailed and insightful review.)
+We expect you to submit your review on the timeline you agreed to, whether 30 days or an extended timeline. When you're late, it creates work for AEs to remind you, it delays recommendations to the EiC, it leads authors to inquire to the EiC about the status of the paper. Because lateness creates work for everyone else, please do your best to avoid whenever possible. Obviously, this isn't always possible, and so please do your best to only commit to reviewing timelines that are actually feasible for you.
 
 Here are some reminder practices that many reviewers have shared with us:
 
@@ -44,9 +46,9 @@ First, note that there are many [ACM peer review policies](https://www.acm.org/p
 
 Before reviewing a paper (but shortly after you agree to review it), there are some important eligibility checks to do. (Don't save these for right before the deadline, as they may require finding an alternate reviewer).
 
-While all of our submissions are *double-anonymous* (you don't know the authors identity and the authors don't know yours), you may realize as you first start reading that you actually do know the authors. If you have a [conflict of interest](https://www.acm.org/publications/policies/conflict-of-interest) with them, email the AE immediately so that they can unassign you from the paper and invite someone else. However, if you merely know the identity of the authors, you do not necessarily need to recuse yourself from reviewing: breached anonymity risks introducing bias towards or against the authors, but perhaps your expertise is essential reviewing and this is a worthwhile compromise. If you're not confident you can manage this bias, you are free to ask the AE to find a different reviewer.
+While all of our submissions are *double-anonymous* (you don't know the authors identity and the authors don't know yours), you may realize as you first start reading that you actually do know the authors. If you have a [conflict of interest](https://www.acm.org/publications/policies/conflict-of-interest) with them, email the AE immediately so that they can unassign you from the paper and invite someone else. However, if you merely know the identity of the authors, you do not necessarily need to recuse yourself from reviewing: breached anonymity risks introducing bias towards or against the authors, but perhaps your expertise is essential for reviewing and this is a worthwhile compromise. If you're not confident you can manage this bias, you are free to ask the AE to find a different reviewer.
 
-Some source of bias aren't necessarily conflicts of interest, but **expertise gaps**. Perhaps you start reading the paper and realize you don't have the expertise to evaluate it after all. If this is the case, write the AE and consult with them. Your expertise may still be valuable given the lack of other available expertise, or you may have a recommendation for a better reviewer. We can't optimize expertise alignment for every submission, but if you see a way to do so without significant delay, it may be worth it.
+Some source of bias aren't necessarily conflicts of interest, but **gaps in expertise**. Perhaps you start reading the paper and realize you don't have the expertise to evaluate it after all. If this is the case, write the AE and consult with them. Your expertise may still be valuable given the lack of other available expertise, or you may have a recommendation for a better reviewer. We can't optimize expertise alignment for every submission, but if you see a way to do so without significant delay, it may be worth it.
 
 Another source of bias is **categorical opposition**. Perhaps now that you've seen the paper up closely, you realize you have a deep opposition to its premises, its methods, or its values. In some cases of conflict values, it might be appropriate for you to review anyway: for example, if a submission perpetuated hate in a way that the EiC and AE overlooked, it might be important for you to strongly critique the work for its positions and argue for its rejection on those grounds. But in other cases of conflicting opinions, it might *not* be appropriate for you to review: for example imagine a paper explored a learning context that involved the C++ programming language, which you despise. That might color your opinion of the work so much that you wouldn't be able to evaluate its merits, which might have nothing to do with the language choice. If you don't feel you can be objective because of such strong feelings, it might be appropriate to recuse yourself.
 
@@ -97,7 +99,7 @@ A few sentences describing:
 PRIOR WORK
 
 A few paragraphs critiquing and/or praising:
-1. How the paper address prior work
+1. How the paper addresses prior work
 2. Any prior work it missed, or praise for its coverage and insightfulness
 
 SOUNDNESS
