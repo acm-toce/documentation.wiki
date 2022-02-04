@@ -4,7 +4,7 @@ Below we discuss the criteria that all reviewers and Associate Editors should us
 
 *The submission is grounded in relevant prior work.*
 
-Papers should both cite relevant prior work and explicitly show how it relates to the paper’s research questions. This includes any available theory, which can be a can be an informative guide in shaping a research question. If there’s theory that’s relevant to a submission, the submission should discuss it. That said, not all types of research will have relevant theory to discuss.
+Papers should both cite relevant prior work and explicitly show how it relates to the paper’s research questions. This includes any available theory, which can be an informative guide in shaping a research question. If there’s theory that’s relevant to a submission, the submission should discuss it. That said, not all types of research will have relevant theory to discuss.
 
 After reading the paper, you should feel more informed about prior literature and how that literature is related to the paper’s contributions. Such coverage of related work might come before a work’s contributions, or it might come after (e.g, connecting a new theory derived from observations to prior work). Don't worry about exactly where it is placed; the important thing is that the work is done in the context of the most relevant prior discoveries.
 
@@ -21,7 +21,7 @@ Identify related work the authors might have missed and include it in your revie
 
 **Do** critique work for...
 
-** ... simply listing papers without meaningfully addressing their relevance to the paper’s questions or innovations. Lists and summaries of work are not sufficient; there should be interpretation and synthesis of prior work in relation to the research question posed.
+* Listing papers without meaningfully addressing their relevance to the paper’s questions or innovations. Lists and summaries of work are not sufficient; there should be interpretation and synthesis of prior work in relation to the research question posed.
 
 # Soundness
 
@@ -31,7 +31,7 @@ The paper should answer the questions it poses, and it should do so with rigor, 
 
 Note that soundness is relative to claims. For example, if a paper claims to have provided evidence of causality, but its methods did not do that, that would be grounds for critique. But if a paper only claimed to have found a correlation, and that correlation is a notable discovery that future work could explain, critiquing it for not demonstrating causality would be inappropriate.
 
-A key part of assessing soundness is having the necessary details about methods and/or how an innovation was constructed. You should be able to understand most of the key details about how the authors conducted their work or made their invention possible. This is key for replication and meta-analysis of studies that come from positivist or post-positivist epistemologies. For interpretivist works, it is also key for what Checkland and Howell called “recoverability” (See Tracy et al. 2010 for a detailed overview for evaluating qualitative work). Focus your critiques on omissions of research process or innovation details that would significantly alter your judgement of the paper’s validity. 
+A key part of assessing soundness is having the necessary details about methods and/or how an innovation was constructed. You should be able to understand most of the key details about how the authors conducted their work or made their invention possible. This is key for replication and meta-analysis of studies that come from positivist or post-positivist epistemologies. For interpretivist works, it is also key for what Checkland and Howell called “recoverability” (See [Tracy et al. 2010](https://doi.org/10.1177/1077800410383121) for a detailed overview for evaluating qualitative work). Focus your critiques on omissions of research process or innovation details that would significantly alter your judgement of the paper’s validity. 
 
 **Do not critique a paper for**...
 
@@ -45,7 +45,7 @@ A key part of assessing soundness is having the necessary details about methods 
 **Do** critique a paper for:
 
 * Omitting details that would support replication or meta-analysis for positivist or post-positivist works, and recoverability for interpretivist works using qualitative methods.
-* Overlooking research published in communities outside of computing education research; just because a method hasn’t been used in computing education literature that it isn’t standard somewhere else. The field draws upon methods from many communities. Look for evidence that the method is used elsewhere.
+* Overlooking research published in communities outside of computing education research; just because a method hasn’t been used in computing education literature doesn't mean that it isn’t standard somewhere else. The field draws upon methods from many communities. Look for evidence that the method is used elsewhere.
 
 # Significance
 
@@ -55,11 +55,11 @@ A submission can meet the previous criteria and still fail to advance what we kn
 
 Also, there should be someone who might find the discovery interesting. It does not have to be interesting to you, and you do not have to be 100% confident that an audience exists. A *possible* audience is sufficient for publication, as reviewers and the editorial board likely does not perfectly reflect the broader audience of readers (especially future readers).
 
-Part of articulating how a submission advances our understanding is offering *interpretations* the significance of a paper’s discoveries. If it makes significant advances, but does not explain what those advances are and why they matter, the paper is not ready for publication. 
+Part of articulating how a submission advances our understanding is offering *interpretations* of the significance of a paper’s discoveries. If it makes significant advances, but does not explain what those advances are and why they matter, the paper is not ready for publication. 
 
 **Do not** critique a submission... 
 
-* Because a single prior work has already published on the topic. Discoveries accumulate over many papers, not just one.
+* Because a single prior work has already been published on the topic. Discoveries accumulate over many papers, not just one.
 * For “only” being a replication. Replications are important.
 * That contributes a new idea but does not yet have everything figured out. Such insight can require multiple papers.
 * For not being generalizable enough; generalizability takes time, and some types of qualitative work don’t intend to be generalizable.
@@ -67,9 +67,9 @@ Part of articulating how a submission advances our understanding is offering *in
 
 **Do** critique a submission for...
 
-* Not summarizing its discoveries
-* Not discussing the significance of its discoveries
-* Interpreting its discoveries in ways that go beyond its evidence and/or arguments
+* Not summarizing its discoveries.
+* Not discussing the significance of its discoveries.
+* Interpreting its discoveries in ways that go beyond its evidence and/or arguments.
 
 # Clarity
 
@@ -85,5 +85,5 @@ Papers need to be clear and concise, both to be comprehensible to diverse audien
 
 # Recommendations
 
-Based on the criteria above, reviewers and Associate Editors selection one of four recommendations: *Accept*, *Accept with Revisions*, *Revise and Resubmit*, or *Reject. You can see the precise meaning of each of these in our [Associate Editor guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-Guidelines#step-6-recommend).
+Based on the criteria above, reviewers and Associate Editors select one of four recommendations: *Accept*, *Accept with Revisions*, *Revise and Resubmit*, or *Reject*. You can see the precise meaning of each of these in our [Associate Editor guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-Guidelines#step-6-recommend).
 
