@@ -74,7 +74,7 @@ Part of articulating how a submission advances our understanding is offering *in
 
 # Clarity
 
-*The submission is written clearly enough to publish.*
+*The submission's writing is clear and concise.*
 
 Papers need to be clear and concise, both to be comprehensible to diverse audiences, but also to ensure the community is not overburdened by verboseness.  We recognize that not all authors are fluent English writers; however, if the paper requires significant editing to be comprehensible to fluent English readers, or it is unnecessarily verbose, it is not yet ready for publication. 
 
