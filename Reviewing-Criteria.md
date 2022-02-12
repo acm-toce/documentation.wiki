@@ -50,7 +50,7 @@ A key part of assessing soundness is having the necessary details about methods 
 
 # Significance
 
-*The submission advances knowledge of computing education of potential interest.*
+*The submission advances knowledge of one or more computing education phenomena.*
 
 A submission can meet the previous criteria and still fail to advance what we know about the phenomena (e.g., a paper well-situated in prior work with sound methods can discover something we already knew with certainty). It is up to the authors to convince you that the discoveries advance our knowledge in some way, whether it’s as incremental as confirming uncertain prior work, or adding a significant new idea.
 
