@@ -38,6 +38,10 @@ We manage submissions in [Manuscript Central](http://mc.manuscriptcentral.com/to
 3. Find a section titled **Manuscripts Pending Review**, where you'll see the papers you're assigned.
 4. Click on the paper's title to view the submission and download its PDF if you like.
 
+# What if the submission isn't accessible?
+
+If the PDF that authors have submitted is not sufficiently accessible, write the Editor-in-Chief and they will request an accessible version from the authors so that you may read the document. (We're working on long-term efforts to help the journal move away from PDFs to more accessible formats, but we're not there yet).
+
 # How do I review a submission?
 
 First, note that there are many [ACM peer review policies](https://www.acm.org/publications/policies). It's important to be aware of these in general, but we will try to include the most relevant ones here.
