@@ -11,6 +11,16 @@ Associate Editors (AEs) are charged with finding reviewers that have expertise i
 
 Sometimes, our community does not have sufficient expertise to review something, or the experts aren't available to review. If we've asked you to review something that's on the edges of your expertise, do your best to use your expertise to make a judgement, but also be mindful to avoid speaking to issues for which you don't have expertise. There's nothing more frustrating than receiving a review that seems to be *performing* expertise where there is none, simply because a reviewer was asked to review.
 
+# May I engage a "shadow" or "ghost" reviewer, such as a student?
+
+No, not as a ghostwriter. We asked you for your expertise and so the review should be from you. 
+
+However, we recognize the critical importance of helping educate doctoral students and other learners about journal reviews and so as long as you maintain the confidentiality of the paper, you are welcome to use the submission as a way of helping others learn to review (e.g., having them write their own opinion, offer feedback on their reviews, and even incorporate some of their critiques in your own review). In fact, we hope this review guide is a helpful resource in scaffolding any peer review learning you facilitate.
+
+As an alternative to this, consider recommending your student or colleague as the reviewer, and then they are welcome to share the submission with you, so that you may better advise them on their review and the reviewing process. We welcome new reviewers into our community and your efforts to support their reviewing practice!
+
+For more on the issue, see this [2019 Nature Article](https://www.nature.com/articles/d41586-019-01533-8) and the research it summarizes on review ghostwriting.
+
 # When is my review due?
 
 Our goal is that every submission receives a recommendation within **90 days of the monthly submission deadline**. The journal staff reviews for basic anonymity and formatting, which takes a few days. The EiC reviews for scope, plagiarism, and high level quality, and then assigns an AE to manage the paper; this takes at least a week, sometimes two if multiple AEs need to be asked. The AE reviews for quality, optimally making desk reject decisions with another AE of their choice, or if they believe it might be publishable, they begin recruiting reviewers. This can take a few weeks.
