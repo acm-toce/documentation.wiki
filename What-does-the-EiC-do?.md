@@ -11,7 +11,7 @@ But there are several other duties they have related to this. Here's a calendar 
 
 # February
 
-* Plan informal SIGCSE gathering. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
+* **Plan informal SIGCSE gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
 
 # March
 
@@ -23,7 +23,7 @@ But there are several other duties they have related to this. Here's a calendar 
 
 * **Documentation audit**. Year-round documentation maintenance will only go so far in preventing this documentation from going stale. Each June, the Editor-in-Chief will review all of these pages for accuracy, and coordinate any revisions with the editorial board and broader research community.
 
-* Plan informal ITiCSE gathering. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
+* **Plan informal ITiCSE gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
 
 # July
 
