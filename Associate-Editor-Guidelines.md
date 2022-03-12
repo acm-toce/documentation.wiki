@@ -109,6 +109,7 @@ You can identify reviewers in many ways:
 * Suggestions from other AEs, which you can solicit on the journal's Discord #board channel
 * Our [Reviewer Pool](https://docs.google.com/spreadsheets/d/19H15ojpSA1bwwgiAWx6Y07_EZ0vnPmg1LQSOe3nTjJs/edit?resourcekey#gid=520898705), which is a simple spreadsheet of people who have expressed interest in reviewing
 * Doing a lightweight literature review to understand the important work on the research topic
+* A senior doctoral student you advise, if you commit to mentoring and guiding them on their review, you are careful to not coerce them into it (intentionally or unintentionally — be mindful of your power), and you do so only occasionally. 
 
 Once you have a list of potential reviewers, verify a few things for each one:
 
