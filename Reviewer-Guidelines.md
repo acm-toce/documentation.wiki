@@ -144,6 +144,10 @@ A paragraph summarizing your recommendation and how the four criteria were weigh
 
 See the Associate Editor guidelines for details on the [four possible recommendation categories](https://github.com/acm-toce/documentation/wiki/Associate-Editor-guidelines#step-5-review-reviews).
 
+# May I sign my review?
+
+Yes. The confidential review process is primarily to serve you as the reviewer; the upside of anonymity is that you may feel more free to fully share your opinion of a submission. However, if you feel that disclosing your identity better serves your ability to evaluate a work, or better aligns with your values as a scholar, feel free to sign your reviews.
+
 # How do I submit my review?
 
 When you are ready to submit your review in Manuscript Central:
