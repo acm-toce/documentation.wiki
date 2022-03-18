@@ -39,10 +39,10 @@ But there are several other duties they have related to this. Here's a calendar 
 
 # September
 
+* **ACM TOCE articles at the SIGCSE Technical Symposium**. The EiC asks the ACM journal administrator for a list of papers and corresponding authors and their email addresses from August 31 of the previous year to September 1 of the current year, and then solicits interest from authors in presenting at SIGCSE. The EiC then works with the Board to rank the papers expressing interest according to the board's opinion of what work would be best to share and discuss at the conference. The EiC then shares the ranked list with the upcoming SIGCSE Technical Symposium program co-chairs and they select from the ranked list and send invitations.
+
 # October
 
 # November
-
-* **ACM TOCE articles at the SIGCSE Technical Symposium**. Ask the ACM journal administrator for a list of papers and corresponding authors and their email addresses from the past year and solicit interest in presenting at the conference. After soliciting interest, distribute list to the upcoming SIGCSE program chairs and they will decide what they have room for, decide who to invite, and send invitations. The request to the chairs can be something like "_Please find attached a spreadsheet containing all of the papers accepted for publication in ACM Transactions on Computing Education during the past year. Per the partnership agreement established between ACM TOCE and ACM SIGCSE, authors of TOCE papers are eligible to present their papers at ACM SIGCSE in “TOCE” paper tracks as scheduling and space constraints allow. The past process has been that the TOCE editor-in-chief sends the program chairs a spreadsheet with all eligible papers from the past year (Nov. 1-Oct. 31), and then the program chairs decide which papers to invite for presentation based on their constraints and programmatic interests._”
 
 # December
