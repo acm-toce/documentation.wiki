@@ -15,6 +15,8 @@ But there are several other duties they have related to this. Here's a calendar 
 
 # March
 
+* **Hold informal SIGCSE gathering**.
+
 # April
 
 # May
@@ -27,9 +29,13 @@ But there are several other duties they have related to this. Here's a calendar 
 
 # July
 
+* **Hold informal ITiCSE gathering**.
+
 * **Plan informal ICER gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
 
 # August
+
+* **Hold informal ICER gathering**.
 
 # September
 
