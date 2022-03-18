@@ -1,4 +1,4 @@
-Below we discuss the criteria that all reviewers and Associate Editors should use to evaluate submissions and why we use those criteria. For a paper to be accepted, it should generally meet *all four* of these criteria well. Meeting any one criterion poorly is grounds for rejection.
+Below we discuss the criteria that all reviewers and Associate Editors should use to evaluate submissions and why we use those criteria. For a paper to be accepted, it should generally meet *all four* of these criteria well. Meeting any one criterion poorly is grounds for rejection. Many of these criteria and guidelines overlap with the recommendations by [Heckman et al. 2022](https://doi.org/10.1145/3470652), which offers helpful recommendations and reviewing rubrics.
 
 # Grounding in Prior Work
 
@@ -47,6 +47,11 @@ A key part of assessing soundness is having the necessary details about methods 
 
 * Omitting details that would support replication or meta-analysis for positivist or post-positivist works, and recoverability for interpretivist works using qualitative methods.
 * Overlooking research published in communities outside of computing education research; just because a method hasn’t been used in computing education literature doesn't mean that it isn’t standard somewhere else. The field draws upon methods from many communities. Look for evidence that the method is used elsewhere.
+* Not clearly identifying the methods used in a study, unless small samples might identify participants.
+* Not providing information about who was studied.
+* Not offering a clear research question, when appropriate.
+* Not describing analysis procedures.
+* Not thoroughly addressing threads to validity.
 
 # Significance
 
