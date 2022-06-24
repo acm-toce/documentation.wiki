@@ -52,6 +52,7 @@ A key part of assessing soundness is having the necessary details about methods 
 * Not offering a clear research question, when appropriate.
 * Not describing analysis procedures.
 * Not thoroughly addressing threads to validity.
+* Not addressing intersectionality in statistical analyses involving identity, either methodologically or in limitations.
 
 # Significance
 
