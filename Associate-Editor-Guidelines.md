@@ -62,16 +62,22 @@ You want to first verify a few things:
 
 Assuming you're eligible, available, and sufficiently expert, you'll next make one of three decisions.
 
-The first possible decision is **Desk Reject**. There are several justifications for desk rejecting a paper at this stage. They include:
+The first possible decision is **Unsubmit**. The EiC uses this in cases where a paper simply is not ready for peer review for one of the following reasons:
 
-* The paper seems out of scope. (The EiC checks this, but may have overlooked a scoping issue).
-* The paper is incomplete.
-* The paper does not meet the most basic standards of coherence.
+  * Egregious, unjustified length
+  * The paper seems out of scope.
+  * The paper is incomplete.
+  * The paper is not sufficiently anonymized. (See the [author guide](https://dl.acm.org/journal/toce/author-guidelines) on what "sufficient" means.)
+
+The EiC checks for all of these before assigning an AE, but they may miss something. If you see one of these issues, consult with the EiC within *one week* of being assigned when possible. If they agree with the issue, they will unassign you from the paper, unsubmit it, and writing the authors about the issue.
+
+The second possible decision is **Desk Reject**. There are several justifications for desk rejecting a paper at this stage. They include:
+
+* The paper does not meet the standards of coherence.
 * The paper does not appear to be research.
-* The paper is not sufficiently anonymized. (See the guidance in the author guide on what "sufficient") means.
 * The paper appears to have a plagiarism issue within the scope of [ACM plagiarism policy](https://www.acm.org/publications/policies/plagiarism-overview); Manuscript Central provides a report of potential plagiarism that might help detect some issues.
 
-If you choose to desk reject, you'll need to triangulate this decision with a second AE of your choice (review the [editorial board](https://dl.acm.org/journal/toce/editorial-board) for a list). Use Manuscript Central's person search to find the secondary AE (email is the most reliable query):
+If you choose to Desk Reject, you'll need to triangulate this decision with a second AE of your choice (review the [editorial board](https://dl.acm.org/journal/toce/editorial-board) for a list). Use Manuscript Central's person search to find the secondary AE (email is the most reliable query):
 
 <img alt="A screenshot of the referee search form." src="https://github.com/acm-toce/documentation/raw/main/Images/mc-person-search.png" />
 
@@ -83,17 +89,9 @@ Set the “_# reviews needed to make decision_" to “1”:
 
 <img alt="A screenshot of the reviews required control." src="https://github.com/acm-toce/documentation/raw/main/Images/mc-reviews-required.png" width="200px" />
 
-Find the referee list at the top of the page and press the _invite_ button to invite the second AE. A popup window will appear with a draft email; modify it to state that you are seeking a second opinion on the paper to decide whether it is suitable for peer review. Request that the opinion be returned within **14 days**. When you receive the secondary AE's opinion, you can choose either to (a) desk reject the paper by returning the "Reject without Review" decision to the EiC with a brief rationale, (b) “unsubmit” the paper (see below), or (c) send the paper out for peer review by assigning reviewers (see below).
+Find the referee list at the top of the page and press the _invite_ button to invite the second AE. A popup window will appear with a draft email; modify it to state that you are seeking a second opinion on the paper to decide whether it is suitable for peer review. Request that the opinion be returned within **14 days**. When you receive the secondary AE's opinion, submit the recommendation to the EiC for review and they will approve the recommendation.
 
-If a paper doesn't justify desk reject, you might also consider recommending **Unsubmit**. This applies to papers that should not be desk rejected, but that have obvious changes that should be made before the paper can be sent out for peer review. Reasons to unsubmit a paper include:
-
-  * Unjustified length
-  * Obvious missing citations of seminal work
-  * An anonymization issue that was overlooked
-
-You can unsubmit the paper through the Manuscript Files tab. When you choose this option, you will be presented with a template letter to the authors. Modify the letter to include a list of specific, clearly stated recommendations that need to be addressed if the authors choose to resubmit. You are expected to return this decision type to authors within **one week**.
-
-If neither of the above are appropriate, then you'll start a peer review process.
+If neither of the above decisions are appropriate, then you'll start a peer review process.
 
 ## Step 3. Invite reviewers
 
