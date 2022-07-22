@@ -11,11 +11,11 @@ But there are several other duties they have related to this. Here's a calendar 
 
 # February
 
-* **Plan informal SIGCSE gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
+* **Plan an informal SIGCSE gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
 
 # March
 
-* **Hold informal SIGCSE gathering**.
+* **Hold an informal SIGCSE gathering**.
 
 # April
 
@@ -25,21 +25,21 @@ But there are several other duties they have related to this. Here's a calendar 
 
 * **Documentation audit**. Year-round documentation maintenance will only go so far in preventing this documentation from going stale. Each June, the Editor-in-Chief will review all of these pages for accuracy, and coordinate any revisions with the editorial board and broader research community.
 
-* **Plan informal ITiCSE gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
+* **Plan an informal ITiCSE gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
 
 # July
 
-* **Hold informal ITiCSE gathering**.
+* **Hold an informal ITiCSE gathering**.
 
-* **Plan informal ICER gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
+* **Plan an informal ICER gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
 
 # August
 
-* **Hold informal ICER gathering**.
+* **Hold an informal ICER gathering**.
 
 # September
 
-* **ACM TOCE articles at the SIGCSE Technical Symposium**. The EiC asks the ACM journal administrator for a list of papers and corresponding authors and their email addresses from August 31 of the previous year to September 1 of the current year, and then solicits interest from authors in presenting at SIGCSE. The EiC then works with the Board to rank the papers expressing interest according to the board's opinion of what work would be best to share and discuss at the conference. The EiC then shares the ranked list with the upcoming SIGCSE Technical Symposium program co-chairs and they select from the ranked list and send invitations.
+* **Send ACM TOCE articles at the SIGCSE Technical Symposium**. The EiC asks the ACM journal administrator for a list of papers and corresponding authors and their email addresses from August 31 of the previous year to September 1 of the current year, and then solicits interest from authors in presenting at SIGCSE. The EiC then works with the Board to rank the papers expressing interest according to the board's opinion of what work would be best to share and discuss at the conference. The EiC then shares the ranked list with the upcoming SIGCSE Technical Symposium program co-chairs and they select from the ranked list and send invitations.
 
 # October
 
