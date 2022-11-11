@@ -9,3 +9,5 @@ Change in any organization is hard; change in a volunteer organization overseen 
 4. Once the EiC takes action, they will solicit volunteers to help with any actions, and work on the project until it is completed, sending out a monthly update alongside any communication about new projects. Some projects maybe be as small as a single line policy change in this repository, all the way to building new infrastructure or advocating for policy change at ACM.
 
 If you have feedback about this change process, feel free to [submit an issue](https://github.com/acm-toce/documentation/issues), and it will be considered as part of the process above.
+
+If you're curious about our current projects, see our [active and backlog priorities](https://github.com/orgs/acm-toce/projects/2/views/1). We try to operate as transparently as possible, but if you see any ways we can be more open in our work, definitely write the editor!
