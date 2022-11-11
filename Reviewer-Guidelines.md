@@ -95,7 +95,7 @@ The journal doesn't advocate any particular strategy; use whatever practice is b
 
 ## Write a review that evaluates the paper against the reviewer criteria
 
-We recommend structuring your review against the reviewing criteria, with a heading for each criterion. This is important for a few reasons:
+We recommend structuring your review using the reviewing criteria above, with a heading for each criterion. This is important for a few reasons:
 
 * Authors will have read the criteria and tried to align their submission with them.
 * Recommendations should be based on the criteria, and so structuring your critiques against the criteria makes the rationale for your judgement more transparent
@@ -143,6 +143,14 @@ A paragraph summarizing your recommendation and how the four criteria were weigh
 ```
 
 See the Associate Editor guidelines for details on the [four possible recommendation categories](https://github.com/acm-toce/documentation/wiki/Associate-Editor-guidelines#step-5-review-reviews).
+
+# What tone should my review have?
+
+Write your review **about the paper**, not the authors. You job isn't to critique them, their decisions, or their knowledge or expertise; it's to critique the document in front of you and the contributions it represents. You likely don't enjoy personal critiques in the reviews you receive, so avoid doing it to others.
+
+Be constructive; that means focusing on what makes the paper worthy of publication and what needs to change to ready it for publication. Your job is to help authors make a plan for eventual successful publication, not to tell them everything they did wrong. We are a community of scholars that supports each other and builds on each others work, and peer review is a part of that.
+
+Finally, lead with love: when you review something, remember that you are potentially writing to a current or future colleague, someone who might look up to you, or someone you look up to. Peer review should be a place where we teach each other and help each other make collective progress, not where we tear each other down through criticism and competition.
 
 # May I sign my review?
 
