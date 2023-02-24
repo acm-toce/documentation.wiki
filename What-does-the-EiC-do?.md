@@ -9,7 +9,11 @@ But there are several other duties they have related to this. Here's a calendar 
 
 # January
 
+* **Schedule February board meeting**
+
 # February
+
+* **Hold board meeting** to build community and discuss journal policy.
 
 * **Plan an informal SIGCSE gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
 
@@ -41,7 +45,11 @@ But there are several other duties they have related to this. Here's a calendar 
 
 * **Send ACM TOCE articles at the SIGCSE Technical Symposium**. The EiC asks the ACM journal administrator for a list of papers and corresponding authors and their email addresses from August 31 of the previous year to September 1 of the current year, and then solicits interest from authors in presenting at SIGCSE. The EiC then works with the Board to rank the papers expressing interest according to the board's opinion of what work would be best to share and discuss at the conference. The EiC then shares the ranked list with the upcoming SIGCSE Technical Symposium program co-chairs and they select from the ranked list and send invitations.
 
+* **Schedule October board meeting**
+
 # October
+
+* **Hold board meeting** to build community and discuss journal policy.
 
 # November
 
