@@ -13,6 +13,7 @@ Associate Editors
 
 About the journal
 * [What does the Editor-in-Chief do?](https://github.com/acm-toce/documentation/wiki/What-does-the-EiC-do%3F)
+* [How are Editor-in-Chief conflicts of interest managed?](https://github.com/acm-toce/documentation/wiki/How-are-conflicts-with-the-Editor%E2%80%90in%E2%80%90Chief-managed%3F)
 * [How does the journal manage change?](https://github.com/acm-toce/documentation/wiki/How-does-the-journal-manage-change%3F)
 * [What infrastructure does the journal use?](https://github.com/acm-toce/documentation/wiki/What-infrastructure-does-the-journal-use%3F)
 * [How does the journal manage communication?](https://github.com/acm-toce/documentation/wiki/How-is-communication-managed%3F)
