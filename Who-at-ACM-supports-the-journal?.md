@@ -7,3 +7,5 @@ The journal and its EiC are supported by the ACM Publications Department staff, 
 * Journal Production Manager (currently Chris Miller of Aptara)
 * Journal Administrator (currently Jamie McCarthy (mailto:Jamie.McCarthy@kwglobal.com), formerly [Gita Delsing](mailto:gita.delsing@kwfco.com)), who manages Manuscript Central and ensures that issues get sent to production.
 * Information Director (currently [Starratt Sheetz](mailto:starratt.scheetz@kwfco.com)), who manages the [ACM TOCE website](http://toce.acm.org).
+
+ACM also funds journal gatherings. For example, we have board meetings at SIGCSE, ICER, and ITICSE, funded by ACM journals. We submit reimbursement requests to the ACM Journals Associate Editor, who supports the Journals Manager.
