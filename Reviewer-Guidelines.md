@@ -68,6 +68,17 @@ Another source of bias is **categorical opposition**. Perhaps now that you've se
 
 There are likely many other reasons why you might decide to decline after accepting. Consult with your AE as any arise (and remember to do so immediately after accepting, to prevent significant delays in the review process).
 
+## Before reading
+
+Reviewing is fraught with implicit biases, assumptions, and unexamined values. We all are prone to these things; it takes explicit effort to identify them, and manage them, to fairly evaluate others' research. One way to manage these biases is to ask yourself these set of questions before reviewing a paper:
+
+* What epistemological frames are you bringing to the evaluation? Are they appropriate for the work?
+* What expertise are you bringing to evaluating the paper? What expertise are you _not_ bringing that might be needed?
+* What is your goal in reviewing the work? (Your primary goal should be identifying reasons to publish, not demonstrating your expertise or finding fatal flaws).
+* How does your identity and positionality enable you to interpret the work's methods and significance? How do they limit your ability to do this?
+
+These are questions to ask yourself _every_ time you review, as they change over time, and the answers may vary by each paper you review.
+
 ## Remind yourself of the reviewing criteria
 
 First, familiarize yourself with the [Author Guidelines](https://dl.acm.org/journal/toce/author-guidelines). Authors are instructed to comply with those and ideally you are consistent with them.
