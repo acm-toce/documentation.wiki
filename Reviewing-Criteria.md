@@ -50,6 +50,7 @@ A key part of assessing soundness is having the necessary details about methods 
 * A lack of a statistically significant difference if the study demonstrates sufficient power to detect a difference; a lack of difference can be discovery too.
 * Not doing more; if the demonstrated claims are sufficiently publishable, then we should publish them (e.g., Don't say “I would publish this if it had also demonstrated knowledge transfer”).
 * Discovering something inconsistent with your experience (e.g., no inexpert, anecdotal judgements such as “I don’t know much about this but I played with it once and it didn’t work”).
+* Expecting generalizability from interpretive work (e.g. requiring demographic information about participants, setting an arbitrary number of observations, reporting inter-rater reliability or code counts, requesting participant IDs for every quote). All of these requests incorrectly apply a positivist frame to interpretive work by expecting evidence that data presented is a presentative of a population. (See [Soden et al.](https://dl.acm.org/doi/pdf/10.1145/3633200) for details on why these are inappropriate).
 
 **Do** critique a paper for:
 
@@ -62,6 +63,8 @@ A key part of assessing soundness is having the necessary details about methods 
 * Not describing analysis procedures.
 * Not thoroughly addressing threads to validity.
 * Not addressing intersectionality in analyses involving identity, either methodologically or in limitations.
+* Not addressing research ethics (see [McGill et al.](https://dl.acm.org/doi/pdf/10.1145/3623762.3633495)
+* Not engaging researcher reflexivity (see [McGill et al.](https://dl.acm.org/doi/pdf/10.1145/3623762.3633495)
 
 # Significance
 
