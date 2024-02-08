@@ -65,8 +65,9 @@ Assuming you're eligible, available, and sufficiently expert, you'll next make o
 The first possible decision is **Unsubmit**. The EiC uses this in cases where a paper simply is not ready for peer review for one of the following reasons:
 
   * Egregious, unjustified length
-  * The paper seems out of scope.
-  * The paper is incomplete.
+  * The paper seems [out of scope](https://dl.acm.org/journal/toce/scope). (The EiC tries to catch these, but may miss some).
+  * The paper is not research, based on the definition we provide in the [journal scope](https://dl.acm.org/journal/toce/scope).
+  * The paper is incomplete (e.g., misses entire discourses in the field, or is missing sections).
   * The paper is not sufficiently anonymized. (See the [author guide](https://dl.acm.org/journal/toce/author-guidelines) on what "sufficient" means.)
 
 The EiC checks for all of these before assigning an AE, but they may miss something. If you see one of these issues, consult with the EiC within *one week* of being assigned when possible. If they agree with the issue, they will unassign you from the paper, unsubmit it, and writing the authors about the issue.
