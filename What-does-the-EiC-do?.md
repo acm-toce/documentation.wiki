@@ -9,7 +9,7 @@ But there are several other duties they have related to this. Here's a calendar 
 
 # January
 
-* **Schedule February board meeting**
+* **Schedule March board meeting**. We hold two of these for different time zones, usually in the first week of March at 7 Pacific (for CST, EST, and CET) and 2 Pacific (for PST, CST, EST, Australasia, and Asia).
 
 # February
 
@@ -41,11 +41,11 @@ But there are several other duties they have related to this. Here's a calendar 
 
 * **Hold an informal ICER gathering**.
 
+* **Schedule October board meeting**. We hold two of these for different time zones, usually in the first third week of October at 7 Pacific (for CST, EST, and CET) and 2 Pacific (for PST, CST, EST, Australasia, and Asia).
+
 # September
 
 * **Send ACM TOCE articles at the SIGCSE Technical Symposium**. The EiC asks the ACM journal administrator for a list of papers and corresponding authors and their email addresses from August 31 of the previous year to September 1 of the current year, and then solicits interest from authors in presenting at SIGCSE. The EiC then works with the Board to rank the papers expressing interest according to the board's opinion of what work would be best to share and discuss at the conference. The EiC then shares the ranked list with the upcoming SIGCSE Technical Symposium program co-chairs and they select from the ranked list and send invitations.
-
-* **Schedule October board meeting**
 
 # October
 
