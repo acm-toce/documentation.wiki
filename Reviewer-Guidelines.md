@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+Please read this, and read it thoroughly. The community counts on you to provide constructive, insightful feedback, and these guidelines reflect the broader communities wishes about how peer review proceed. Thank you!
+
+
 As a group of volunteers ourselves, the ACM TOCE editorial board is incredibly grateful for your volunteer effort! Without our collective effort, peer review would not be possible. We've written this guide to achieve two goals:
 
 1) Make your job easier, by scaffolding reviewing tips and strategies
@@ -37,6 +41,10 @@ Here are some reminder practices that many reviewers have shared with us:
 * Add a reminder on a to do list with a due date one week prior to the review deadline
 * Print the paper out somewhere you will see it regularly as a prominent reminder
 * Rely on the Manuscript Central reminders of upcoming review deadlines
+
+> [!IMPORTANT]
+Please do not "ghost" our editors. They work very hard as volunteers to try to secure reviews, and not responding to their outreach with updates, declines, etc. makes their volunteer work more difficult.
+
 
 # Where do I find submissions assigned to me?
 
@@ -112,6 +120,9 @@ We recommend structuring your review using the reviewing criteria above, with a 
 * Recommendations should be based on the criteria, and so structuring your critiques against the criteria makes the rationale for your judgement more transparent
 * It will help you focus your critiques on the criteria, without unintentionally letting other considerations enter into your reasoning.
 
+> [!IMPORTANT]
+If you choose to deviate from the template below, please do so intentionally, and with good reason. Authors who receive reviews in this format tell us that it helps them better understand reviewers' critiques and the basis for their recommendations.
+
 A typical review might therefore be structured as:
 
 ```
@@ -178,3 +189,6 @@ When you are ready to submit your review in Manuscript Central:
 5. Submit
 
 Your AE will read your review, ensure that it is aligned with the journal's criteria and standards and is sufficiently constructive, and then your job is done. You will receive a notification on the decision on the paper after the AE has received all reviews, made a recommendation to the EiC, and the EiC has made the final decision.
+
+> [!IMPORTANT]
+Thank you again for reviewing! Peer review wouldn't be possible without our collective volunteer efforts.
