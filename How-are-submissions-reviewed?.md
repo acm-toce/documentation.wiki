@@ -27,4 +27,4 @@ After an AE is assigned and accepts, they follow the process described in the [A
 
 AEs are allowed to submit to the journal. Since this creates an obvious conflict of interest, the EiC ensures that AEs are never assigned to edit their own submissions and that they have no visibility into the confidential review process.
 
-The Editor-in-Chief is also allowed to submit to the journal. Since this creates an obvious conflict of interest, these papers are handled  by the EiC selecting an AE to act as proxy EiC, who follows the new submission process above. The EiC has no visibility into the confidential review process.
+Any submission for which the Editor-in-Chief has a conflict of interest (e.g., they are an author on a submission, is at the same institution as an author, is a collaborator with an author) is handled by deputy EiC appointed by the EiC. The deputy EiC follows the submission process above and makes the final decision on the submission. The EiC has no visibility into the confidential review process, no influence over its outcomes, and only receives the same communication about the submission that other authors do.
