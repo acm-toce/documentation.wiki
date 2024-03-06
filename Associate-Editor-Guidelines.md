@@ -16,6 +16,20 @@ All academic communities have evolving standards about rigor. The best way to un
 
 When you first join as n AE, read this carefully. But they will change, so also be sure to participate in discussions about changes.
 
+# How the EiC assigns Associate Editors
+
+A common question that AE's have is why they were assigned something (especially if they're feeling like they're being assigned too much!). Of course, trying to balance AE availability, expertise, and editing commitments with submission volume is far from a science. This is how the EiC tries to balance these things for each monthly submission cycle:
+
+* First, the EiC desk rejects all papers out of scope, so we have a clean list of papers needing AE assignments
+* Next, the EiC identifies all AEs who have 2 or fewer active assignments. (Assignments can go on for months, depending on how long it is taking to get reviews, but we aspire to ensure you aren't managing more than 3 at any given time).
+* The EiC sorts this list by the total number of submissions each EiC has managed over the past 12 months, removing any AEs that have managed more than 12 from consideration. Within each group of number of submissions in the past 12 months, the EiC sorts from fewest active submissions to most.
+* For each submission needing assignment, the EiC scans the sorted AE list for the first available AE with suitable expertise and without apparent conflicts of interest.
+* After all submissions are tentatively assigned, the EiC sends assignments, with rationale for the assignment.
+
+This whole process takes about 2 hours, for the roughly 12-20 submissions we receive each month, about 5-7 minutes per submission.
+
+If there are not enough AEs for the number of submissions needing AEs, or there are not enough AEs with expertise on a topic, the EiC begs AEs with 3 current assignments to take a 4th, and then begins another surge of AE recruiting efforts to try to address the gap.
+
 # Editing submissions
 
 This is the core job of an AE and builds upon an understanding of the journal's reviewing standards. It generally involves the following steps:
