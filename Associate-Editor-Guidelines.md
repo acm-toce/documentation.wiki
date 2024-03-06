@@ -6,7 +6,7 @@ An ACM TOCE Associate Editor (AE) has three responsibilities:
 
 Most of the role's effort goes to #1. However, #2 and #3, while small amounts of time, can be quite important to the broader mission of the journal. Below we discuss how to do each well.
 
-# Understanding the journal standards
+# What are the journal's reviewing standards?
 
 All academic communities have evolving standards about rigor. The best way to understand the standards we try to uphold for ACM TOCE is to read two things:
 
@@ -16,21 +16,21 @@ All academic communities have evolving standards about rigor. The best way to un
 
 When you first join as n AE, read this carefully. But they will change, so also be sure to participate in discussions about changes.
 
-# How the EiC assigns Associate Editors
+# Why was I assigned as Associate Editor for this paper?
 
 A common question that AE's have is why they were assigned something (especially if they're feeling like they're being assigned too much!). Of course, trying to balance AE availability, expertise, and editing commitments with submission volume is far from a science. This is how the EiC tries to balance these things for each monthly submission cycle:
 
 * First, the EiC desk rejects all papers out of scope, so we have a clean list of papers needing AE assignments
 * Next, the EiC identifies all AEs who have 2 or fewer active assignments. (Assignments can go on for months, depending on how long it is taking to get reviews, but we aspire to ensure you aren't managing more than 3 at any given time).
-* The EiC sorts this list by the total number of submissions each EiC has managed over the past 12 months, removing any AEs that have managed more than 12 from consideration. Within each group of number of submissions in the past 12 months, the EiC sorts from fewest active submissions to most.
-* For each submission needing assignment, the EiC scans the sorted AE list for the first available AE with suitable expertise and without apparent conflicts of interest.
+* The EiC sorts this list first by the total number of submissions each AE has managed over the past 12 months, removing any AEs that have managed more than 12 from consideration. Within each group of number of submissions in the past 12 months, the EiC sorts from fewest active submissions to most.
+* Going through each submission needing assignment, in order of submission, the EiC scans the sorted AE list for the first available AE with suitable expertise and without apparent conflicts of interest.
 * After all submissions are tentatively assigned, the EiC sends assignments, with rationale for the assignment.
 
 This whole process takes about 2 hours, for the roughly 12-20 submissions we receive each month, about 5-7 minutes per submission.
 
 If there are not enough AEs for the number of submissions needing AEs, or there are not enough AEs with expertise on a topic, the EiC begs AEs with 3 current assignments to take a 4th, and then begins another surge of AE recruiting efforts to try to address the gap.
 
-# Editing submissions
+# What is the Associate Editor's process?
 
 This is the core job of an AE and builds upon an understanding of the journal's reviewing standards. It generally involves the following steps:
 
@@ -206,13 +206,13 @@ Use Manuscript Central to enter your meta-review and recommendation. You'll crea
 
 If the authors decide to make revisions, they submit a revised manuscript along with a detailed cover letter that summarizes changes and responds to the points raised in the reviews and meta-review. Read the cover letter, review the summary of changes, and repeat the process above again, defaulting to the original AE and reviewers, until either the author does not return with a satisfactory revision or the paper is accepted. If you need to recruit a new reviewer, return to your ranked list of potential reviewers for ideas.
 
-# Contributing to journal policy
+# How can I contribute to journal policy?
 
 There are countless ideas about how to make peer review better; we've captured many of these priorities in this repositories [issue tracker](https://github.com/acm-toce/documentation/issues). The EiC captures, prioritizes, and works through these issues through a [lightweight change process](https://github.com/acm-toce/documentation/wiki/How-does-the-journal-manage-change%3F) that involves feedback from the editorial board and the broader community. 
 
 Part of your role as an AE is responding to change proposals brought forth by the EiC. If a change proposal is particularly exciting to you, volunteer to collaborate with the EiC to help shape, revise, and implement the change.
 
-# Helping attract submissions and share published work
+# How can I help make the journal visible?
 
 On occasion, the EiC will ask the board to help share the journal to the computing education research community and also share work published in the journal. This might include:
 
