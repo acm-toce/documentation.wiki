@@ -86,13 +86,13 @@ The first possible decision is **Reject without Review**. The EiC is supposed to
 
 If you see one of these issues, consult with the EiC within *one week* of being assigned when possible. If they agree with the issue, they will unassign you from the paper and reject it without review, explaining the rationale to the authors.
 
-The second possible decision is **Reject**. This is different from **Reject without Review** in that you will solicit a review from a second AE, and so it is technically reviewed, but only by one other person. These are reasons you might reject:
+The second possible decision is **Reject**. This is different from **Reject without Review** in that you will solicit a review from a second AE, and so it is technically reviewed, but only by one other person, to get at least one more opinion on your judgement. These are reasons you might choose to **Reject**:
 
   * The paper has critical flaws that make it highly unlikely to be reviewed favorably. (The rationale for this is that we need to be judicious with the community's limited reviewing capacity).
   * Egregious, unjustified length. (There is no limit theoretically, but there are a variety of reasons why something might be appropriate, including verbosity, or something being the wrong genre, like a book or dissertation).
   * The paper is missing crucial relevant discourses (e.g., missing entire communities of work, as opposed to one or two references).
 
-If you choose to Reject, think of the review process as the same as with any other submission, but instead of finding three reviews, you're finding *one*, and instead of recruiting from the broader community, you're recruiting an Associate Editor from the editorial board. Once you get a review from another AE, you'll submit a recommendation to the Editor as normal, and the Editor will make the official Reject without Review decision. Authors will see your recommendation, the AE review you solicited, and the Editor's decision letter.
+If you choose to **Reject**, think of the review process as the same as with any other submission, but instead of finding three reviews, you're finding *one*, and instead of recruiting from the broader community, you're recruiting an Associate Editor from the editorial board. Once you get a review from another AE, you'll submit a recommendation to the Editor as normal, and the Editor will make the official Reject without Review decision. Authors will see your recommendation, the AE review you solicited, and the Editor's decision letter.
 
 To do this, your first step is to invite an AE to review. Review the [editorial board](https://dl.acm.org/journal/toce/editorial-board) for a list. Use Manuscript Central's person search to find the secondary AE (email is the most reliable query):
 
