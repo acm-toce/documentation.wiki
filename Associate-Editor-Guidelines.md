@@ -172,12 +172,19 @@ If in the middle of the review process, you or an author notices an issue that s
 
 When a review arrives, check it for a few things:
 
+* Ensure the review has a justification for its recommendation (empty reviews are unacceptable).
 * Ensure it uses the review form integrated into the Manuscript Central System. If reviewers ignored certain criteria, write them back and ask them to complete the review.
-* Ensure it complies with our (forthcoming) reviewer guidelines.
-* Ensure it is sufficiently clear that authors who are non-native English speakers will understand it.
+* Ensure it complies with our (forthcoming) reviewer guidelines. If it doesn't, write them back and ask them to revise the review.
 * Ensure it is free of major spelling and grammar errors.
 
-Don't hesitate to write reviewers back and ask for revisions. It is important that authors see ACM TOCE as a source of highly insightful, constructive, and fair critique.
+Don't hesitate to write reviewers back and ask for revisions; it can be hard to get reviews at all, let alone high quality reviews, given the weak incentives to review, but it is our duty to ensure that reviews are sufficient, fair, and clear, so that authors see ACM TOCE, and our community in general, as a source of highly insightful, constructive, and fair critique.
+
+Note that there is a difference between reviews that could be improved, and reviews that are _harmful_ to authors. Examples of harm include:
+
+* Personal attacks on authors' identities, expertise, knowledge, or choices (as compared to critiques on a manuscript)
+* Racist, sexist, homophobic, transphobic, or ableist rationales for rejecting research
+
+We should not share such reviews unfiltered &mdash; reviewers do not have a right to have their voice heard if it is ultimately destructive to our research community. That said, making judgements about such content is not always easy. Consult with the EiC if you have questions about ideas, statements, or phrasing of reviews. We can identify an appropriate remedy, including asking the reviewer to revise their review, discarding the review, or sharing the review with editorial caveats.
 
 ## Step 6. Recommend
 
