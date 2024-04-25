@@ -114,7 +114,7 @@ The journal doesn't advocate any particular strategy; use whatever practice is b
 
 ## Write a review that evaluates the paper against the reviewer criteria
 
-We recommend structuring your review using the reviewing criteria above, with a heading for each criterion. This is important for a few reasons:
+We ask that you structure your review using the reviewing criteria above, with a heading for each criterion. This is important for a few reasons:
 
 * Authors will have read the criteria and tried to align their submission with them.
 * Recommendations should be based on the criteria, and so structuring your critiques against the criteria makes the rationale for your judgement more transparent
@@ -160,11 +160,14 @@ A few paragraphs critiquing and/or praising:
 
 RECOMMENDATION
 
-A paragraph summarizing your recommendation and how the four criteria were weighed.
+1. A paragraph summarizing your recommendation and how the four criteria were weighed.
+1. A list of concrete changes you would recommend authors make to better meet the criteria, if you view that as feasible.
 
 ```
 
 See the Associate Editor guidelines for details on the [four possible recommendation categories](https://github.com/acm-toce/documentation/wiki/Associate-Editor-guidelines#step-5-review-reviews).
+
+Note that many reviewers submit reviews that do not follow these guidelines, often submitting one sentence, one paragraph critiques that do not address the criteria above, or address other criteria outside our journal's consideration. This is unacceptable, harms the reviewer's reputation, harms the journal's reputation, and harms the quality of scholarship in our community. Please do not do this :)
 
 # What tone should my review have?
 
