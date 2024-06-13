@@ -208,7 +208,7 @@ Possible recommendations include:
 
 * **Reject**. The submission will not be acceptable without substantial revision, and should not be further reviewed.
 
-Use Manuscript Central to enter your meta-review and recommendation. You'll create a draft email that includes these, and then submit it to the EiC for review and approval. The EiC makes a final decision on the paper, based on the reviews and the meta-review, generally within one week of receipt of the AE’s recommendation. The EiC ultimately communicates this decision to the authors, along with the reviews and AE meta-review. 
+Use Manuscript Central to enter your meta-review and recommendation. Be sure to address your recommendation to the EiC and about the manuscript, as opposed to the authors, and about them. You'll submit the recommendation to the EiC for review and approval. The EiC makes a final decision on the paper, based on the reviews and the meta-review, generally within one week of receipt of the AE’s recommendation. The EiC ultimately communicates this decision to the authors, along with the reviews and AE meta-review. If the EiC disagrees, they will engage in a discussion with you about the decision.
 
 ## Step 7. Handle revisions
 
