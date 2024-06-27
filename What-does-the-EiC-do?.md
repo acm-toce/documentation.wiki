@@ -37,6 +37,8 @@ But there are several other duties they have related to this. Here's a calendar 
 
 * **Plan an informal ICER gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
 
+* **Begin formation of the [Distinguished Paper](Distinguished-Paper-Award) selection committee**. The committee should be formed by the beginning of September.
+
 # August
 
 * **Hold an informal ICER gathering**.
