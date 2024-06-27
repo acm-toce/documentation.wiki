@@ -1,11 +1,10 @@
 The journal and its EiC are supported by the ACM Publications Department staff, including:
 
-* Journals Manager (~~currently [Laura Lander](mailto:lander@hq.acm.org)~~, new hire TBD), oversees all ACM journals, keeps workflows consistent, offers ACM supports in consultation with the EiC, including journal promotion.
-* Associate Director of Publications (currently Sara Kata Heukerott (heukerott@hq.acm.org), interim journals manager).
-* Senior Associate Editor (currently Allison DeVille). Supports Journals Manager.
-* Associate Editor (currently Stacey Schick). Supports Journals Manager.
-* Journal Production Manager (currently Chris Miller of Aptara)
-* Journal Administrators: [Gita Delsing](mailto:gita.delsing@kwglobal.com), [Cheyenne Kauha](Cheyenne.kauha@kwglobal.com), who manages Manuscript Central and ensures that issues get sent to production.
-* Information Director (currently [Starratt Sheetz](mailto:starratt.scheetz@kwfco.com)), who manages the [ACM TOCE website](http://toce.acm.org).
+* Journals Manager (~~currently [Laura Lander](mailto:lander@hq.acm.org)~~, new hire TBD), .
+* Associate Director of Publications, oversees all ACM journals, keeps workflows consistent, offers ACM supports in consultation with the EiC, including journal promotion.
+* Senior Associate Editor. Supports Journals Manager.
+* Journal Administrators ([Gita Delsing](mailto:gita.delsing@kwglobal.com), [Cheyenne Kauha](Cheyenne.kauha@kwglobal.com)) manage Manuscript Central and ensures that issues get sent to production.
+
+To see current ACM staff in these roles, check the [Publications contacts page](https://authors.acm.org/contact-us).
 
 ACM also funds journal gatherings. For example, we have board meetings at SIGCSE, ICER, and ITICSE, funded by ACM journals. We submit reimbursement requests to the ACM Journals Associate Editor, who supports the Journals Manager.
