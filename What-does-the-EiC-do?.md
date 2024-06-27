@@ -39,6 +39,8 @@ But there are several other duties they have related to this. Here's a calendar 
 
 * **Begin formation of the [Distinguished Paper](Distinguished-Paper-Award) selection committee**. The committee should be formed by the beginning of September.
 
+* **Broadcast nominations to the committee**. Send a message on social media and the SIGCSE-members list with a list of eligible papers, soliciting nominations.
+
 # August
 
 * **Hold an informal ICER gathering**.
