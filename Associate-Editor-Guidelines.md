@@ -200,7 +200,7 @@ Try to frame your critiques as constructively as possible, focusing on the merit
 
 Possible recommendations include:
 
-* **Accept**. You think the paper is ready to publish, without revision. You might recommend minor changes to fix typographical errors or improve clarity. This decision type is extremely rare on the first try, but is possible, especially for a paper that might have been a resubmission from a conference or different journal.
+* **Accept**. You think the paper is ready to publish, without revision. You might recommend minor changes to fix typographical errors or improve clarity. This decision type is extremely rare on the first try, but is possible, especially for a paper that might have been a resubmission from a conference or different journal. ## Step 8. Once a paper receives an `Accept` decision, it is eligible for the [ACM TOCE Distinguished Paper Award](Distinguished-Paper-Award). Read the criteria, and if you believe it should be awarded, include a nomination statement in the *confidential comments to the editor* field.
 
 * **Accept with Revisions**. There are some revisions you think are necessary and would like to review them before publication, but not send them out again for review. Authors are given up to 60 days to resubmit a new version of the paper that incorporates the revisions recommended by the editors and reviewers. Because the revisions to the paper are minor, the revised manuscript is not sent out for a second round of peer review. Instead, the associate editor evaluates the changes and renders a decision. Note that a paper may generally receive a decision of "Accept with Revisions" only once.
 
@@ -213,6 +213,7 @@ Use Manuscript Central to enter your meta-review and recommendation. Be sure to 
 ## Step 7. Handle revisions
 
 If the authors decide to make revisions, they submit a revised manuscript along with a detailed cover letter that summarizes changes and responds to the points raised in the reviews and meta-review. Read the cover letter, review the summary of changes, and repeat the process above again, defaulting to the original AE and reviewers, until either the author does not return with a satisfactory revision or the paper is accepted. If you need to recruit a new reviewer, return to your ranked list of potential reviewers for ideas.
+
 
 # How can I contribute to journal policy?
 
