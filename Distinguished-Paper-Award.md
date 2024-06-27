@@ -32,7 +32,7 @@ Nominations should be sent to the editor-in-chief, and include the following:
 
 If the nominator is a reviewer or Associate Editor, they may simply include a <=250 word nomination statement in the confidential comments to the editor.
 
-The EiC will organize these nominations throughout the eligibility period.
+The EiC will organize these nominations throughout the eligibility period in a [board-restricted spreadsheet](https://docs.google.com/spreadsheets/d/1M1tHrC3S-hlSkiSFbYECscMvbureDtPzKH1IkJeLVbY/edit?usp=sharing) in the journal's Google Shared Drive.
 
 # Selection
 
