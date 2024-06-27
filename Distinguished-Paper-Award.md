@@ -42,7 +42,13 @@ As the TOCE Editorial Board is fluid, if someone leaves the board during its dec
 
 If any member of the selection committee has a real or perceived conflict of interest with authors of nominated papers (e.g. committee members must not share an institution with any authors of any nominated papers, must not be close collaborators with any of the authors, etc.) they will notify the EiC and be replaced with an alternate.
 
-Decisions. The EiC or Deputy EiC will provide the committee with a packet of the eligible published papers and their nominations. The Committee will use the criteria described above to select a nominated paper that best exemplifies the criteria. They must provide the decision to the EiC by the end of October, in time to include the winners in the process for SIGCSE Technical Symposium speaker invitations.
+The EiC or Deputy EiC will provide the committee with a packet of the eligible published papers and their nominations. The Committee will use the criteria described above to select a nominated paper that best exemplifies the criteria. They must provide the decision to the EiC by the end of October, in time to include the winners in the process for SIGCSE Technical Symposium speaker invitations. While the award committee chair ultimately decides the process, the following steps are recommended:
+
+1. Committee members review the criteria on this page and meet to discuss their interpretation of the criteria
+2. Committee members independently and privately read each nominated paper in relation to the criteria, decide whether each meets the award criteria, and develop a ranking and rationale
+3. Committee members meet one last time to share rankings and attempt to arrive at consensus on the awarded papers
+
+If the committee does not believe any nominated papers meet the criteria, or cannot come to consensus on award papers, no papers are award for the year.
 
 # Announcement
 
