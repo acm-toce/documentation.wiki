@@ -1,4 +1,4 @@
-Each Friday, the Editor-in-Chief (EiC) conducts editing activities on the [ACM TOCE Manuscript Central](https://mc.manuscriptcentral.com/toce) website's EiC-Admin tab, which provides a view of all submissions for which the EiC does not have a conflict of interest.
+Once a week, the Editor-in-Chief (EiC) conducts editing activities on the [ACM TOCE Manuscript Central](https://mc.manuscriptcentral.com/toce) website's EiC-Admin tab, which provides a view of all submissions for which the EiC does not have a conflict of interest.
 
 On a weekly basis, they will:
 
@@ -10,7 +10,7 @@ On a weekly basis, they will:
   * Communicate with the AE via Manuscript Central if their recommendation or the reviews are out of compliance with the journal's reviewing guidelines or there are other concerns.
   * Once the AE's draft email is final, correct any typos and send the decision to the corresponding authors.
 
-On the first Friday of each month, the EiC will also review new submissions. This happens monthly for a few reasons: 1) it gives a deadline for authors to target, 2) it helps keep the editing workload more predictable for the EiC and Associate Editors (AEs), and 3) it sets a healthy pace for review assignment (which should take about 1 month), reviewing (which should take about 1 month), and recommendation (which should take less than a month). Overall, this pace creates a roughly 3-month cycle for a paper.
+On the first Thursday of each month, the EiC will also process new submissions. This happens monthly for a few reasons: 1) it gives a due date for authors to target, 2) it helps keep the editing workload more predictable for the EiC and Associate Editors (AEs), and 3) it sets a healthy pace for review assignment (which should take about 1 month), reviewing (which should take about 1 month), and recommendation (which should take less than a month). Overall, this pace creates a roughly 3-month cycle for a paper.
 
 New submissions are processed by the EiC as follows:
 
@@ -27,4 +27,4 @@ After an AE is assigned and accepts, they follow the process described in the [A
 
 AEs are allowed to submit to the journal. Since this creates an obvious conflict of interest, the EiC ensures that AEs are never assigned to edit their own submissions and that they have no visibility into the confidential review process.
 
-Any submission for which the Editor-in-Chief has a conflict of interest (e.g., they are an author on a submission, is at the same institution as an author, is a collaborator with an author) is handled by deputy EiC appointed by the EiC. The deputy EiC follows the submission process above and makes the final decision on the submission. The EiC has no visibility into the confidential review process, no influence over its outcomes, and only receives the same communication about the submission that other authors do.
+EiCs are also allowed to submit to the journal, as are authors who have a conflict of interest with the EiC (institutional, collaborative, personal). Any submission for which the EiC-Chief has a conflict of interest is handled by Deputy EiC. The Deputy follows the submission process above and makes the final decision on the submission. The EiC has no visibility into the confidential review process, no influence over its outcomes, and only receives the same communication about the submission that other authors do.
