@@ -95,6 +95,8 @@ The second possible decision is **Reject**. This is different from **Reject with
 
 If you choose to **Reject**, think of the review process as the same as with any other submission, but instead of finding three reviews, you're finding *one*, and instead of recruiting from the broader community, you're recruiting an Associate Editor from the editorial board. Once you get a review from another AE, you'll submit a recommendation to the Editor as normal, and the Editor will make the official Reject without Review decision. Authors will see your recommendation, the AE review you solicited, and the Editor's decision letter.
 
+If you do not believe you need a second opinion, you may submit a recommendation with zero other reviews. Only do this when you believe the grounds for rejection is unambiguous, and is extremely unlikely to be judged differently by another editor.
+
 To do this, your first step is to invite an AE to review. Review the [editorial board](https://dl.acm.org/journal/toce/editorial-board) for a list. Use Manuscript Central's person search to find the secondary AE (email is the most reliable query):
 
 <img alt="A screenshot of the referee search form." src="https://github.com/acm-toce/documentation/raw/main/Images/mc-person-search.png" />
