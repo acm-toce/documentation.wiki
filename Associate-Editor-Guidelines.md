@@ -89,8 +89,8 @@ If you see one of these issues, consult with the EiC within *one week* of being 
 The second possible decision is **Reject**. This is different from **Reject without Review** in that you will solicit a review from a second AE, and so it is technically reviewed, but only by one other person, to get at least one more opinion on your judgement. These are reasons you might choose to **Reject**:
 
   * Unjustified length. (There is no set limit, but there are a variety of reasons why something might be appropriate, including verbosity, or something being the wrong genre, like a book or dissertation. Note that qualitative work is _always_ longer than quantitative work, and this its extra length is justified).
-  * The paper is missing crucial relevant discourses (e.g., missing entire communities of work, as opposed to one or two references).
-  * The paper is major details essential for evaluating the work (e.g., no methods, no results) 
+  * The paper is missing essential  relevant discourses (e.g., missing entire communities of work, as opposed to one or two references).
+  * The paper is missing major details essential for evaluating the work (e.g., no methods, no results) 
   * The paper starts from premises that have been deeply, unequivocally refuted by a consensus of prior work (e.g., the Earth is flat)
 
 If you choose to **Reject**, think of the review process as the same as with any other submission, but instead of finding three reviews, you're finding *one*, and instead of recruiting from the broader community, you're recruiting an Associate Editor from the editorial board. Once you get a review from another AE, you'll submit a recommendation to the Editor as normal, and the Editor will make the official Reject without Review decision. Authors will see your recommendation, the AE review you solicited, and the Editor's decision letter.
