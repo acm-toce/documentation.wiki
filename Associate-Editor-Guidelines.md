@@ -156,10 +156,18 @@ After sending out three invitations, your task is done until you hear back from 
 
 If you run out of potential reviewers, and everyone is declining, there are a few options: 
 
-* _Reduce the number of required reviews to 2_. Before you do this, write the EiC to verify that this is okay in this case. You should have exhausted all of your options before doing this.
 * _Invite an expert AE to review_. Explain the situation, and see if they are willing.
-* _Invite the EiC to review_. If they have sufficient expertise, it is ultimately their responsibility to evaluate submissions, and so are one fallback.
-* _Unsubmit the paper_. If it really is impossible to review the work, it is reasonable for the EiC to notify the authors that they were unable to find volunteers to review, and return the work to the authors for potential submission elsewhere.
+* _Invite the EiC to review_. If they have sufficient expertise, it is ultimately their responsibility to evaluate submissions, and so are one possible fallback.
+
+If you cannot find a third review, and you've met the following conditions, it is acceptable to submit a recommendation with only two reviews:
+
+* The two reviews are of adequate quality AND
+* The two reviews are mostly in agreement AND
+* The AE is willing to write a more substantial recommendation that is essentially a review and recommendation combined AND
+* You have invited and received declines for at least 9 people
+* The paper has been in review for more than 6 months
+
+This policy balances expediency with fairness. Sometimes the EiC will ask authors for their preference as well.
 
 ## Step 4. Remind reviewers
 
