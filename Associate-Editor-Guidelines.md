@@ -83,6 +83,7 @@ The first possible decision is **Reject without Review**. The EiC is supposed to
   * The paper is not sufficiently anonymized. (See the [author guide](https://dl.acm.org/journal/toce/author-guidelines) on what "sufficient" means.)
   * The paper is so incoherent that no reviewer will understand it.
   * The paper appears to have a plagiarism issue within the scope of [ACM plagiarism policy](https://www.acm.org/publications/policies/plagiarism-overview); Manuscript Central provides a report of potential plagiarism that might help detect some issues.
+  * The paper is an extension of prior work that does not meet [requirements for extensions](https://dl.acm.org/journal/toce/author-guidelines#priorpublication).
 
 If you see one of these issues, consult with the EiC within *one week* of being assigned when possible. If they agree with the issue, they will unassign you from the paper and reject it without review, explaining the rationale to the authors.
 
