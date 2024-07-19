@@ -53,3 +53,7 @@ If the committee does not believe any nominated papers meet the criteria, or can
 # Announcement
 
 The award form will be a physical plaque, mailed to the authors of the awarded paper(s). The award will be announced at the first TOCE Session at the SIGCSE Technical Symposium and on the TOCE website where a register of all past award winners will be maintained. Authors of award winning papers will be eligible for an invitation to present their paper at a TOCE session, assuming capacity is available at the Technical Symposium.
+
+# Archiving
+
+Awarded papers will appear on the ACM TOCE Digital Library page and also noted in the digital library on the awarded paper's page. The EiC notifies the production team of the award, enabling the award badge.
