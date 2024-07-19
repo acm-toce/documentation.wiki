@@ -99,6 +99,10 @@ There are a few other benefits to reading the review criteria before reading the
 * It can help you structure notes while reading in ways that align with the reviewing criteria.
 * It can help structure your review against the criteria, helping AEs and authors more easily under your critiques.
 
+## Read the cover letter
+
+Authors often attach a cover letter with important context for the submission, including any details about prior submissions related to the current submission. Make sure you know this context before reading the paper. If the paper is a prior submission, be sure to read [the policy](https://dl.acm.org/journal/toce/author-guidelines#priorpublication) on what constitutes a sufficient extension of prior work.
+
 ## Read the paper
 
 There are many different reading practices. Here are some that reviewers have shared with us:
