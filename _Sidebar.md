@@ -10,6 +10,7 @@ Reviewers
 Associate Editors
 * [How do I become an Associate Editor?](https://github.com/acm-toce/documentation/wiki/How-do-I-become-an-Associate-Editor%3F)
 * [Associate Editor guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-guidelines)
+* [Editorial Board composition](https://github.com/acm-toce/documentation/wiki/Editorial-Board-composition)
 
 About the journal
 * [What does the Editor-in-Chief do?](https://github.com/acm-toce/documentation/wiki/What-does-the-EiC-do%3F)
