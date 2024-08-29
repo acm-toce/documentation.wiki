@@ -8,5 +8,6 @@ Because board members come and go, meeting this requirements is an ongoing proce
 
 - [ ] Check monthly to identify any gaps in expertise or epistemic coverage and overall board capacity, and if necessary, broadcast board needs to the community to see if anyone is interested in serving on the board.
 - [ ] Check monthly with board members whose requested terms have expired, notifying them and giving them the opportunity to renew if their expertise is still needed.
+- [ ] If a new research area emerges (often indicated by submissions for which no board member has suitable expertise), attempt to identify two new AEs with suitable education research and peer expertise to help with the area. Sometimes, authors of papers in the new area are suitable candidates. Add the area to the journal's scope, add the new AE's to the board, and consider a special issue that highlights the area to the board.
 
 These are easy to forget; EiCs should set up recurring reminders to do these two board composition tasks.
