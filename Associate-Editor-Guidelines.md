@@ -164,8 +164,7 @@ If you cannot find a third review, and you've met the following conditions, it i
 
 * The two reviews are of adequate quality AND
 * The two reviews are mostly in agreement AND
-* The AE is willing to write a more substantial recommendation that is essentially a review and recommendation combined AND
-* You have invited and received declines or no reply from at least 5 people OR your recommendation would be Revise & Resubmit, Accept with Revisions, or Accept
+* The AE is willing to write a more substantial recommendation that is essentially a review and recommendation combined
 
 This policy balances expediency with fairness. Sometimes the EiC will ask authors for their preference as well.
 
