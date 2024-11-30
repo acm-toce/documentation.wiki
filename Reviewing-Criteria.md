@@ -61,7 +61,7 @@ A key part of assessing soundness is having the necessary details about methods 
 * Not providing information about who was studied.
 * Not offering a clear research question, when appropriate.
 * Not describing analysis procedures.
-* Not thoroughly addressing threads to validity.
+* Not thoroughly addressing threats to validity.
 * Not addressing intersectionality in analyses involving identity, either methodologically or in limitations.
 * Not addressing research ethics (see [McGill et al.](https://dl.acm.org/doi/pdf/10.1145/3623762.3633495))
 * Not engaging researcher reflexivity (see [McGill et al.](https://dl.acm.org/doi/pdf/10.1145/3623762.3633495))
