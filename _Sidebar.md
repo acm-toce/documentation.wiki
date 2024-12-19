@@ -6,6 +6,7 @@ Reviewers
 * [Volunteer to review](https://github.com/acm-toce/documentation/wiki/Volunteer-to-review)
 * [Reviewer guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines)
 * [Reviewing criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria)
+* [Book review criteria](Book-review-criteria)
 
 Associate Editors
 * [How do I become an Associate Editor?](https://github.com/acm-toce/documentation/wiki/How-do-I-become-an-Associate-Editor%3F)
