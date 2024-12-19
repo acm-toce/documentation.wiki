@@ -12,7 +12,7 @@ All academic communities have evolving standards about rigor. The best way to un
 
 * The [Author Guidelines](https://dl.acm.org/journal/toce/author-guidelines). Read these to understand how we communicate our expectations to authors. These evolve over time as the board discusses and debates new standards.
 * The [Reviewer Guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines). Read these to understand how reviewers are guided to work with you and conduct their review.
-* The [Reviewing Criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria). Read these to understand the judgments we expect you and reviewers to make about submissions. These are mirrored in the author guidelines.
+* The [Reviewing Criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria). Read these to understand the judgments we expect you and reviewers to make about research submissions. These are mirrored in the author guidelines.
 
 When you first join as an AE, read this carefully. But they will change, so also be sure to participate in discussions about changes, and refer back for the latest guidance.
 
@@ -34,19 +34,24 @@ If there are not enough AEs for the number of submissions needing AEs, or there 
 
 This is the core job of an AE and builds upon an understanding of the journal's reviewing standards. It generally involves the following steps:
 
-1. Read the paper
-2. Decide whether to review
-3. Invite reviewers
-4. Remind reviewers
-5. Review reviews
-6. Make a recommendation
-7. Handle revisions
+1. Note the submission category
+2. Read the paper
+3. Decide whether to review
+4. Invite reviewers
+5. Remind reviewers
+6. Review reviews
+7. Make a recommendation
+8. Handle revisions
 
-Steps 1-6 above should ideally take no more than **90 days**.
+Steps 1-7 above should ideally take no more than **90 days**.
 
 Each of these contains some important steps. **Note**: feel free to reach out to the EiC at _any_ time for guidance on any of these steps (Discord or email). It's better that we collaborate on this process than do it alone.
 
-## Step 1. Read the paper
+## Step 1. Note the submission category
+
+While most of our papers are research papers, some are book reviews, and we may have more categories in the future. We follow roughly the same process below, with minor deviations that we note below.
+
+## Step 2. Read the paper
 
 When you first receive an assignment from the EiC, log in to Manuscript Central:
 
@@ -72,7 +77,7 @@ You want to first verify a few things:
 
 * *Are you available to edit?*  As an AE, you should commit to editing assignments from the EiC, but there are many reasons why you might not be available. Don't hesitate to reply to the EiC and explain the situation; burnout is the last thing we want to drive a peer review process.
 
-## Step 2. Decide whether to review
+## Step 3. Decide whether to review
 
 Assuming you're eligible, available, and sufficiently expert, you'll next make one of two decisions.
 
@@ -116,9 +121,12 @@ Remember that when you desk reject, the author is only receiving feedback from t
 
 If neither of the above decisions are appropriate, then you'll start a peer review process.
 
-## Step 3. Invite reviewers
+## Step 4. Invite reviewers
 
 If you've decided to review a paper, your first job is to solicit **three high quality reviews** within **1 month** of submission. The goal is to find reviewers that can offer expert opinions on the work and do not have a conflict of interest with the author. Ideally, all three reviewers would be world experts on the topic (though this is frequently not possible).
+
+> [!IMPORTANT]  
+> If the submission is a book review, we only require **two** reviewers, instead of the standard three.
 
 To begin, start by making a list of at least 6 potential reviewers, ideally more, as some might be conflicts and some might decline. Construct your list entirely in Manuscript Central so that if someone else needs to take over your work, they have access to the research you've done to find potential reviewers.
 
@@ -139,7 +147,7 @@ Once you have a list of potential reviewers, verify a few things for each one:
 * The group of reviewers cover the necessary expertise for evaluating the work (literature, methods, phenomena)
 * They are not already reviewing more than 1 or 2 papers for the journal
 
-Rank the list by expertise, and then assign the top three on your list in Manuscript Central. The assignment process in the system is a bit odd:
+Rank the list by expertise, and then assign the top invites on your list in Manuscript Central. The assignment process in the system is a bit odd:
 
 * First you must find the reviewer in the system by their name or email address
 * If they don't exist in the system, you must create an account for them using their email address
@@ -168,7 +176,7 @@ If you cannot find a third review, and you've met the following conditions, it i
 
 This policy balances expediency with fairness. Sometimes the EiC will ask authors for their preference as well.
 
-## Step 4. Remind reviewers
+## Step 5. Remind reviewers
 
 Ideally, reviewers would return reviews within 30 days. This allows the journal to make a recommendation within about 2 months of submission. However, this frequently does not happen. Manuscript Central will send out some automated reminders to reviewers, but if a reviewer is more than 2 weeks late, write them through Manuscript Central and see if they need an extension. It is okay to negotiate a new date; you can use the _Grant an Extension_ link in the _Referee List_, so that Manuscript Central sends reminders at the appropriate time.
 
@@ -178,7 +186,7 @@ If a substantial amount of time has passed and an AE has received two thoughtful
 
 If in the middle of the review process, you or an author notices an issue that should have been identified before inviting reviewers (plagiarism, anonymity), consult with the EiC about whether to continue the review process or whether the EiC needs to coordinate with the authors to potentially withdraw the paper from review. In general, anonymity issues not caught prior to review, while introducing some potential for bias toward or against the authors, is on the editorial board, not the authors, and so the paper will remain in review. This avoids punishing authors for the board's oversight.
 
-## Step 5. Review reviews
+## Step 6. Review reviews
 
 When a review arrives, check it for a few things:
 
@@ -186,6 +194,9 @@ When a review arrives, check it for a few things:
 * Ensure it uses the review form integrated into the Manuscript Central System. If reviewers ignored certain criteria, write them back and ask them to complete the review.
 * Ensure it complies with our (forthcoming) reviewer guidelines. If it doesn't, write them back and ask them to revise the review.
 * Ensure it is free of major spelling and grammar errors.
+
+> [!IMPORTANT]  
+> Book reviews have [different criteria](book-reviews) than research submissions.
 
 Don't hesitate to write reviewers back and ask for revisions; it can be hard to get reviews at all, let alone high quality reviews, given the weak incentives to review, but it is our duty to ensure that reviews are sufficient, fair, and clear, so that authors see ACM TOCE, and our community in general, as a source of highly insightful, constructive, and fair critique.
 
@@ -196,7 +207,7 @@ Note that there is a difference between reviews that could be improved, and revi
 
 We should not share such reviews unfiltered &mdash; reviewers do not have a right to have their voice heard if it is ultimately destructive to our research community. That said, making judgements about such content is not always easy. Consult with the EiC if you have questions about ideas, statements, or phrasing of reviews. We can identify an appropriate remedy, including asking the reviewer to revise their review, discarding the review, or sharing the review with editorial caveats.
 
-## Step 6. Recommend
+## Step 7. Recommend
 
 Once you receive all three reviews, within 1 week, re-read the paper and the reviews and write a meta-review, along with a recommendation to the EiC for publication. Your meta review should include:
 
@@ -220,7 +231,7 @@ Possible recommendations include:
 
 Use Manuscript Central to enter your meta-review and recommendation. Be sure to address your recommendation to the EiC and about the manuscript, as opposed to the authors, and about them. You'll submit the recommendation to the EiC for review and approval. The EiC makes a final decision on the paper, based on the reviews and the meta-review, generally within one week of receipt of the AE’s recommendation. The EiC ultimately communicates this decision to the authors, along with the reviews and AE meta-review. If the EiC disagrees, they will engage in a discussion with you about the decision.
 
-## Step 7. Handle revisions
+## Step 8. Manage revisions
 
 If the authors decide to make revisions, they submit a revised manuscript along with a detailed cover letter that summarizes changes and responds to the points raised in the reviews and meta-review. Read the cover letter, review the summary of changes, and repeat the process above again, defaulting to the original AE and reviewers, until either the author does not return with a satisfactory revision or the paper is accepted. If you need to recruit a new reviewer, return to your ranked list of potential reviewers for ideas.
 
