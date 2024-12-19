@@ -196,7 +196,7 @@ When a review arrives, check it for a few things:
 * Ensure it is free of major spelling and grammar errors.
 
 > [!IMPORTANT]  
-> Book reviews have [different criteria](book-reviews) than research submissions.
+> Book reviews have [different criteria](Book-review-criteria) than research submissions.
 
 Don't hesitate to write reviewers back and ask for revisions; it can be hard to get reviews at all, let alone high quality reviews, given the weak incentives to review, but it is our duty to ensure that reviews are sufficient, fair, and clear, so that authors see ACM TOCE, and our community in general, as a source of highly insightful, constructive, and fair critique.
 
