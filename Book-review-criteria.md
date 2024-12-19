@@ -1,3 +1,5 @@
+# Guidelines for book review authors
+
 Book reviews are in scope if:
 
 * The book being reviewed demonstrates a novel use of computing education research, and/or
@@ -19,6 +21,8 @@ What to Avoid:
 * Criticism that the author has failed to refer to or discuss some other author’s work, unless that work is essential or central to any discussion of the subject.
 * Using the review as an opportunity to express the reviewer’s own strongly held views.
 * Criticizing the author for not writing the book the reviewer thinks the author should have written.
+
+# Guidelines for reviewing book reviews
 
 Book review recommendations are as follows:
 
