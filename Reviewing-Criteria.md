@@ -48,6 +48,7 @@ A key part of assessing soundness is having the necessary details about methods 
 * Using qualitative methods. If you disagree with this, you should probably not be reviewing the paper.
 * Failing to follow quantitative methods standards for qualitative methods (e.g., critiquing a case study for a “small N” makes no sense; that is the point of a case study).
 * A lack of a statistically significant difference if the study demonstrates sufficient power to detect a difference; a lack of difference can be discovery too.
+* Being focused on a particular location, geography, demographic, or identity. Learning is dependent on context and all contexts and identities matter.
 * Not doing more; if the demonstrated claims are sufficiently publishable, then we should publish them (e.g., Don't say “I would publish this if it had also demonstrated knowledge transfer”).
 * Discovering something inconsistent with your experience (e.g., no inexpert, anecdotal judgements such as “I don’t know much about this but I played with it once and it didn’t work”).
 * Expecting generalizability from interpretive work (e.g. requiring demographic information about participants, setting an arbitrary number of observations, reporting inter-rater reliability or code counts, requesting participant IDs for every quote). All of these requests incorrectly apply a positivist frame to interpretive work by expecting evidence that data presented is a presentative of a population. (See [Soden et al.](https://dl.acm.org/doi/pdf/10.1145/3633200) for details on why these are inappropriate).
