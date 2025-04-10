@@ -181,6 +181,12 @@ Be constructive; that means focusing on what makes the paper worthy of publicati
 
 Finally, lead with love: when you review something, remember that you are potentially writing to a current or future colleague, someone who might look up to you, or someone you look up to. Peer review should be a place where we teach each other and help each other make collective progress, not where we tear each other down through criticism and competition.
 
+# May I suggest citation of my own papers?
+
+Suggesting relevant work to cite, including yours, is always appropriate; we want all manuscripts to cite all relevant work. When it is your own, of course, there is a risk that you are only recommending it because it is yours, and potentially omitting other relevant works.
+
+To mitigate this, ACM policy is that whenever you make citation suggestions, you must include the **full citation** for a recommended work. This both allows authors to identify the work recommended, but also prevents reviewers from masking recommendations of their own work behind an "et al." or other shorthand.
+
 # May I sign my review?
 
 Yes. The confidential review process is primarily to serve you as the reviewer; the upside of anonymity is that you may feel more free to fully share your opinion of a submission. However, if you feel that disclosing your identity better serves your ability to evaluate a work, or better aligns with your values as a scholar, feel free to sign your reviews.
