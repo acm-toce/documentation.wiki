@@ -190,10 +190,11 @@ If in the middle of the review process, you or an author notices an issue that s
 
 When a review arrives, check it for a few things:
 
-* Ensure the review has a justification for its recommendation (empty reviews are unacceptable).
+* Ensure the review has a justification for its recommendation (short, vague, or empty reviews are unacceptable).
 * Ensure it uses the review form integrated into the Manuscript Central System. If reviewers ignored certain criteria, write them back and ask them to complete the review.
-* Ensure it complies with our (forthcoming) reviewer guidelines. If it doesn't, write them back and ask them to revise the review.
+* Ensure it complies with our [reviewer guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines). If it doesn't, write them back and ask them to revise the review.
 * Ensure it is free of major spelling and grammar errors.
+* [Generative AI use](https://www.acm.org/publications/policies/peer-review) for reviewers is only permitted for improving readability, and only if identifiable information is not submitted to third party tools. If you suspect usage outside these bounds, write the author with a generic statement asking for confirmation that they have complied with these rules (e.g., "Thank you again for your review. Whenever we receive a review that appears to have machine-generated writing, we routinely check with reviewers to verify it is in line with ACM policy (https://www.acm.org/publications/policies/peer-review). Can you confirm that you either did not use generative AI, or if you did, only used it to improve readability of a written review, and did not submit any identifiable information to third party generative AI services?")
 
 > [!IMPORTANT]  
 > Book reviews have [different criteria](Book-review-criteria) than research submissions.
