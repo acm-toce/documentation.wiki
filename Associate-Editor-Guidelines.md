@@ -90,7 +90,7 @@ The first possible decision is **Reject without Review**. The EiC is supposed to
   * The paper appears to have a plagiarism issue within the scope of [ACM plagiarism policy](https://www.acm.org/publications/policies/plagiarism-overview); Manuscript Central provides a report of potential plagiarism that might help detect some issues.
   * The paper is an extension of prior work that does not meet [requirements for extensions](https://dl.acm.org/journal/toce/author-guidelines#priorpublication).
 
-If you see one of these issues, consult with the EiC within *one week* of being assigned when possible. If they agree with the issue, they will unassign you from the paper and reject it without review, explaining the rationale to the authors.
+If you see one of these issues, consult with the EiC within *one week* of being assigned when possible. If they agree with the issue, they will unassign you from the paper and reject it without review, explaining the rationale to the authors. (In the case of fixable problems like anonymity, we may "unsubmit", giving authors a chance to repair the issue).
 
 The second possible decision is **Reject**. This is different from **Reject without Review** in that you will solicit a review from a second AE, and so it is technically reviewed, but only by one other person, to get at least one more opinion on your judgement. These are reasons you might choose to **Reject**:
 
