@@ -58,10 +58,10 @@ Also, there should be someone who might find the data interesting and useful. It
 Analysis and interpretation of the data is not required. Although some analysis may be necessary to demonstrate data quality or validate the data’s utility, there should not be extensive interpretation of the data. If the paper includes considerable analyses, it would be better suited as a research submission.
 
 Do not critique a submission...
-Because a comparable dataset has already been published. Multiple related data sources both reinforce discoveries through greater generalizability and allow for comparative studies.
-For containing a small population; just because a group is minoritized, marginalized, or small in number does not mean they are insignificant.
-For not being generalizable enough; generalizability takes time, and data publication supports that process.
-For advancing knowledge about a phenomena you personally don’t like (e.g., “I hate object-oriented languages, this work doesn’t matter”).
+* Because a comparable dataset has already been published. Multiple related data sources both reinforce discoveries through greater generalizability and allow for comparative studies.
+* For containing a small population; just because a group is minoritized, marginalized, or small in number does not mean they are insignificant.
+* For not being generalizable enough; generalizability takes time, and data publication supports that process.
+* For advancing knowledge about a phenomena you personally don’t like (e.g., “I hate object-oriented languages, this work doesn’t matter”).
 
 Do critique a submission for...
 * Not discussing the implications and utility of the data for future research.
