@@ -178,7 +178,13 @@ This policy balances expediency with fairness. Sometimes the EiC will ask author
 
 ## Step 5. Remind reviewers
 
-Ideally, reviewers would return reviews within 30 days. This allows the journal to make a recommendation within about 2 months of submission. However, this frequently does not happen. Manuscript Central will send out some automated reminders to reviewers, but if a reviewer is more than 2 weeks late, write them through Manuscript Central and see if they need an extension. It is okay to negotiate a new date; you can use the _Grant an Extension_ link in the _Referee List_, so that Manuscript Central sends reminders at the appropriate time.
+Ideally, reviewers would return reviews within 30 days. This allows the journal to make a recommendation within about 2 months of submission. There are three reminders sent automatically by the system:
+
+* due in 1 week
+* overdue by 1 week
+* overdue by 2 weeks
+
+However, these automated reminders frequently do not help. If a reviewer is more than 2 weeks late, write the reviewer through Manuscript Central and see if they need an extension. It is okay to negotiate a new date; you can use the _Grant an Extension_ link in the _Referee List_, so that Manuscript Central sends reminders at the appropriate time.
 
 If they don't reply or submit a review within a month of when they first agreed, consider inviting another reviewer from your list, assuming that they will not ultimately submit a review. 
 
@@ -195,6 +201,8 @@ When a review arrives, check it for a few things:
 * Ensure it complies with our [reviewer guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines). If it doesn't, write them back and ask them to revise the review.
 * Ensure it is free of major spelling and grammar errors.
 * [Generative AI use](https://www.acm.org/publications/policies/peer-review) for reviewers is only permitted for improving readability, and only if identifiable information is not submitted to third party tools. If you suspect usage outside these bounds, write the author with a generic statement asking for confirmation that they have complied with these rules (e.g., "Thank you again for your review. Whenever we receive a review that appears to have machine-generated writing, we routinely check with reviewers to verify it is in line with ACM policy (https://www.acm.org/publications/policies/peer-review). Can you confirm that you either did not use generative AI, or if you did, only used it to improve readability of a written review, and did not submit any identifiable information to third party generative AI services?")
+
+Reviewers receive an automatic thank you email when they submit, but you're welcome to write them personally if you like as well. They also receive a notification when a paper decision goes out, so they can see the other reviews and your recommendation.
 
 > [!IMPORTANT]  
 > Book reviews have [different criteria](Book-review-criteria) than research submissions.
