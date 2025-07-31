@@ -1,3 +1,5 @@
+Data set submission review criteria are different from research submissions, but share some similarities. Read these thoroughly to avoid  applying other paper category's criteria.
+
 # Grounding in Prior Work
 *The submission is grounded in relevant prior work.*
 
