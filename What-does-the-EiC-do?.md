@@ -41,8 +41,6 @@ But there are several other duties they have related to this. Here's a calendar 
 
 * **Begin formation of the [Distinguished Paper](Distinguished-Paper-Award) selection committee**. The committee should be formed by the beginning of September.
 
-* **Broadcast nominations to the committee**. Send a message on social media and the SIGCSE-members list with a list of eligible papers, soliciting nominations.
-
 ## August
 
 * **Hold an informal ICER gathering**.
@@ -60,6 +58,13 @@ But there are several other duties they have related to this. Here's a calendar 
 ## November
 
 ## December
+
+# Ad hoc tasks
+
+Sometimes the editor does data pulls, in order to contact authors and reviewers. For example, we have a few saved reports that are useful for this work:
+
+* `User performance reports > Standard Reports > Reviewer summary` on the admin page shows all reviewers within a date range
+* `Invited Paper Reports > Publication Folders > ACM TOCE EiC-Admin > TOCE All Authors` will show all authors within a date range.
 
 # Delegation
 
