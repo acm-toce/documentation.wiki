@@ -26,6 +26,7 @@ Identify related work the authors might have missed and include it in your revie
 **Do** critique work for...
 
 * Listing papers without meaningfully addressing their relevance to the paper’s questions or innovations. Lists and summaries of work are not sufficient; there should be interpretation and synthesis of prior work in relation to the research question posed.
+* Citing an abundance of references that do not exist and are likely fabricated with LLMs.
 
 # Soundness
 
