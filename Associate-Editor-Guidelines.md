@@ -81,13 +81,18 @@ You want to first verify a few things:
 
 Assuming you're eligible, available, and sufficiently expert, you'll next make one of two decisions.
 
-The first possible decision is **Reject without Review**. The EiC is supposed to catch these prior to assigning an AE, but sometimes the case is ambiguous and they will assign an AE to get a second opinion. These are reasons you might reject without review:
+One possible first decision is to **Unsubmit**. Reasons to unsubmit are:
+
+* The paper is not sufficiently anonymized. (See the [author guide](https://dl.acm.org/journal/toce/author-guidelines) on what "sufficient" means.)
+* There are notable errors that seem fixable and that would streamline peer review and ensure a better peer review outcome.
+
+Another possible decision is **Reject without Review**. The EiC is supposed to catch these prior to assigning an AE, but sometimes the case is ambiguous and they will assign an AE to get a second opinion. These are reasons you might reject without review:
 
   * The paper seems [out of scope](https://dl.acm.org/journal/toce/scope).
   * The paper is not research, based on the definition we provide in the [journal scope](https://dl.acm.org/journal/toce/scope).
-  * The paper is not sufficiently anonymized. (See the [author guide](https://dl.acm.org/journal/toce/author-guidelines) on what "sufficient" means.)
   * The paper is so incoherent that no reviewer will understand it.
   * The paper appears to have a plagiarism issue within the scope of [ACM plagiarism policy](https://www.acm.org/publications/policies/plagiarism-overview); Manuscript Central provides a report of potential plagiarism that might help detect some issues.
+  * The paper includes numerous, egregious fabricated references.
   * The paper is an extension of prior work that does not meet [requirements for extensions](https://dl.acm.org/journal/toce/author-guidelines#priorpublication).
 
 If you see one of these issues, consult with the EiC within *one week* of being assigned when possible. If they agree with the issue, they will unassign you from the paper and reject it without review, explaining the rationale to the authors. (In the case of fixable problems like anonymity, we may "unsubmit", giving authors a chance to repair the issue).
