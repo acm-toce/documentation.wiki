@@ -11,7 +11,7 @@ If your proposal is approved:
 
 1. ACM staff will set up an account in Manuscript Central for processing the special issue submissions.
 2. Finalize your call-for-papers, which will be posted on the ACM TOCE website. Guest editors are responsible for circulating it, though the journal will also help.
-3. After your deadline, run your review process through Manuscript Central, recruiting reviewers and making recommendations to the EiC. Many special issues rely on the authors of submissions to review to ensure reviewing capacity.
+3. After your deadline, run your review process through Manuscript Central, recruiting reviewers and making recommendations to the EiC. Many special issues rely on the authors of submissions to review to ensure reviewing capacity. If your issue requests abstracts, you will be assigned as Associate Editors for those, and make either Revise and Resubmit or Reject recommendations, which the Editor-in-Chief will approve. You'll write custom email templates for these decisions.
 4. Work with the EiC and ACM staff to finalize your special issue for publication, including any introductions or other items for inclusion in the issue. The EiC will review and approve this.
 5. Work with the EiC to share and publicize your special issue.
 
