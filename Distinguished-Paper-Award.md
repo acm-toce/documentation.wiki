@@ -52,7 +52,7 @@ If the committee does not believe any nominated papers meet the criteria, or can
 
 # Announcement
 
-The award will be a physical plaque, mailed to the authors of the awarded paper(s). The award will be announced at the first TOCE Session at the SIGCSE Technical Symposium and on the TOCE website where a register of all past award winners will be maintained. Authors of award winning papers will be eligible for an invitation to present their paper at a TOCE session, assuming capacity is available at the Technical Symposium. The award will also be noted in the ACM Digital Library.
+Authors will be notified first. The award will be a physical certificate or plaque, mailed to the authors of the awarded paper(s). The award will be announced at the first TOCE Session at the SIGCSE Technical Symposium and on the TOCE website where a register of all past award winners will be maintained. Authors of award winning papers will be eligible for an invitation to present their paper at a TOCE session, assuming capacity is available at the Technical Symposium. The award will also be noted in the ACM Digital Library.
 
 The Editor-in-Chief will implement all of the above. However, if the awardees includes the Editor-in-Chief, the chair of the awards committee will implement them, to avoid perceptions of conflict of interest.
 
