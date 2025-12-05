@@ -86,6 +86,8 @@ One possible first decision is to **Unsubmit**. Reasons to unsubmit are:
 * The paper is not sufficiently anonymized. (See the [author guide](https://dl.acm.org/journal/toce/author-guidelines) on what "sufficient" means.)
 * There are notable errors that seem fixable and that would streamline peer review and ensure a better peer review outcome.
 
+If you believe a paper needs to be unsubmitted, write the Editor to consult and they will unsubmit.
+
 Another possible decision is **Reject without Review**. The EiC is supposed to catch these prior to assigning an AE, but sometimes the case is ambiguous and they will assign an AE to get a second opinion. These are reasons you might reject without review:
 
   * The paper seems [out of scope](https://dl.acm.org/journal/toce/scope).
