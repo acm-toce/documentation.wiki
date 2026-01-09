@@ -22,3 +22,4 @@ About the journal
 * [Change management](How-does-the-journal-manage-change%3F)
 * [Journal infrastructure](What-infrastructure-does-the-journal-use%3F)
 * [ACM coordination](Who-at-ACM-supports-the-journal%3F)
+* [Marketing](Marketing)
