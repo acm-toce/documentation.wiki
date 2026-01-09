@@ -86,7 +86,7 @@ One possible first decision is to **Unsubmit**. Reasons to unsubmit are:
 * The paper is not sufficiently anonymized. (See the [author guide](https://dl.acm.org/journal/toce/author-guidelines) on what "sufficient" means.)
 * There are notable errors that seem fixable and that would streamline peer review and ensure a better peer review outcome.
 
-If you believe a paper needs to be unsubmitted, write the Editor to consult and they will unsubmit.
+If you believe a paper needs to be unsubmitted, write the Editor to consult and they will unsubmit. (Note that if an unsubmitted paper is resubmitted, Manuscript Central may not notify you, so make sure to check for updates.)
 
 Another possible decision is **Reject without Review**. The EiC is supposed to catch these prior to assigning an AE, but sometimes the case is ambiguous and they will assign an AE to get a second opinion. These are reasons you might reject without review:
 
@@ -181,7 +181,7 @@ If you cannot find a third review, and you've met the following conditions, it i
 * The two reviews are mostly in agreement AND
 * The AE is willing to write a more substantial recommendation that is essentially a review and recommendation combined
 
-This policy balances expediency with fairness. Sometimes the EiC will ask authors for their preference as well.
+This policy balances expediency with fairness. You can, but are not required to, consult with the EiC before submitting a recommendation with two reviews, but if you don’t the EiC may bounce the recommendation back. Sometimes the EiC will ask authors for their preference as well.
 
 ## Step 5. Remind reviewers
 
