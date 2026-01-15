@@ -15,15 +15,13 @@ But there are several other duties they have related to this. Here's a calendar 
 
 ## February
 
-* **Hold board meeting** to build community and discuss journal policy.
-
-* **Plan an informal SIGCSE gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy.
+* **Plan and hold an informal SIGCSE gathering**. We typically gather whoever is at the conference and whoever wants to join virtually to socialize, discuss issues top of mind, and make space for advocacy. ACM will sometimes pay for this.
 
 ## March
 
-* **Hold an informal SIGCSE gathering**.
-
 ## April
+
+* **Hold board meeting** to build community and discuss journal policy.
 
 ## May
 
