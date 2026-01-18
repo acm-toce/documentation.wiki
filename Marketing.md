@@ -41,9 +41,9 @@ Before anything is posted, we must clear the post with an author. After an autho
 
 > Thank you! I have scheduled it to post on [date] at 10:30am PT / 1:30 pm ET / 7:30pm CET.
 >
-> Our social media links:
-> https://www.linkedin.com/company/acmtoce/
-> https://www.instagram.com/acmtoce/​
-> https://bsky.app/profile/acmtoce.bsky.social
+> Our social media links:  
+> https://www.linkedin.com/company/acmtoce/  
+> https://www.instagram.com/acmtoce/​  
+> https://bsky.app/profile/acmtoce.bsky.social  
 >
 > If you would like us to tag you, please respond with your social media links at least a day before your post. (For LinkedIn, you must be following us.)
