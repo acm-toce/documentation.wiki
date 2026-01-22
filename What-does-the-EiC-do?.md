@@ -11,7 +11,7 @@ But there are several other duties they have related to this. Here's a calendar 
 
 ## January
 
-* **Schedule March board meeting**. We hold two of these for different time zones, usually in the first week of March at 7 Pacific (for CST, EST, and CET) and 2 Pacific (for PST, CST, EST, Australasia, and Asia). (This week was voted one of the least bad by board members in 2022).
+* **Schedule April board meeting**. We hold two of these for different time zones, usually in the first week of March at 7 Pacific (for CST, EST, and CET) and 2 Pacific (for PST, CST, EST, Australasia, and Asia). (This week was voted one of the least bad by board members in 2022).
 
 ## February
 
