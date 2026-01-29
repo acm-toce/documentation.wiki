@@ -155,6 +155,10 @@ Once you have a list of potential reviewers, verify a few things for each one:
 * They are not already reviewing more than 1 or 2 papers for the journal and have not reviewed more than 12 articles in the past year
 * They have not submitted a review in the past few weeks (User Search > REF history)
 
+You can quickly check whether someone has been recently invited to review by selecting the magnifying glass icon next to their name in the reviewer invite list:
+
+<img width="1023" height="668" alt="image" src="https://github.com/user-attachments/assets/703dfa79-37ec-4041-b178-a1a19ee9c0b4" />
+
 Rank the list by expertise, and then assign the top invites on your list in Manuscript Central. The assignment process in the system is a bit odd:
 
 * First you must find the reviewer in the system by their name or email address
