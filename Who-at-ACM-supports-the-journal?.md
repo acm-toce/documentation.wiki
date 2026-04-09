@@ -2,7 +2,7 @@ The journal and its EiC are supported by the [ACM Journals staff](https://www.ac
 
 * The **Associate Director of Publications** oversees all ACM journals, keeps workflows consistent, offers ACM supports in consultation with the EiC, including journal promotion.
 * The **Senior Associate Editor** supports Journals Manager, approves Associate Editors.
-* Journal administrators ([TOCE-admin@kwglobal.com](mailto:toce-admin@kwglobal.com) manage Manuscript Central and ensures that issues get sent to production.
+* Journal administrators ([TOCE-admin@kwglobal.com](mailto:toce-admin@kwglobal.com)) manage Manuscript Central and ensures that issues get sent to production.
 * Contacting web support for web site changes: [acm-kgl-webadmin@kwglobal.com](mailto:acm-kgl-webadmin@kwglobal.com).
 
 To see current ACM staff in these roles, check the [Publications contacts page](https://authors.acm.org/contact-us).
