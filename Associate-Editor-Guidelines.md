@@ -99,7 +99,7 @@ Another possible decision is **Reject without Review**. The EiC is supposed to c
 
 If you see one of these issues, consult with the EiC within *one week* of being assigned when possible. If they agree with the issue, they will unassign you from the paper and reject it without review, explaining the rationale to the authors. (In the case of fixable problems like anonymity, we may "unsubmit", giving authors a chance to repair the issue).
 
-The second possible decision is **Reject**. This is different from **Reject without Review** in that you will solicit a review from a second AE, and so it is technically reviewed, but only by one other person, to get at least one more opinion on your judgement. These are reasons you might choose to **Reject**:
+The second possible decision is **Reject**. This is different from **Reject without Review** in that you will solicit a review from a second AE or external reviewer, and so it is technically reviewed, but only by one other person, to get at least one more opinion on your judgement. These are reasons you might choose to **Reject**:
 
   * Unjustified length. (There is no set limit, but there are a variety of reasons why something might be appropriate, including verbosity, or something being the wrong genre, like a book or dissertation. Note that qualitative work is _always_ longer than quantitative work, and this its extra length is justified).
   * The paper is missing essential  relevant discourses (e.g., missing entire communities of work, as opposed to one or two references).
