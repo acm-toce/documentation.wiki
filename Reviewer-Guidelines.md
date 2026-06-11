@@ -99,6 +99,32 @@ There are a few other benefits to reading the review criteria before reading the
 * It can help you structure notes while reading in ways that align with the reviewing criteria.
 * It can help structure your review against the criteria, helping AEs and authors more easily under your critiques.
 
+## Ensure you are prepared to meet minimum review quality
+
+Reviews must have all of these qualities to be considered acceptable:
+
+* Is accurate with respect to the paper’s contents
+* Evaluates the manuscript against all reviewing criteria, or soundly explains reasons for omission
+* Substantiates critiques with argumentation, citations, or other evidence
+* Is constructive, offering concrete suggestions for improvement
+* Provides full citations of overlooked scholarship
+* Written about the manuscript, not the authors
+* Be written by the reviewer, and not a surrogate or generative AI
+
+Any review that does not meet all minimum requirements is considered unacceptable.
+
+Any review that meets two or more of the criteria below is considered excellent:
+
+* Empowers the authors to improve the current and future manuscripts
+* Comprehensively identifies omissions/errors
+* Provides expert synthesis that accounts for field context and community norms
+* Thoughtfully accounts for the epistemic framework chosen by the authors
+* Includes a detailed expertise statement, noting alignment and gaps
+* Helps authors to express and communicate their work, not simply criticize their output
+* Receives explicit author praise indicating any of the above
+
+Aim for excellent!
+
 ## Read the cover letter
 
 Authors often attach a cover letter with important context for the submission, including any details about prior submissions related to the current submission. Make sure you know this context before reading the paper. If the paper is a prior submission, be sure to read [the policy](https://dl.acm.org/journal/toce/author-guidelines#priorpublication) on what constitutes a sufficient extension of prior work.
