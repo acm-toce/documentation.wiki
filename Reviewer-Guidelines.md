@@ -99,7 +99,7 @@ There are a few other benefits to reading the review criteria before reading the
 * It can help you structure notes while reading in ways that align with the reviewing criteria.
 * It can help structure your review against the criteria, helping AEs and authors more easily under your critiques.
 
-## Ensure you are prepared to meet minimum review quality
+## Understand review quality
 
 Reviews must have all of these qualities to be considered acceptable:
 
