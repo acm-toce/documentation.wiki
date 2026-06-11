@@ -238,7 +238,24 @@ Once you receive all three reviews, within 1 week, re-read the paper and the rev
 * A recommendation to the EiC and rationale for the recommendation, linked to the reviews and your opinion. It is not necessary for every paper to satisfy all criteria. However, there should be a good reason if some criteria is weak or overlooked; there should be significant strengths elsewhere.
 * If the paper is accepted, and you believe it deserves broader visibility by being presented at the next SIGCSE technical symposium, give a rationale for why. The EiC will use these nominations to select invited authors.
 
-Try to frame your critiques as constructively as possible, focusing on the merits of the work and coupling any critiques with concrete suggestions for how to address them.
+Recommendations must meet all of these criteria to be considered acceptable:
+
+* Clearly summarizes the reviews’ key praise and critiques
+* Explicitly enumerates any revisions necessary for publication
+* Communicates explicit rationale for recommendation
+* Written about the manuscript, not the authors
+* Written by the Associate Editor, not a surrogate or generative AI
+
+Any review that does not meet all minimum requirements is considered unacceptable.
+
+Any review that meets two or more of the criteria below is considered excellent:
+
+* Offers detailed and constructive suggestions for addressing critiques in revisions
+* Empowers authors to make their own judgements about how to best address feedback
+* Insightfully articulates a manuscript’s merits in a way that goes beyond the manuscript’s articulation
+* Receives explicit author praise indicating any of the above
+
+Aim for excellent!
 
 Possible recommendations include:
 
