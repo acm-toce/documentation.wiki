@@ -39,14 +39,14 @@ All of the subject groups represented in the dataset should be characterized wit
 * Socioeconomic status 
 * Academic level
 
-Additionally, include any demographics specifically relevant for the datasets use cases. For example, a Natural Language Processing dataset might include: 
+Additionally, include any demographics specifically relevant for the dataset's use cases. For example, a Natural Language Processing dataset might include: 
 
 * First language(s) 
 * Proficiency in the language(s) of the data 
 * Number of different language users represented 
 * Presence of disordered speech or sign
 
-# Annotator Demographic
+# Annotator Demographics
 
 All of the annotator groups represented in the dataset, including those who develop the guidelines, should be characterized with a prose description. Demographic categories are context- and culture-specific; therefore, locally appropriate categories and definitions should be used as determined by the community. Suggested specifications include: 
 
@@ -90,7 +90,7 @@ A collection of pointers to relevant metadata should be provided. Suggestions in
 * Annotation Process: Link to documentation providing metadata about the annotation process, including protections for annotator anonymity, annotator compensation, and any automated processes producing annotation 
 * Dataset Quality Metrics: Metrics for inter- annotator agreement and/or other numerical scores of dataset quality
 
-# Disclosure and Ethical Review:
+# Disclosure and Ethical Review
 
 For projects supported by funding, a description of the funding source for the dataset and relevant information (e.g., grant number) should be specified. For projects that went through an ethical approval process, a link to the approving body (e.g., IRB) should be provided. In addition, include: a brief description of any consent processes; if participants in the dataset or annotators are compensated, how compensation rates are determined; and any potential conflicts of interest. 
 
@@ -109,11 +109,11 @@ Other suggestions for detailing the distribution plan include providing such inf
 A description of how the dataset is to be maintained should be provided. This description should specify who is supporting, hosting, and maintaining the dataset and how to contact the manager of the dataset. Other suggestions for detailing the maintenance plan include providing such information as:
 
 * Where to find and contribute to information about errors in the dataset 
-How often, by whom, and how updates to the dataset are communicated to users 
+* How often, by whom, and how updates to the dataset are communicated to users 
 * Applicable limits on data retention and how those limits will be enforced (e.g., respecting agreements with data subjects regarding whether and when their data will be deleted) 
 * Whether older versions of the dataset are to be supported, hosted, and maintained 
 * How users are to be notified that the dataset is outdated or no longer available 
-Whether others can contribute to the dataset and how; whether and how any contributions are validated and further distributed to other users
+* Whether others can contribute to the dataset and how; whether and how any contributions are validated and further distributed to other users
 
 # Other 
 

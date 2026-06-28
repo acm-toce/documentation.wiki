@@ -11,7 +11,7 @@ But there are several other duties they have related to this. Here's a calendar 
 
 ## January
 
-* **Schedule April board meeting**. We hold two of these for different time zones, usually in the first week of March at 7 Pacific (for CST, EST, and CET) and 2 Pacific (for PST, CST, EST, Australasia, and Asia). (This week was voted one of the least bad by board members in 2022).
+* **Schedule April board meeting**. We hold two of these for different time zones, usually in the first week of April at 7 Pacific (for CST, EST, and CET) and 2 Pacific (for PST, CST, EST, Australasia, and Asia). (This week was voted one of the least bad by board members in 2022).
 
 ## February
 
@@ -47,7 +47,7 @@ But there are several other duties they have related to this. Here's a calendar 
 
 ## September
 
-* **Send ACM TOCE articles at the SIGCSE Technical Symposium**. The EiC asks the ACM journal administrator for a list of papers and corresponding authors and their email addresses from August 31 of the previous year to September 1 of the current year, and then solicits interest from authors in presenting at SIGCSE. The EiC then works with the Board to rank the papers expressing interest according to the board's opinion of what work would be best to share and discuss at the conference. The EiC then shares the ranked list with the upcoming SIGCSE Technical Symposium program co-chairs and they select from the ranked list and send invitations.
+* **Send ACM TOCE articles to the SIGCSE Technical Symposium**. The EiC asks the ACM journal administrator for a list of papers and corresponding authors and their email addresses from September 1 of the previous year to August 31 of the current year, and then solicits interest from authors in presenting at SIGCSE. The EiC then works with the Board to rank the papers expressing interest according to the board's opinion of what work would be best to share and discuss at the conference. The EiC then shares the ranked list with the upcoming SIGCSE Technical Symposium program co-chairs and they select from the ranked list and send invitations.
 
 ## October
 

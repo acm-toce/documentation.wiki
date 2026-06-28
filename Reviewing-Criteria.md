@@ -10,7 +10,7 @@ This includes any available theory, which can be an informative guide in shaping
 
 This also includes citing work that is repeatedly ignored, including work by scholars of color, and other scholars whose identities are marginalized. Such works are often systematically ignored and dismissed, and so papers need to give extra attention to not ignoring these discoveries, theories, and insights.
 
-After reading the paper, you should feel more informed about prior literature and how that literature is related to the paper’s contributions. Such coverage of related work might come before a work’s contributions, or it might come after (e.g, connecting a new theory derived from observations to prior work). Don't worry about exactly where it is placed; the important thing is that the work is done in the context of the most relevant prior discoveries.
+After reading the paper, you should feel more informed about prior literature and how that literature is related to the paper’s contributions. Such coverage of related work might come before a work’s contributions, or it might come after (e.g., connecting a new theory derived from observations to prior work). Don't worry about exactly where it is placed; the important thing is that the work is done in the context of the most relevant prior discoveries.
 
 Identify related work the authors might have missed and include it in your review. Missing a paper that is relevant, but would not dramatically change the paper, is not sufficient grounds for rejecting a paper. Focus on missing prior work that would significantly alter research questions, analysis, or interpretation of results.
 
@@ -19,7 +19,7 @@ Identify related work the authors might have missed and include it in your revie
 * Missing 1 or 2 peripherally related papers. Just note them, helping the authors to broaden their citations.
 * Not citing your own work, unless it really is objectively highly relevant.
 * Not having a related work section. Sometimes a dedicated section is appropriate, sometimes it is not. Sometimes prior work is better addressed at the end of a paper, not at the beginning.
-* For making discoveries inconsistent with theory. The point of empirical work is to test and refine theories, not conform to them.
+* Making discoveries inconsistent with theory. The point of empirical work is to test and refine theories, not conform to them.
 * Not building upon theory when there’s no sufficient theory available.
 * Not using the same interpretation of a theory as you; many theories have multiple competing interpretations and multiple distinct facets that can be seen from multiple perspectives.
 
@@ -52,7 +52,7 @@ A key part of assessing soundness is having the necessary details about methods 
 * Being focused on a particular location, geography, demographic, or identity. Learning is dependent on context and all contexts and identities matter.
 * Not doing more; if the demonstrated claims are sufficiently publishable, then we should publish them (e.g., Don't say “I would publish this if it had also demonstrated knowledge transfer”).
 * Discovering something inconsistent with your experience (e.g., no inexpert, anecdotal judgements such as “I don’t know much about this but I played with it once and it didn’t work”).
-* Expecting generalizability from interpretive work (e.g. requiring demographic information about participants, setting an arbitrary number of observations, reporting inter-rater reliability or code counts, requesting participant IDs for every quote). All of these requests incorrectly apply a positivist frame to interpretive work by expecting evidence that data presented is a presentative of a population. (See [Soden et al.](https://dl.acm.org/doi/pdf/10.1145/3633200) for details on why these are inappropriate).
+* Expecting generalizability from interpretive work (e.g. requiring demographic information about participants, setting an arbitrary number of observations, reporting inter-rater reliability or code counts, requesting participant IDs for every quote). All of these requests incorrectly apply a positivist frame to interpretive work by expecting evidence that the data presented is representative of a population. (See [Soden et al.](https://dl.acm.org/doi/pdf/10.1145/3633200) for details on why these are inappropriate).
 
 **Do** critique a paper for:
 
@@ -74,7 +74,7 @@ A key part of assessing soundness is having the necessary details about methods 
 
 A submission can meet the previous criteria and still fail to advance what we know about the phenomena (e.g., a paper well-situated in prior work with sound methods can discover something we already knew with certainty). It is up to the authors to convince you that the discoveries advance our knowledge in some way, whether it’s as incremental as confirming uncertain prior work, or adding a significant new idea.
 
-Also, there should be someone who might find the discovery interesting. It does not have to be interesting to you, and you do not have to be 100% confident that an audience exists. A *possible* audience is sufficient for publication, as reviewers and the editorial board likely does not perfectly reflect the broader audience of readers (especially future readers). In particular, reflect on who stands to benefit from this work, who might be harmed by it, as well on the history of who prior knowledge has served and not served.
+Also, there should be someone who might find the discovery interesting. It does not have to be interesting to you, and you do not have to be 100% confident that an audience exists. A *possible* audience is sufficient for publication, as reviewers and the editorial board likely do not perfectly reflect the broader audience of readers (especially future readers). In particular, reflect on who stands to benefit from this work, who might be harmed by it, as well as on the history of who prior knowledge has served and not served.
 
 Part of articulating how a submission advances our understanding is offering *interpretations* of the significance of a paper’s discoveries. If it makes significant advances, but does not explain what those advances are and why they matter, the paper is not ready for publication. 
 
@@ -85,7 +85,7 @@ Part of articulating how a submission advances our understanding is offering *in
 * For examining a small population; just because a group is minoritized, marginalized, or small in number does not mean they are insignificant.
 * That contributes a new idea but does not yet have everything figured out. Such insight can require multiple papers.
 * For not being generalizable enough; generalizability takes time, and some types of qualitative work don’t intend to be generalizable.
-* For advancing knowledge about a phenomena you personally don’t like (e.g., “I hate object-oriented languages, this work doesn’t matter”).
+* For advancing knowledge about a phenomenon you personally don’t like (e.g., “I hate object-oriented languages, this work doesn’t matter”).
 
 **Do** critique a submission for...
 
@@ -97,7 +97,7 @@ Part of articulating how a submission advances our understanding is offering *in
 
 *The submission's writing is clear and concise.*
 
-Papers need to be clear and concise, both to be comprehensible to diverse audiences, but also to ensure the community is not overburdened by verboseness.  We recognize that not all authors are fluent English writers; however, if the paper requires significant editing to be comprehensible to fluent English readers, or it is unnecessarily verbose, it is not yet ready for publication. 
+Papers need to be clear and concise, both to be comprehensible to diverse audiences and to ensure the community is not overburdened by verboseness. We recognize that not all authors are fluent English writers; however, if the paper requires significant editing to be comprehensible to fluent English readers, or it is unnecessarily verbose, it is not yet ready for publication. 
 
 *Do not* critique a paper for...
 
@@ -107,5 +107,5 @@ Papers need to be clear and concise, both to be comprehensible to diverse audien
 
 # Recommendations
 
-Based on the criteria above, reviewers and Associate Editors select one of four recommendations: *Accept*, *Accept with Revisions*, *Revise and Resubmit*, or *Reject*. You can see the precise meaning of each of these in our [Associate Editor guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-Guidelines#step-6-recommend).
+Based on the criteria above, reviewers and Associate Editors select one of four recommendations: *Accept*, *Accept with Revisions*, *Revise and Resubmit*, or *Reject*. You can see the precise meaning of each of these in our [Associate Editor guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-Guidelines#step-7-recommend).
 

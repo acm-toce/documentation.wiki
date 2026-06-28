@@ -12,7 +12,7 @@ Reviewers
 
 Associate Editors
 * [Become an Associate Editor](How-do-I-become-an-Associate-Editor%3F)
-* [Associate Editor guidelines](Associate-Editor-guidelines)
+* [Associate Editor guidelines](Associate-Editor-Guidelines)
 * [Editorial Board composition](Editorial-Board-composition)
 
 About the journal

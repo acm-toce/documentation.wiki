@@ -4,7 +4,7 @@ An ACM TOCE Associate Editor (AE) has three responsibilities:
 2. Contributing to new and revised journal policy
 3. Helping attract submissions and disseminate published work
 
-Most of the role's effort goes to #1. However, #2 and #3, while small amounts of time, can be quite important to the broader mission of the journal. Below we discuss how to do each well.
+Most of the role's effort goes to #1. However, #2 and #3, while requiring less time, can be quite important to the broader mission of the journal. Below we discuss how to do each well.
 
 # What are the journal's reviewing standards?
 
@@ -14,14 +14,14 @@ All academic communities have evolving standards about rigor. The best way to un
 * The [Reviewer Guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines). Read these to understand how reviewers are guided to work with you and conduct their review.
 * The [Reviewing Criteria](https://github.com/acm-toce/documentation/wiki/Reviewing-Criteria). Read these to understand the judgments we expect you and reviewers to make about research submissions. These are mirrored in the author guidelines.
 
-When you first join as an AE, read this carefully. But they will change, so also be sure to participate in discussions about changes, and refer back for the latest guidance.
+When you first join as an AE, read these carefully. But they will change over time, so be sure to participate in discussions about changes, and refer back for the latest guidance.
 
 # Why was I assigned as Associate Editor for this paper?
 
-A common question that AE's have is why they were assigned something (especially if they're feeling like they're being assigned too much!). Of course, trying to balance AE availability, expertise, and editing commitments with submission volume is far from a science. This is how the EiC tries to balance these things for each monthly submission cycle:
+A common question that AEs have is why they were assigned a particular paper (especially when they feel like they're being assigned too much!). Balancing AE availability, expertise, and editing commitments against submission volume is far from a science. This is how the EiC tries to balance these things for each monthly submission cycle:
 
 * First, the EiC desk rejects all papers out of scope, so we have a clean list of papers needing AE assignments
-* Next, the EiC identifies all AEs who have 2 or fewer active assignments. (Assignments can go on for months, depending on how long it is taking to get reviews, but we aspire to ensure you aren't managing more than 3 at any given time).
+* Next, the EiC identifies all AEs who have 3 or fewer active assignments. (Assignments can go on for months, depending on how long it is taking to get reviews, but we aspire to ensure you aren't managing more than 3 at any given time).
 * The EiC sorts this list first by the total number of submissions each AE has managed over the past 12 months, removing any AEs that have managed more than 12 from consideration. Within each group of number of submissions in the past 12 months, the EiC sorts from fewest active submissions to most.
 * Going through each submission needing assignment, in order of submission, the EiC scans the sorted AE list for the first available AE with suitable expertise and without apparent conflicts of interest.
 * After all submissions are tentatively assigned, the EiC sends assignments, with rationale for the assignment.
@@ -101,14 +101,14 @@ If you see one of these issues, consult with the EiC within *one week* of being 
 
 The second possible decision is **Reject**. This is different from **Reject without Review** in that you will solicit a review from a second AE or external reviewer, and so it is technically reviewed, but only by one other person, to get at least one more opinion on your judgement. These are reasons you might choose to **Reject**:
 
-  * Unjustified length. (There is no set limit, but there are a variety of reasons why something might be appropriate, including verbosity, or something being the wrong genre, like a book or dissertation. Note that qualitative work is _always_ longer than quantitative work, and this its extra length is justified).
-  * The paper is missing essential  relevant discourses (e.g., missing entire communities of work, as opposed to one or two references).
-  * The paper is missing major details essential for evaluating the work (e.g., no methods, no results) 
-  * The paper starts from premises that have been deeply, unequivocally refuted by a consensus of prior work (e.g., the Earth is flat)
+  * Unjustified length. (There is no set limit, but there are a variety of reasons why something might be appropriate, including verbosity, or something being the wrong genre, like a book or dissertation. Note that qualitative work is _always_ longer than quantitative work, and thus its extra length is justified).
+  * The paper is missing essential, relevant discourses (e.g., missing entire communities of work, as opposed to one or two references).
+  * The paper is missing major details essential for evaluating the work (e.g., no methods, no results).
+  * The paper starts from premises that have been deeply, unequivocally refuted by a consensus of prior work (e.g., the Earth is flat).
 
 If you choose to **Reject**, think of the review process as the same as with any other submission, but instead of finding three reviews, you're finding *one*, and instead of recruiting from the broader community, you're recruiting an Associate Editor from the editorial board. Once you get a review from another AE, you'll submit a recommendation to the Editor as normal, and the Editor will make the official Reject without Review decision. Authors will see your recommendation, the AE review you solicited, and the Editor's decision letter.
 
-If you do not believe you need a second opinion, you may submit a recommendation with zero other reviews. Only do this when you believe the grounds for rejection is unambiguous, and is extremely unlikely to be judged differently by another editor.
+If you do not believe you need a second opinion, you may submit a recommendation with zero other reviews. Only do this when you believe the grounds for rejection are unambiguous and extremely unlikely to be judged differently by another editor.
 
 To do this, your first step is to invite an AE to review. Review the [editorial board](https://dl.acm.org/journal/toce/editorial-board) for a list. Use Manuscript Central's person search to find the secondary AE (email is the most reliable query):
 
@@ -145,12 +145,12 @@ You can identify reviewers in many ways:
 * Suggestions from other AEs, which you can solicit on the journal's Discord #board channel
 * Our [Reviewer Pool](https://docs.google.com/spreadsheets/d/19H15ojpSA1bwwgiAWx6Y07_EZ0vnPmg1LQSOe3nTjJs/edit?resourcekey#gid=520898705), which is a simple spreadsheet of people who have expressed interest in reviewing
 * Doing a lightweight literature review to understand the important work on the research topic
-* A senior doctoral student you advise, if you commit to mentoring and guiding them on their review, you are careful to not coerce them into it (intentionally or unintentionally — be mindful of your power), and you do so only occasionally. 
+* A senior doctoral student you advise — but only if you commit to mentoring and guiding them on their review, you are careful not to coerce them into it (intentionally or unintentionally — be mindful of your power), and you do so only occasionally.
 
 Once you have a list of potential reviewers, verify a few things for each one:
 
 * They do not have an institutional conflict with an author
-* They are not a TOCE AE (AE's are not expected to review, though they can if expertise is scarce)
+* They are not a TOCE AE (AEs are not expected to review, though they can if expertise is scarce)
 * The group of reviewers cover the necessary expertise for evaluating the work (literature, methods, phenomena)
 * They are not already reviewing more than 1 or 2 papers for the journal and have not reviewed more than 12 articles in the past year
 * They have not submitted a review in the past few weeks (User Search > REF history)
@@ -170,7 +170,7 @@ Rank the list by expertise, and then assign the top invites on your list in Manu
 
 After sending out three invitations, your task is done until you hear back from reviewers.
 
-* _If someone declines_, invite the next person on your ranked list as soon as your are able. Ask for suggestions you are out of people on your list.
+* _If someone declines_, invite the next person on your ranked list as soon as you are able. Ask for suggestions if you run out of people on your list.
 * _If someone accepts_, thank them and say that you're looking forward to their review.
 * _If someone asks for more time_, it is okay to grant it. It's more important that we get reviews on a timeline compatible with reviewers' lives than that we get it after a precise time period.
 * _If someone does not reply within a week_, reach out again and see if you can get an answer either way.
@@ -212,7 +212,7 @@ When a review arrives, check it for a few things:
 * Ensure it uses the review form integrated into the Manuscript Central System. If reviewers ignored certain criteria, write them back and ask them to complete the review.
 * Ensure it complies with our [reviewer guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines). If it doesn't, write them back and ask them to revise the review.
 * Ensure it is free of major spelling and grammar errors.
-* [Generative AI use](https://www.acm.org/publications/policies/peer-review) for reviewers is only permitted for improving readability, and only if identifiable information is not submitted to third party tools. If you suspect usage outside these bounds, write the author with a generic statement asking for confirmation that they have complied with these rules (e.g., "Thank you again for your review. Whenever we receive a review that appears to have machine-generated writing, we routinely check with reviewers to verify it is in line with ACM policy (https://www.acm.org/publications/policies/peer-review). Can you confirm that you either did not use generative AI, or if you did, only used it to improve readability of a written review, and did not submit any identifiable information to third party generative AI services?")
+* [Generative AI use](https://www.acm.org/publications/policies/peer-review) for reviewers is only permitted for improving readability, and only if identifiable information is not submitted to third party tools. If you suspect usage outside these bounds, write the reviewer with a generic statement asking for confirmation that they have complied with these rules (e.g., "Thank you again for your review. Whenever we receive a review that appears to have machine-generated writing, we routinely check with reviewers to verify it is in line with ACM policy (https://www.acm.org/publications/policies/peer-review). Can you confirm that you either did not use generative AI, or if you did, only used it to improve readability of a written review, and did not submit any identifiable information to third party generative AI services?")
 
 Reviewers receive an automatic thank you email when they submit, but you're welcome to write them personally if you like as well. They also receive a notification when a paper decision goes out, so they can see the other reviews and your recommendation.
 
@@ -235,8 +235,8 @@ Once you receive all three reviews, within 1 week, re-read the paper and the rev
 * A summary of the reviews, including both strengths and weaknesses of the submission against the evaluation criteria.
 * Your own opinion of the submission relative to the evaluation criteria, if you have sufficient expertise to weigh in.
 * If you are recommending revisions, a clear enumeration of the revisions you believe are necessary to make the work acceptable.
-* A recommendation to the EiC and rationale for the recommendation, linked to the reviews and your opinion. It is not necessary for every paper to satisfy all criteria. However, there should be a good reason if some criteria is weak or overlooked; there should be significant strengths elsewhere.
-* If the paper is accepted, and you believe it deserves broader visibility by being presented at the next SIGCSE technical symposium, give a rationale for why. The EiC will use these nominations to select invited authors.
+* A recommendation to the EiC and rationale for the recommendation, linked to the reviews and your opinion. It is not necessary for every paper to satisfy all criteria. However, if some criterion is weak or overlooked, there should be a good reason, and there should be significant strengths elsewhere.
+* If the paper is accepted, and you believe it deserves broader visibility by being presented at the next SIGCSE Technical Symposium, give a rationale for why. The EiC will use these nominations to select invited authors.
 
 Recommendations must meet all of these criteria to be considered acceptable:
 
@@ -246,9 +246,9 @@ Recommendations must meet all of these criteria to be considered acceptable:
 * Written about the manuscript, not the authors
 * Written by the Associate Editor, not a surrogate or generative AI
 
-Any review that does not meet all minimum requirements is considered unacceptable.
+Any recommendation that does not meet all minimum requirements is considered unacceptable.
 
-Any review that meets two or more of the criteria below is considered excellent:
+Any recommendation that meets two or more of the criteria below is considered excellent:
 
 * Offers detailed and constructive suggestions for addressing critiques in revisions
 * Empowers authors to make their own judgements about how to best address feedback
@@ -259,24 +259,24 @@ Aim for excellent!
 
 Possible recommendations include:
 
-* **Accept**. You think the paper is ready to publish, without revision. You might recommend minor changes to fix typographical errors or improve clarity. This decision type is extremely rare on the first try, but is possible, especially for a paper that might have been a resubmission from a conference or different journal. ## Step 8. Once a paper receives an `Accept` decision, it is eligible for the [ACM TOCE Distinguished Paper Award](Distinguished-Paper-Award). Read the criteria, and if you believe it should be awarded, include a nomination statement in the *confidential comments to the editor* field.
+* **Accept**. You think the paper is ready to publish, without revision. You might recommend minor changes to fix typographical errors or improve clarity. This decision type is extremely rare on the first try, but is possible, especially for a paper that might have been a resubmission from a conference or different journal. Once a paper receives an `Accept` decision, it is eligible for the [ACM TOCE Distinguished Paper Award](Distinguished-Paper-Award). Read the criteria, and if you believe it should be awarded, include a nomination statement in the *confidential comments to the editor* field.
 
 * **Accept with Revisions**. There are some revisions you think are necessary and would like to review them before publication, but not send them out again for review. Authors are given up to 60 days to resubmit a new version of the paper that incorporates the revisions recommended by the editors and reviewers. Because the revisions to the paper are minor, the revised manuscript is not sent out for a second round of peer review. Instead, the associate editor evaluates the changes and renders a decision. Note that a paper may generally receive a decision of "Accept with Revisions" only once; there are plenty of exceptions if you think the paper is on track to Accept.
 
-* **Revise and Resubmit**. Revisions could make the submission acceptable, but they should be reviewed again, ideally by the same reviewers, before publishing. This leaves the the possibility that the revisions do _not_ make the submission acceptable, and thus might be rejected. The authors may choose to submit a revised manuscript that addresses these issues. The revised manuscript will be sent out for a second round of peer review, preferably using the same reviewers as reviewed the original manuscript. **Note**: if the revised manuscript fails to receive a decision of “Accept with Revisions” or “Accept" after a second round of review, you should generally reject it, unless you're certain that yet another round of reviews will lead to a publishable work. Whether to choose Revise and Resubmit is ultimately a prediction: if the paper has a chance of becoming publishable, based on what you know now, I think it’s worth giving authors that chance. But if everything you know about a manuscript suggests that it either a) it wouldn’t be publishable, or b) you can’t know without seeing a substantial revision, then it’s okay to reject the paper. That sends a strong signal that the paper would have to be very different to be considered for publication.
+* **Revise and Resubmit**. Revisions could make the submission acceptable, but they should be reviewed again, ideally by the same reviewers, before publishing. This leaves open the possibility that the revisions do _not_ make the submission acceptable, and that it might therefore be rejected. The authors may choose to submit a revised manuscript that addresses these issues. The revised manuscript will be sent out for a second round of peer review, preferably using the same reviewers who reviewed the original manuscript. **Note**: if the revised manuscript fails to receive a decision of “Accept with Revisions” or “Accept” after a second round of review, you should generally reject it, unless you're certain that yet another round of reviews will lead to a publishable work. Whether to choose Revise and Resubmit is ultimately a prediction. If the paper has a chance of becoming publishable, based on what you know now, we think it’s worth giving authors that chance. But if everything you know about a manuscript suggests that it either a) wouldn’t be publishable, or b) can’t be judged without seeing a substantial revision, then it’s okay to reject the paper. That sends a strong signal that the paper would have to be very different to be considered for publication.
 
 * **Reject**. The submission will not be acceptable without substantial revision, and should not be further reviewed.
 
-Use Manuscript Central to enter your meta-review and recommendation. Be sure to address your recommendation to the EiC and about the manuscript, as opposed to the authors, and about them. You'll submit the recommendation to the EiC for review and approval. The EiC makes a final decision on the paper, based on the reviews and the meta-review, generally within one week of receipt of the AE’s recommendation. The EiC ultimately communicates this decision to the authors, along with the reviews and AE meta-review. If the EiC disagrees, they will engage in a discussion with you about the decision.
+Use Manuscript Central to enter your meta-review and recommendation. Be sure to address your recommendation to the EiC, and to write about the manuscript rather than about the authors. You'll submit the recommendation to the EiC for review and approval. The EiC makes a final decision on the paper, based on the reviews and the meta-review, generally within one week of receipt of the AE’s recommendation. The EiC ultimately communicates this decision to the authors, along with the reviews and AE meta-review. If the EiC disagrees, they will engage in a discussion with you about the decision.
 
 ## Step 8. Manage revisions
 
-If the authors decide to make revisions, they submit a revised manuscript along with a detailed cover letter that summarizes changes and responds to the points raised in the reviews and meta-review. Read the cover letter, review the summary of changes, and repeat the process above again, defaulting to the original AE and reviewers, until either the author does not return with a satisfactory revision or the paper is accepted. If you need to recruit a new reviewer, return to your ranked list of potential reviewers for ideas.
+If the authors decide to make revisions, they submit a revised manuscript along with a detailed cover letter that summarizes changes and responds to the points raised in the reviews and meta-review. Read the cover letter, review the summary of changes, and repeat the process above, defaulting to the original AE and reviewers, until either the author does not return with a satisfactory revision or the paper is accepted. If you need to recruit a new reviewer, return to your ranked list of potential reviewers for ideas.
 
 
 # How can I contribute to journal policy?
 
-There are countless ideas about how to make peer review better; we've captured many of these priorities in this repositories [issue tracker](https://github.com/acm-toce/documentation/issues). The EiC captures, prioritizes, and works through these issues through a [lightweight change process](https://github.com/acm-toce/documentation/wiki/How-does-the-journal-manage-change%3F) that involves feedback from the editorial board and the broader community. 
+There are countless ideas about how to make peer review better; we've captured many of these priorities in this repository's [issue tracker](https://github.com/acm-toce/documentation/issues). The EiC captures, prioritizes, and works through these issues through a [lightweight change process](https://github.com/acm-toce/documentation/wiki/How-does-the-journal-manage-change%3F) that involves feedback from the editorial board and the broader community. 
 
 Part of your role as an AE is responding to change proposals brought forth by the EiC. If a change proposal is particularly exciting to you, volunteer to collaborate with the EiC to help shape, revise, and implement the change.
 

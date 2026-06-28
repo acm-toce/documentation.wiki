@@ -17,7 +17,7 @@ Before anything is posted, we must clear the post with an author. After an autho
 > 
 > The journal publishes high quality, peer-reviewed research articles on all aspects of computing education of interest to computing education researchers, computing educators, instructional designers, teacher educators, school administrators, policy makers, and other stakeholders.
 > 
-> The social media posts will each feature a particular article, and will include a summary of the key findings and/or takeaways from the work  + an engaging graphic related to the takeaways of the article.
+> The social media posts will each feature a particular article, and will include a summary of the key findings and/or takeaways from the work + an engaging graphic related to the takeaways of the article.
 > 
 > For the attached paper, please generate three drafts of a social media post to advertise it. Additionally, provide three examples of a short quote from the paper which could be used in an image to go along with the post.
 

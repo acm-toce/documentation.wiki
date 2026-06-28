@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-Please read this, and read it thoroughly. The community counts on you to provide constructive, insightful feedback, and these guidelines reflect the broader communities wishes about how peer review proceed. Thank you!
+Please read this, and read it thoroughly. The community counts on you to provide constructive, insightful feedback, and these guidelines reflect the broader community's wishes about how peer review should proceed. Thank you!
 
 
 As a group of volunteers ourselves, the ACM TOCE editorial board is incredibly grateful for your volunteer effort! Without our collective effort, peer review would not be possible. We've written this guide to achieve two goals:
@@ -29,11 +29,11 @@ For more on the issue, see this [2019 Nature Article](https://www.nature.com/art
 
 Our goal is that every submission receives a recommendation within **90 days of the monthly submission deadline**. The journal staff reviews for basic anonymity and formatting, which takes a few days. The EiC reviews for scope, plagiarism, and high level quality, and then assigns an AE to manage the paper; this takes at least a week, sometimes two if multiple AEs need to be asked. The AE reviews for quality, optimally making desk reject decisions with another AE of their choice, or if they believe it might be publishable, they begin recruiting reviewers. This can take a few weeks.
 
-This means that by the time you receive the invite, the paper might have been received up to a month ago. Therefore, we prefer that all aim for all papers to be reviewed within **30 days** of accepting an invite. This ensures that once all reviews are received, the AE has at least 2 weeks to read the reviews, ask for revisions, and write a recommendation to the EiC, and at least 2 weeks for the EiC to make the final decision, or further discuss the recommendation with the AE. Therefore, the 30 day review window is essential to keeping the review cycle to 90 days.
+This means that by the time you receive the invite, the paper might have been received up to a month ago. Therefore, we ask that all reviews be completed within **30 days** of accepting an invite. This ensures that once all reviews are received, the AE has at least 2 weeks to read the reviews, ask for revisions, and write a recommendation to the EiC, and at least 2 weeks for the EiC to make the final decision, or further discuss the recommendation with the AE. Therefore, the 30 day review window is essential to keeping the review cycle to 90 days.
 
-Of course, if the timing isn't right, and you need more time, it's entirely appropriate to ask for an extra week or two. We'd much rather have your expertise on a paper a few weeks later than not have at it all. After all, expertise is scarce, and so we're happy to work around your schedule to make it feasible for you to review.
+Of course, if the timing isn't right, and you need more time, it's entirely appropriate to ask for an extra week or two. We'd much rather have your expertise on a paper a few weeks later than not have it at all. After all, expertise is scarce, and so we're happy to work around your schedule to make it feasible for you to review.
 
-We expect you to submit your review on the timeline you agreed to, whether 30 days or an extended timeline. When you're late, it creates work for AEs to remind you, it delays recommendations to the EiC, it leads authors to inquire to the EiC about the status of the paper. Because lateness creates work for everyone else, please do your best to avoid whenever possible. Obviously, this isn't always possible, and so please do your best to only commit to reviewing timelines that are actually feasible for you.
+We expect you to submit your review on the timeline you agreed to, whether 30 days or an extended timeline. When you're late, it creates work for AEs, who must remind you; it delays recommendations to the EiC; and it leads authors to inquire about the status of their paper. Because lateness creates work for everyone else, please do your best to avoid it whenever possible. Obviously, this isn't always possible, and so please do your best to only commit to reviewing timelines that are actually feasible for you.
 
 Here are some reminder practices that many reviewers have shared with us:
 
@@ -50,11 +50,11 @@ Please do not "ghost" our editors. They work very hard as volunteers to try to s
 
 We manage submissions in [Manuscript Central](http://mc.manuscriptcentral.com/toce). To access a paper:
 
-1. Log in. If you need to retrieve your account name and password, look for the "check for existing account" link on the login page and enter the email address used to send you the request for the review. This will then send to you your login and password.
-2. If you have not yet reviewed for ACM TOCE, AE will have created an ACM Manuscript account for you, but you'll need to fill out your profile.
-2. Click on **Referee Center**
-3. Find a section titled **Manuscripts Pending Review**, where you'll see the papers you're assigned.
-4. Click on the paper's title to view the submission and download its PDF if you like.
+1. Log in. If you need to retrieve your account name and password, look for the "check for existing account" link on the login page and enter the email address used to send you the request for the review. This will then send you your login and password.
+2. If you have not yet reviewed for ACM TOCE, an AE will have created an ACM Manuscript account for you, but you'll need to fill out your profile.
+3. Click on **Referee Center**.
+4. Find a section titled **Manuscripts Pending Review**, where you'll see the papers you're assigned.
+5. Click on the paper's title to view the submission and download its PDF if you like.
 
 # What if the submission isn't accessible?
 
@@ -68,17 +68,17 @@ First, note that there are many [ACM peer review policies](https://www.acm.org/p
 
 Before reviewing a paper (but shortly after you agree to review it), there are some important eligibility checks to do. (Don't save these for right before the deadline, as they may require finding an alternate reviewer).
 
-While all of our submissions are *double-anonymous* (you don't know the authors identity and the authors don't know yours), you may realize as you first start reading that you actually do know the authors. If you have a [conflict of interest](https://www.acm.org/publications/policies/conflict-of-interest) with them, email the AE immediately so that they can unassign you from the paper and invite someone else. However, if you merely know the identity of the authors, you do not necessarily need to recuse yourself from reviewing: breached anonymity risks introducing bias towards or against the authors, but perhaps your expertise is essential for reviewing and this is a worthwhile compromise. If you're not confident you can manage this bias, you are free to ask the AE to find a different reviewer.
+While all of our submissions are *double-anonymous* (you don't know the authors' identity and the authors don't know yours), you may realize as you first start reading that you actually do know the authors. If you have a [conflict of interest](https://www.acm.org/publications/policies/conflict-of-interest) with them, email the AE immediately so that they can unassign you from the paper and invite someone else. However, if you merely know the identity of the authors, you do not necessarily need to recuse yourself from reviewing: breached anonymity risks introducing bias towards or against the authors, but perhaps your expertise is essential for reviewing and this is a worthwhile compromise. If you're not confident you can manage this bias, you are free to ask the AE to find a different reviewer.
 
-Some source of bias aren't necessarily conflicts of interest, but **gaps in expertise**. Perhaps you start reading the paper and realize you don't have the expertise to evaluate it after all. If this is the case, write the AE and consult with them. Your expertise may still be valuable given the lack of other available expertise, or you may have a recommendation for a better reviewer. We can't optimize expertise alignment for every submission, but if you see a way to do so without significant delay, it may be worth it.
+Some sources of bias aren't necessarily conflicts of interest, but **gaps in expertise**. Perhaps you start reading the paper and realize you don't have the expertise to evaluate it after all. If this is the case, write the AE and consult with them. Your expertise may still be valuable given the lack of other available expertise, or you may have a recommendation for a better reviewer. We can't optimize expertise alignment for every submission, but if you see a way to do so without significant delay, it may be worth it.
 
-Another source of bias is **categorical opposition**. Perhaps now that you've seen the paper up closely, you realize you have a deep opposition to its premises, its methods, or its values. In some cases of conflict values, it might be appropriate for you to review anyway: for example, if a submission perpetuated hate in a way that the EiC and AE overlooked, it might be important for you to strongly critique the work for its positions and argue for its rejection on those grounds. But in other cases of conflicting opinions, it might *not* be appropriate for you to review: for example imagine a paper explored a learning context that involved the C++ programming language, which you despise. That might color your opinion of the work so much that you wouldn't be able to evaluate its merits, which might have nothing to do with the language choice. If you don't feel you can be objective because of such strong feelings, it might be appropriate to recuse yourself.
+Another source of bias is **categorical opposition**. Perhaps now that you've seen the paper up close, you realize you have a deep opposition to its premises, its methods, or its values. In some cases of conflicting values, it might be appropriate for you to review anyway: for example, if a submission perpetuated hate in a way that the EiC and AE overlooked, it might be important for you to strongly critique the work for its positions and argue for its rejection on those grounds. But in other cases of conflicting opinions, it might *not* be appropriate for you to review: for example, imagine a paper explored a learning context that involved the C++ programming language, which you despise. That might color your opinion of the work so much that you wouldn't be able to evaluate its merits, which might have nothing to do with the language choice. If you don't feel you can be objective because of such strong feelings, it might be appropriate to recuse yourself.
 
 There are likely many other reasons why you might decide to decline after accepting. Consult with your AE as any arise (and remember to do so immediately after accepting, to prevent significant delays in the review process).
 
 ## Reflect on your positionality
 
-Reviewing is fraught with implicit biases, assumptions, and unexamined values. We all are prone to these things; it takes explicit effort to identify them, and manage them, to fairly evaluate others' research. One way to manage these biases is to ask yourself these set of questions before reviewing a paper:
+Reviewing is fraught with implicit biases, assumptions, and unexamined values. We all are prone to these things; it takes explicit effort to identify them, and manage them, to fairly evaluate others' research. One way to manage these biases is to ask yourself this set of questions before reviewing a paper:
 
 * What epistemological frames are you bringing to the evaluation? Are they appropriate for the work?
 * What expertise are you bringing to evaluating the paper? What expertise are you _not_ bringing that might be needed?
@@ -97,7 +97,7 @@ There are a few other benefits to reading the review criteria before reading the
 
 * It can help you read the paper from the perspective of the criteria.
 * It can help you structure notes while reading in ways that align with the reviewing criteria.
-* It can help structure your review against the criteria, helping AEs and authors more easily under your critiques.
+* It can help structure your review against the criteria, helping AEs and authors more easily understand your critiques.
 
 ## Understand review quality
 
@@ -109,7 +109,7 @@ Reviews must have all of these qualities to be considered acceptable:
 * Is constructive, offering concrete suggestions for improvement
 * Provides full citations of overlooked scholarship
 * Written about the manuscript, not the authors
-* Be written by the reviewer, and not a surrogate or generative AI
+* Written by the reviewer, not a surrogate or generative AI
 
 Any review that does not meet all minimum requirements is considered unacceptable.
 
@@ -195,15 +195,15 @@ RECOMMENDATION
 
 ```
 
-See the Associate Editor guidelines for details on the [four possible recommendation categories](https://github.com/acm-toce/documentation/wiki/Associate-Editor-guidelines#step-5-review-reviews).
+See the Associate Editor guidelines for details on the [four possible recommendation categories](https://github.com/acm-toce/documentation/wiki/Associate-Editor-Guidelines#step-7-recommend).
 
 Note that many reviewers submit reviews that do not follow these guidelines, often submitting one sentence, one paragraph critiques that do not address the criteria above, or address other criteria outside our journal's consideration. This is unacceptable, harms the reviewer's reputation, harms the journal's reputation, and harms the quality of scholarship in our community. Please do not do this :)
 
 # What tone should my review have?
 
-Write your review **about the paper**, not the authors. You job isn't to critique them, their decisions, or their knowledge or expertise; it's to critique the document in front of you and the contributions it represents. You likely don't enjoy personal critiques in the reviews you receive, so avoid doing it to others.
+Write your review **about the paper**, not the authors. Your job isn't to critique them, their decisions, or their knowledge or expertise; it's to critique the document in front of you and the contributions it represents. You likely don't enjoy personal critiques in the reviews you receive, so avoid doing it to others.
 
-Be constructive; that means focusing on what makes the paper worthy of publication and what needs to change to ready it for publication. Your job is to help authors make a plan for eventual successful publication, not to tell them everything they did wrong. We are a community of scholars that supports each other and builds on each others work, and peer review is a part of that.
+Be constructive; that means focusing on what makes the paper worthy of publication and what needs to change to ready it for publication. Your job is to help authors make a plan for eventual successful publication, not to tell them everything they did wrong. We are a community of scholars that supports each other and builds on each other's work, and peer review is a part of that.
 
 Finally, lead with love: when you review something, remember that you are potentially writing to a current or future colleague, someone who might look up to you, or someone you look up to. Peer review should be a place where we teach each other and help each other make collective progress, not where we tear each other down through criticism and competition.
 

@@ -17,10 +17,10 @@ On the first Thursday of each month, the EiC will also process new submissions.
 New submissions are processed by the EiC as follows:
 
 * All submissions are first reviewed by the journal admin for formatting and anonymity requirements. If they find problems with these, the submission will be "unsubmitted." Authors have a week to resubmit a properly formatted and anonymized submission, otherwise they will have to wait for a future submission deadline.
-* The Deputy EIC reviews submissions for scope, recommending any out of scope desk rejects, explaining the rationale.
+* The Deputy EiC reviews submissions for scope, recommending any out-of-scope desk rejects and explaining the rationale.
 * After submissions are reviewed by the admin and Deputy, the EiC will:
   * Send out desk rejects
-  * Identify all AE's who have received 3 or fewer assignments in the past 3 months and are not on leave, and sort them in decreasing order by number of current assignments.
+  * Identify all AEs who have received 3 or fewer assignments in the past 3 months and are not on leave, and sort them in decreasing order by number of current assignments.
   * Review each paper's cover letter and history of submission to gather any context about the submission.
   * Review the paper's automatically generated plagiarism check to see if issues need further investigation. If there is an issue, the EiC will research the overlap and communicate with authors or ACM as necessary.
   * Choose the most expert AE from the eligible list to assign.
@@ -28,13 +28,13 @@ New submissions are processed by the EiC as follows:
 > [!IMPORTANT]  
 > The AE assignment order above ensures that all AEs are getting a similar workload but also not too overloaded at any given time, while maximizing expertise.
 
-After an AE is assigned and accepts, they follow the process described in the [Associate Editor guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-guidelines).
+After an AE is assigned and accepts, they follow the process described in the [Associate Editor guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-Guidelines).
 
 # Conflicts of interest
 
 AEs are allowed to submit to the journal. Since this creates an obvious conflict of interest, the EiC ensures that AEs are never assigned to edit their own submissions and that they have no visibility into the confidential review process.
 
-EiCs are also allowed to submit to the journal, as are authors who have a conflict of interest with the EiC (institutional, collaborative, personal). Any submission for which the EiC-Chief has a conflict of interest is handled by an Acting EiC, appointed by the EiC to handle all conflicted papers. The Acting EiC follows the submission process above and makes the final decision on the submission. The EiC has no visibility into the confidential review process, no influence over its outcomes, and receives only the same communication about the submission that other authors do.
+EiCs are also allowed to submit to the journal, as are authors who have a conflict of interest with the EiC (institutional, collaborative, personal). Any submission for which the EiC has a conflict of interest is handled by an Acting EiC, appointed by the EiC to handle all conflicted papers. The Acting EiC follows the submission process above and makes the final decision on the submission. The EiC has no visibility into the confidential review process, no influence over its outcomes, and receives only the same communication about the submission that other authors do.
 
 > [!IMPORTANT]  
 > Editors are allowed to submit for several reasons: 1) they may have collaborators and doctoral students who need to be able to submit to ACM TOCE, 2) disallowing submissions would disincentivize research-active scholars from volunteering for the role. There are tradeoffs with allowing this, primarily perceptions of conflict of interest.

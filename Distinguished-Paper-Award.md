@@ -1,4 +1,4 @@
-ACM TOCE recognizes up to 1% of it's submitted papers each year with a **ACM TOCE Distinguished Paper** award. This page details policy and process for the award. Other documents such as the review template and Associate Editor guidelines implement parts of this process as well.
+ACM TOCE recognizes up to 1% of its submitted papers each year with an **ACM TOCE Distinguished Paper** award. This page details policy and process for the award. Other documents such as the review template and Associate Editor guidelines implement parts of this process as well.
 
 # Frequency and Eligibility
 
@@ -14,7 +14,7 @@ Papers nominated and selected for this award should be **exemplary** in **all** 
 
 "Exemplary" means that a submission is not just *sufficient* for publication on each dimension, but is:
 
-1) a model for other papers to follow
+1) is a model for other papers to follow,
 2) is notable for its significance to research and/or practice, *and*
 3) is remarkable in the clarity and insight of its communication.
 
@@ -48,13 +48,13 @@ The EiC or Deputy EiC will provide the committee with a packet of the eligible p
 2. Committee members independently and privately read each nominated paper in relation to the criteria, decide whether each meets the award criteria, and develop a ranking and rationale
 3. Committee members meet one last time to share rankings and attempt to arrive at consensus on the awarded papers
 
-If the committee does not believe any nominated papers meet the criteria, or cannot come to consensus on award papers, no papers are award for the year.
+If the committee does not believe any nominated papers meet the criteria, or cannot come to consensus on award papers, no papers are awarded for the year.
 
 # Announcement
 
-Authors will be notified first. The award will be a physical certificate or plaque, mailed to the authors of the awarded paper(s). The award will be announced at the first TOCE Session at the SIGCSE Technical Symposium and on the TOCE website where a register of all past award winners will be maintained. Authors of award winning papers will be eligible for an invitation to present their paper at a TOCE session, assuming capacity is available at the Technical Symposium. The award will also be noted in the ACM Digital Library.
+Authors will be notified first. The award will be a physical certificate or plaque, mailed to the authors of the awarded paper(s). The award will be announced at the first TOCE Session at the SIGCSE Technical Symposium and on the TOCE website where a register of all past award winners will be maintained. Authors of award-winning papers will be eligible for an invitation to present their paper at a TOCE session, assuming capacity is available at the Technical Symposium. The award will also be noted in the ACM Digital Library.
 
-The Editor-in-Chief will implement all of the above. However, if the awardees includes the Editor-in-Chief, the chair of the awards committee will implement them, to avoid perceptions of conflict of interest.
+The Editor-in-Chief will implement all of the above. However, if the awardees include the Editor-in-Chief, the chair of the awards committee will implement them, to avoid perceptions of conflict of interest.
 
 # Archiving
 
