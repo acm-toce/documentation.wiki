@@ -130,7 +130,7 @@ If neither of the above decisions are appropriate, then you'll start a peer revi
 
 ## Step 4. Invite reviewers
 
-If you've decided to review a paper, your first job is to solicit **three high quality reviews** within **1 month** of submission. The goal is to find reviewers that can offer expert opinions on the work and do not have a conflict of interest with the author. Ideally, all three reviewers would be world experts on the topic (though this is frequently not possible).
+If you've decided to review a paper, your first job is to solicit **three high quality reviews** within **1 month** of our monthly submission due date (the first Thursday of each month). The goal is to find reviewers that can offer expert opinions on the work and do not have a conflict of interest with the author. Ideally, all three reviewers would be world experts on the topic (though this is frequently not possible). The expectation of three reviews comes from the [ACM Publications Board](https://www.acm.org/publications/policies/pre-publication-evaluation).
 
 > [!IMPORTANT]  
 > If the submission is a book review, we only require **two** reviewers, instead of the standard three.
@@ -186,7 +186,7 @@ If you cannot find a third review, and you've met the following conditions, it i
 * The two reviews are mostly in agreement AND
 * The AE is willing to write a more substantial recommendation that is essentially a review and recommendation combined
 
-This policy balances expediency with fairness. You can, but are not required to, consult with the EiC before submitting a recommendation with two reviews, but if you don’t the EiC may bounce the recommendation back. Sometimes the EiC will ask authors for their preference as well.
+This policy balances expediency with fairness, and is alignment with the [ACM Publications Board](https://www.acm.org/publications/policies/pre-publication-evaluation)'s policy, indicating that fewer than three reviews are acceptable on a case-by-case basis at the discretion of the Editor-in-Chief. You can, but are not required to, consult with the EiC before submitting a recommendation with two reviews, but if you don’t the EiC may bounce the recommendation back. Sometimes the EiC will ask authors for their preference as well.
 
 ## Step 5. Remind reviewers
 
