@@ -105,6 +105,10 @@ Papers need to be clear and concise, both to be comprehensible to diverse audien
 * Merely being too short. Some papers don't need a lot of space to clearly convey their discoveries. (Of course, a short paper might be critiqued on other grounds, such as omitting methodological details).
 * Merely being too long. Some papers (especially qualitative work) need more words to convey their discoveries. They shouldn't be penalized for their choice of method. (Of course, a long paper might be critiqued on other grounds, such as being too verbose).
 
+**Do** critique a submission for...
+
+* Not being accessible to readers who use screen readers.
+
 # Recommendations
 
 Based on the criteria above, reviewers and Associate Editors select one of four recommendations: *Accept*, *Accept with Revisions*, *Revise and Resubmit*, or *Reject*. You can see the precise meaning of each of these in our [Associate Editor guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-Guidelines#step-7-recommend).
