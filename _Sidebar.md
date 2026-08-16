@@ -1,6 +1,7 @@
 Authors
 * [How are submissions reviewed?](How-are-submissions-reviewed%3F)
 * [How do special issues work?](How-do-special-issues-work%3F)
+* [Making your PDF accessible](How-do-I-make-my-PDF-accessible%3F)
 
 Reviewers
 * [Volunteer to review](Volunteer-to-review)
