@@ -31,4 +31,4 @@ Book review recommendations are as follows:
 * **Revise and Resubmit**. The review *could* meet all of the requirements above, but does not yet, and authors are encouraged to revise it so that it does.
 * **Reject**. The book is out of scope, the review does not and cannot meet all of the requirements above, or the review has already been revised once and still does not meet requirements.
 
-Book reviews are assigned to an Associate Editor and to no more than 2 reviewers. The Associate Editor will make one of the recommendations above, and the EiC will approve.
+Book reviews are assigned to an Associate Editor and two reviewers. The Associate Editor will make one of the recommendations above, and the EiC will approve.
