@@ -26,9 +26,9 @@ What to Avoid:
 
 Book review recommendations are as follows:
 
-* **Accept**. The review meets all of the requirements above.
-* **Accept with Revisions**. The review meets all of the requirements above, but would benefit from some minor changes to improve clarity.
-* **Revise and Resubmit**. The review *could* meet all of the requirements above, but does not yet, and authors are encouraged to revise it so that it does.
-* **Reject**. The book is out of scope, the review does not and cannot meet all of the requirements above, or the review has already been revised once and still does not meet requirements.
+* `Accept`. The review meets all of the requirements above.
+* `Accept with Revisions`. The review meets all of the requirements above, but would benefit from some minor changes to improve clarity.
+* `Revise and Resubmit`. The review *could* meet all of the requirements above, but does not yet, and authors are encouraged to revise it so that it does.
+* `Reject`. The book is out of scope, the review does not and cannot meet all of the requirements above, or the review has already been revised once and still does not meet requirements.
 
 Book reviews are assigned to an Associate Editor and two reviewers. The Associate Editor will make one of the recommendations above, and the EiC will approve.

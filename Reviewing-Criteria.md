@@ -111,5 +111,5 @@ Papers need to be clear and concise, both to be comprehensible to diverse audien
 
 # Recommendations
 
-Based on the criteria above, reviewers and Associate Editors select one of four recommendations: *Accept*, *Accept with Revisions*, *Revise and Resubmit*, or *Reject*. You can see the precise meaning of each of these in our [Associate Editor guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-Guidelines#step-7-recommend).
+Based on the criteria above, reviewers and Associate Editors select one of four recommendations: `Accept`, `Accept with Revisions`, `Revise and Resubmit`, or `Reject`. You can see the precise meaning of each of these in our [Associate Editor guidelines](https://github.com/acm-toce/documentation/wiki/Associate-Editor-Guidelines#step-7-recommend).
 

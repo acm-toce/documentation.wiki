@@ -47,7 +47,7 @@ But there are several other duties they have related to this. Here's a calendar 
 
 ## September
 
-- **Solicit interest in presenting at the SIGCSE Technical Symposium**. The EiC asks the ACM journal administrator for a list of eligible papers and their corresponding authors' email addresses — papers with an Accept or Accept with Revisions decision before September 1 (see the [author guidelines](https://dl.acm.org/journal/toce/author-guidelines#sigcse) for the canonical eligibility rule) — and then solicits interest from authors in presenting at SIGCSE.
+- **Solicit interest in presenting at the SIGCSE Technical Symposium**. The EiC asks the ACM journal administrator for a list of eligible papers and their corresponding authors' email addresses — papers with an `Accept` or `Accept with Revisions` decision before September 1 (see the [author guidelines](https://dl.acm.org/journal/toce/author-guidelines#sigcse) for the canonical eligibility rule) — and then solicits interest from authors in presenting at SIGCSE.
 
 ## October
 
