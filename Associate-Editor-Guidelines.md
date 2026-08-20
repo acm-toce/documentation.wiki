@@ -109,8 +109,6 @@ The second possible decision is **Reject**. This is different from **Reject with
 
 If you choose to **Reject**, think of the review process as the same as with any other submission, but instead of finding three reviews, you're finding _one_, and instead of recruiting from the broader community, you're recruiting an Associate Editor from the editorial board. Once you get a review from another AE, you'll submit a recommendation to the Editor as normal, and the Editor will make the official Reject decision. Authors will see your recommendation, the AE review you solicited, and the Editor's decision letter.
 
-If you do not believe you need a second opinion, you may submit a recommendation with zero other reviews. Only do this when you believe the grounds for rejection are unambiguous and extremely unlikely to be judged differently by another editor.
-
 To do this, your first step is to invite an AE to review. Review the [editorial board](https://dl.acm.org/journal/toce/editorial-board) for a list. Use Manuscript Central's person search to find the secondary AE (email is the most reliable query):
 
 <img alt="A screenshot of the referee search form." src="https://github.com/acm-toce/documentation/raw/main/Images/mc-person-search.png" />
@@ -125,7 +123,13 @@ Set the “_# reviews needed to make decision_" to “1”:
 
 Find the referee list at the top of the page and press the _invite_ button to invite the second AE. A popup window will appear with a draft email; modify it to state that you are seeking a second opinion on the paper to decide whether it is suitable for peer review. Request that the opinion be returned within **14 days**. When you receive the secondary AE's opinion, submit the recommendation to the EiC for review and they will approve the recommendation.
 
-Remember that when you desk reject, the author is only receiving feedback from two people; this puts a bigger burden on you to offer constructive critique, since you will not have external reviewers doing that work for you. Be thoughtful, kind, and helpful, offering authors concrete guidance on what they could have done differently.
+If you do not believe you need a second opinion, you may submit a recommendation with zero other reviews. Only do this when you believe the grounds for rejection are unambiguous and extremely unlikely to be judged differently by another editor. In this case, skip the reviewer invitation described above, but note that Manuscript Central will not let you submit a recommendation until the number of completed reviews meets the number required. Therefore, before you can submit, you must set the “_# reviews needed to make decision_" control to “0”:
+
+<img alt="A screenshot of the reviews required control." src="https://github.com/acm-toce/documentation/raw/main/Images/mc-reviews-required.png" width="200px" />
+
+Once it is set to “0”, the option to submit a recommendation will appear, and you can write and submit your **Reject without Review** recommendation to the EiC as normal.
+
+Remember that when we desk reject, the author is only receiving feedback from the Editor and Associate Editor. This puts a bigger burden on you to offer constructive critique, since you will not have external reviewers doing that work for you. Be thoughtful, kind, and helpful, offering authors concrete guidance on what they could have done differently.
 
 If neither of the above decisions are appropriate, then you'll start a peer review process.
 
