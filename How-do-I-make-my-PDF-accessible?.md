@@ -47,7 +47,13 @@ Word can produce reasonably accessible PDFs, but will require manual checking. I
 
 # Reporting Standards templates
 
-If you are using the journal's [Reporting Standards (JARS) templates](https://dl.acm.org/journal/toce/author-guidelines#reporting), we will soon update them to include accessibility support. Write the Editor if you're using them and need an accessible version before we have them finalized.
+The journal's [Reporting Standards (JARS) templates](https://dl.acm.org/journal/toce/author-guidelines#reporting) now include accessibility support, so if you start from one you get most of the above for free.
+
+The LaTeX templates already set `\DocumentMetadata` for tagging and `\tagpdfsetup{table/header-rows={1}}` for tables; you still need to add an `alt` description to each `\includegraphics`. Compile them with LuaLaTeX. They require version 2.19 or later of the ACM `acmart` class and deliberately do not bundle a copy of it, so Overleaf and current TeX distributions give you the up-to-date one — do not add an `acmart.cls` next to `main.tex`, as a local copy overrides the good one.
+
+The Word templates carry the accessibility instructions inline: use the template's heading styles, build tables with Word's table feature rather than pasting images, add alt text to every image, set the document title and language, and check the result with Review → Check Accessibility before exporting.
+
+The templates are maintained at [acm-toce/documentation](https://github.com/acm-toce/documentation/tree/main/Templates); write the Editor if something in them is not working for you.
 
 # More tips
 
