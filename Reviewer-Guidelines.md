@@ -48,7 +48,7 @@ Please do not "ghost" our editors. They work very hard as volunteers to try to s
 
 # Where do I find submissions assigned to me?
 
-We manage submissions in [Manuscript Central](http://mc.manuscriptcentral.com/toce). To access a paper:
+We manage submissions in [Manuscript Central](https://mc.manuscriptcentral.com/toce). To access a paper:
 
 1. Log in. If you need to retrieve your account name and password, look for the "check for existing account" link on the login page and enter the email address used to send you the request for the review. This will then send you your login and password.
 2. If you have not yet reviewed for ACM TOCE, an AE will have created an ACM Manuscript account for you, but you'll need to fill out your profile.

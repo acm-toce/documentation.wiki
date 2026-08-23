@@ -79,7 +79,7 @@ You want to first verify a few things:
 
 ## Step 3. Decide whether to review
 
-Assuming you're eligible, available, and sufficiently expert, you'll next make one of two decisions.
+Assuming you're eligible, available, and sufficiently expert, you'll next decide whether the paper should go out for peer review at all. There are three decisions available to you before review begins: `Unsubmit`, `Reject without Review`, and `Reject`.
 
 One possible first decision is to **Unsubmit**. Reasons to unsubmit are:
 
@@ -89,7 +89,7 @@ One possible first decision is to **Unsubmit**. Reasons to unsubmit are:
 
 If you believe a paper needs to be unsubmitted, write the Editor to consult and they will unsubmit. (Note that if an unsubmitted paper is resubmitted, Manuscript Central may not notify you, so make sure to check for updates.)
 
-Another possible decision is `Reject without Review`. The EiC is supposed to catch these prior to assigning an AE, but sometimes the case is ambiguous and they will assign an AE to get a second opinion. These are reasons you might reject without review:
+The second possible decision is `Reject without Review`. The EiC is supposed to catch these prior to assigning an AE, but sometimes the case is ambiguous and they will assign an AE to get a second opinion. These are reasons you might reject without review:
 
 - The paper seems [out of scope](https://dl.acm.org/journal/toce/scope).
 - The paper is not research, based on the definition we provide in the [journal scope](https://dl.acm.org/journal/toce/scope).
@@ -100,7 +100,7 @@ Another possible decision is `Reject without Review`. The EiC is supposed to cat
 
 If you see one of these issues, consult with the EiC within _one week_ of being assigned when possible. If they agree with the issue, they will unassign you from the paper and reject it without review, explaining the rationale to the authors. (In the case of fixable problems like anonymity, we may "unsubmit", giving authors a chance to repair the issue).
 
-The second possible decision is `Reject`. This is different from `Reject without Review` in that you will solicit a review from a second AE or external reviewer, and so it is technically reviewed, but only by one other person, to get at least one more opinion on your judgement. These are reasons you might choose to `Reject`:
+The third possible decision is `Reject`. This is different from `Reject without Review` in that you will solicit a review from a second AE or external reviewer, and so it is technically reviewed, but only by one other person, to get at least one more opinion on your judgement. These are reasons you might choose to `Reject`:
 
 - Unjustified length. (There is no set limit, but there are a variety of reasons why something might be appropriate, including verbosity, or something being the wrong genre, like a book or dissertation. Note that qualitative work is _always_ longer than quantitative work, and thus its extra length is justified).
 - The paper is missing essential, relevant discourses (e.g., missing entire communities of work, as opposed to one or two references).
@@ -127,7 +127,7 @@ If you do not believe you need a second opinion, you may submit a recommendation
 
 <img alt="A screenshot of the reviews required control." src="https://github.com/acm-toce/documentation/raw/main/Images/mc-reviews-required.png" width="200px" />
 
-Once it is set to “0”, the option to submit a recommendation will appear, and you can write and submit your `Reject without Review` recommendation to the EiC as normal.
+Once it is set to “0”, the option to submit a recommendation will appear, and you can write and submit your `Reject` recommendation to the EiC as normal.
 
 Remember that when we desk reject, the author is only receiving feedback from the Editor and Associate Editor. This puts a bigger burden on you to offer constructive critique, since you will not have external reviewers doing that work for you. Be thoughtful, kind, and helpful, offering authors concrete guidance on what they could have done differently.
 
@@ -138,7 +138,14 @@ If neither of the above decisions are appropriate, then you'll start a peer revi
 If you've decided to review a paper, your first job is to solicit **three high quality reviews** within **1 month** of our monthly submission deadline (the 1st of each month; assignments go out in the first week). The goal is to find reviewers that can offer expert opinions on the work and do not have a conflict of interest with the author. Ideally, all three reviewers would be experts on the topic (though this is frequently not possible; it is okay to have a less experienced reviewer, such as a Ph.D. student). The expectation of three reviews comes from the [ACM Publications Board](https://www.acm.org/publications/policies/pre-publication-evaluation).
 
 > [!IMPORTANT]  
-> If the submission is a book review, we only require **two** reviewers, instead of the standard three.
+> How many reviews you need depends on the submission type:
+>
+> - **Research articles**: three.
+> - **Book reviews**: two.
+> - **Opinions and editorials**: none; the EiC evaluates these directly.
+> - **Special issues**: guest editors may set their own number.
+>
+> If you have made a genuine effort and cannot find a third reviewer, and the two reviews you have are in agreement, write to the EiC and you may proceed with two. See [Step 5](#step-5-remind-reviewers) for how to change the _# reviews required to make decision_ control.
 
 To begin, start by making a list of at least 6 potential reviewers, ideally more, as some might be conflicts and some might decline. Construct your list entirely in Manuscript Central so that if someone else needs to take over your work, they have access to the research you've done to find potential reviewers.
 
@@ -266,9 +273,9 @@ Possible recommendations include:
 
 - `Accept`. You think the paper is ready to publish, without revision. You might recommend minor changes to fix typographical errors or improve clarity. This decision type is extremely rare on the first try, but is possible, especially for a paper that might have been a resubmission from a conference or different journal. Once a paper receives an `Accept` decision, it is eligible for the [ACM TOCE Distinguished Paper Award](Distinguished-Paper-Award). Read the criteria, and if you believe it should be awarded, include a nomination statement in the _confidential comments to the editor_ field.
 
-- `Accept with Revisions`. There are some revisions you think are necessary and would like to review them before publication, but not send them out again for review. Authors are given up to 60 days to resubmit a new version of the paper that incorporates the revisions recommended by the editors and reviewers. Because the revisions to the paper are minor, the revised manuscript is not sent out for a second round of peer review. Instead, the associate editor evaluates the changes and renders a decision. Note that a paper may generally receive a decision of `Accept with Revisions` only once; there are plenty of exceptions if you think the paper is on track to `Accept`.
+- `Accept with Revisions`. There are some revisions you think are necessary and would like to review them before publication, but not send them out again for review. Authors are given up to 60 days to resubmit a new version of the paper that incorporates the revisions recommended by the editors and reviewers. That 60 days is a guideline rather than a hard limit; authors may always ask for an extension, and we grant them. Because the revisions to the paper are minor, the revised manuscript is not sent out for a second round of peer review. Instead, the associate editor evaluates the changes and renders a decision. A paper may receive `Accept with Revisions` more than once. If the revision does not yet address the feedback, it is entirely appropriate to ask for another round rather than reject, as long as you believe the paper is on track to `Accept`. Each of those rounds stays with you: an `Accept with Revisions` revision is never sent back out for peer review.
 
-- `Revise and Resubmit`. Revisions could make the submission acceptable, but they should be reviewed again, ideally by the same reviewers, before publishing. This leaves open the possibility that the revisions do _not_ make the submission acceptable, and that it might therefore be rejected. The authors may choose to submit a revised manuscript that addresses these issues. The revised manuscript will be sent out for a second round of peer review, preferably using the same reviewers who reviewed the original manuscript. Whether to choose `Revise and Resubmit` is ultimately a prediction. If the paper has a chance of becoming publishable, based on what you know now, we think it’s worth giving authors that chance. But if everything you know about a manuscript suggests that it either a) wouldn’t be publishable, or b) can’t be judged without seeing a substantial revision, then it’s okay to reject the paper. That sends a strong signal that the paper would have to be very different to be considered for publication.
+- `Revise and Resubmit`. Revisions could make the submission acceptable, but they should be reviewed again, ideally by the same reviewers, before publishing. This leaves open the possibility that the revisions do _not_ make the submission acceptable, and that it might therefore be rejected. The authors may choose to submit a revised manuscript that addresses these issues. The revised manuscript will be sent out for a second round of peer review, preferably using the same reviewers who reviewed the original manuscript. Authors generally have up to a year, stated in the decision letter; this too is a guideline, and authors may ask for an extension at any point before the date passes. If the date passes with no revision and no request for more time, the submission is withdrawn, and the authors are welcome to submit the work later as a new submission. Whether to choose `Revise and Resubmit` is ultimately a prediction. If the paper has a chance of becoming publishable, based on what you know now, we think it’s worth giving authors that chance. But if everything you know about a manuscript suggests that it either a) wouldn’t be publishable, or b) can’t be judged without seeing a substantial revision, then it’s okay to reject the paper. That sends a strong signal that the paper would have to be very different to be considered for publication.
   - **Note**: submissions generally receive only _one_ round of `Revise and Resubmit`. If the revised manuscript fails to receive a decision of `Accept with Revisions` or `Accept` after that second round of review, you should generally reject it. We limit rounds this way because reviewers are rarely willing or able to read and evaluate a manuscript a third time, and asking them to do so risks both long delays for authors and losing reviewers’ expertise on future submissions.
   - **One exception**: if everything standing between the manuscript and acceptance is a single, narrowly-scoped issue that you do not have the expertise to verify yourself (for example, confirming a corrected analysis or a revised methodological claim) you may issue a second `Revise and Resubmit` and ask _one_ reviewer, ideally the one who raised the issue, to spot check that specific concern rather than re-review the whole manuscript. Only do this when you believe the paper will be publishable if that issue is resolved, and say explicitly in your recommendation and decision letter what the spot check will cover, so that authors and the reviewer both know the scope is narrow. If the remaining concerns are broad enough that the full set of reviewers would need to weigh in again, reject instead.
 
