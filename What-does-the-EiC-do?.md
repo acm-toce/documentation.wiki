@@ -61,6 +61,8 @@ But there are several other duties they have related to this. Here's a calendar 
 
 # Ad hoc tasks
 
+The editor also keeps an eye on the [Reciprocal Reviews](https://reciprocal.reviews) token supply. Welcome grants are minted automatically without minter approval, so the currency page is the one part of the economy with no human in the loop; review it periodically and coordinate with the venue's minters if the supply is drifting.
+
 Sometimes the editor does data pulls, in order to contact authors and reviewers. For example, we have a few saved reports that are useful for this work:
 
 - `User performance reports > Standard Reports > Reviewer summary` on the admin page shows all reviewers within a date range

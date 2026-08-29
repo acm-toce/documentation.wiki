@@ -2,12 +2,14 @@ Once a week, the Editor-in-Chief (EiC) conducts editing activities on the [ACM T
 
 On a weekly basis, they will:
 
-* Identify any "Overdue Reviewer Response", "Overdue Referee Invitation", or "Awaiting Referee Selection" papers that are substantially late, and reach out to AEs if they need assistance in getting reviewers to review.
-* Review any "Awaiting Decision Approval" recommendations from Associate Editors (AEs)
-  * Review the email drafted by the AE.
-  * Review the reviews obtained by the AE.
-  * Communicate with the AE via Manuscript Central if their recommendation or the reviews are out of compliance with the journal's reviewing guidelines or there are other concerns.
-  * Once the AE's draft email is final, correct any typos and send the decision to the corresponding authors.
+- Identify any "Overdue Reviewer Response", "Overdue Referee Invitation", or "Awaiting Referee Selection" papers that are substantially late, and reach out to AEs if they need assistance in getting reviewers to review.
+- Review any "Awaiting Decision Approval" recommendations from Associate Editors (AEs)
+  - Review the email drafted by the AE.
+  - Review the reviews obtained by the AE.
+  - Communicate with the AE via Manuscript Central if their recommendation or the reviews are out of compliance with the journal's reviewing guidelines or there are other concerns.
+  - Once the AE's draft email is final, correct any typos and send the decision to the corresponding authors.
+  - After the decision goes out, they will open the submission in [Reciprocal Reviews](https://reciprocal.reviews/venue/acmtoce/submissions), confirm the AE has marked every reviewer assignment complete, then press **Mark done**. This compensates the editors assigned to the submission and closes it — so it only pays the editor who claimed the paper; if nobody ever claimed it, claim it first. It is blocked while any approved assignment is still uncompensated, and it cannot be undone.
+- Review any pending compensation requests and proposed transactions at the venue, including mints proposed to cover compensation when the reserve runs short.
 
 In the first week of each month, the EiC will also process new submissions. Only submissions that are complete, properly formatted, and anonymized before the 1st of the month (anywhere on Earth) are included in that month's cycle.
 
@@ -16,14 +18,19 @@ In the first week of each month, the EiC will also process new submissions. Only
 
 New submissions are processed by the EiC as follows:
 
-* All submissions are first reviewed by the journal admin for formatting and anonymity requirements. If they find problems with these, the submission will be "unsubmitted." Authors may resubmit whenever they are ready; a submission must be complete, properly formatted, and anonymized before the 1st of a month to be considered in that month's cycle.
-* The EiC reviews submissions for scope, identifying any out-of-scope desk rejects and drafting the rationale.
-* After submissions are reviewed by the admin, the EiC will:
-  * Send out desk rejects (these may be sent as soon as they are identified, ahead of monthly AE assignment)
-  * Identify all AEs who have received 3 or fewer assignments in the past 3 months and are not on leave, and sort them in decreasing order by number of current assignments.
-  * Review each paper's cover letter and history of submission to gather any context about the submission.
-  * Review the paper's automatically generated plagiarism check to see if issues need further investigation. If there is an issue, the EiC will research the overlap and communicate with authors or ACM as necessary.
-  * Choose the most expert AE from the eligible list to assign.
+- All submissions are first reviewed by the journal admin for formatting and anonymity requirements. If they find problems with these, the submission will be "unsubmitted." Authors may resubmit whenever they are ready; a submission must be complete, properly formatted, and anonymized before the 1st of a month to be considered in that month's cycle.
+- The EiC reviews submissions for scope, identifying any out-of-scope desk rejects and drafting the rationale.
+- After submissions are reviewed by the admin, the EiC will:
+  - Send out desk rejects (these may be sent as soon as they are identified, ahead of monthly AE assignment)
+  - Identify all AEs who have fewer than 3 active assignments in the past 3 months and are not on leave, and sort them in decreasing order by number of current assignments.
+  - Review each paper's cover letter and history of submission to gather any context about the submission.
+  - Review the paper's automatically generated plagiarism check to see if issues need further investigation. If there is an issue, the EiC will research the overlap and communicate with authors or ACM as necessary.
+  - Claim the submission in [Reciprocal Reviews](https://reciprocal.reviews/venue/acmtoce/submissions). New submissions appear there as _needs an editor_; press **edit this** to take it on. Because TOCE has more than one editor, nothing is assigned automatically — Reciprocal Reviews emails the editors instead, and whoever is handling the paper claims it. This is also how a conflicted paper reaches the right person: the Acting EiC claims it and the EiC does not.
+  - Check the submission is fully paid in Reciprocal Reviews. Nothing in Manuscript Central blocks an unpaid paper, and a submission can sit part-paid while co-authors approve their shares. If it is not paid, they hold the assignment and write the corresponding author. For a revision, check the author has paid for it — a revision costs less than a new submission, but until it is paid for its re-reviewers cannot be compensated.
+  - Choose the most expert AE from the eligible list to assign.
+
+> [!IMPORTANT]  
+> Claiming is not optional bookkeeping. Until someone is editing a submission in Reciprocal Reviews, **no assignment on it can be approved and it cannot be marked done** — so the Associate Editor cannot compensate reviewers, and no editor can be compensated either. Claim the paper in the same sitting you assign the AE.
 
 > [!IMPORTANT]  
 > The AE assignment order above ensures that all AEs are getting a similar workload but also not too overloaded at any given time, while maximizing expertise.
