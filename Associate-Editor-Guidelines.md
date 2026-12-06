@@ -38,7 +38,7 @@ Three things to understand before your first assignment:
 
 - **Peer review still happens entirely in Manuscript Central.** Reciprocal Reviews never receives a manuscript or a review. It records that the work happened and moves tokens.
 - **Nothing is automatic.** No one is paid because a review arrived. Authors follow a link to pay; you follow links to credit your reviewers, and the EiC credits you. If you skip these steps, your reviewers simply do not get paid, so it is your responsibility to follow through. Reviewers can request compensation if they believe you've forgotten.
-- **No submission receives an Associate Editor until it has been paid for.** A submission must be paid in full before the 1st of the month to enter that month's cycle; otherwise it waits for the next one. The Editor-in-Chief verifies payment before assigning.
+- **No submission receives an Associate Editor until it has been paid for.** A submission must be paid in full before the 1st of the month to enter that month's cycle; otherwise it waits for the next one, and is desk rejected if it is still unpaid by then. The Editor-in-Chief verifies payment before assigning.
 
 Your part is small but key:
 
