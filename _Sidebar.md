@@ -12,7 +12,7 @@ Reviewers
 - [Reviewing criteria](Reviewing-Criteria)
 - [Book review criteria](Book-review-criteria)
 - [Dataset review criteria](Dataset-review-criteria)
-- [Dataset statement schema](Data-statement-schema)
+- [Data statement schema](Data-statement-schema)
 
 Associate Editors
 

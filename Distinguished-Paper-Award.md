@@ -1,12 +1,12 @@
-ACM TOCE recognizes up to 1% of its submitted papers each year with an **ACM TOCE Distinguished Paper** award. This page details policy and process for the award. Other documents such as the review template and Associate Editor guidelines implement parts of this process as well.
+ACM TOCE recognizes up to 1% of the papers it accepts each year with an **ACM TOCE Distinguished Paper** award. This page details policy and process for the award. Other documents such as the review template and Associate Editor guidelines implement parts of this process as well.
 
 # Frequency and Eligibility
 
-The award is **annual** and eligibility periods span September 1st to August 31st of the following year (inclusive). Up to 1% of research articles published (DOI issued), rounded up to the nearest integer percentage, will be awarded. For example, between September 1, 2022 and August 31, 2023, 44 submissions were published, and so at most 1 article would have been granted the ACM TOCE 2023 Distinguished Paper Award. If annual TOCE published submissions rose to 101, then there would be two papers awarded.
+The award is **annual** and eligibility periods span September 1st to August 31st of the following year (inclusive). A paper is eligible in the period in which it receives its final `Accept` decision. Up to 1% of the research articles accepted in the period, rounded up to the nearest whole paper, will be awarded. For example, if 44 papers were accepted in a period, at most 1 would be awarded; if 101 were accepted, at most 2 would be.
 
 Papers for which the EiC or Board members have conflicts of interest are eligible to be nominated and awarded, to avoid disincentivizing future EiCs and Board members from taking the roles, as ineligibility would discourage collaboration and journal service. These conflicts of interest are managed as described below in the selection process.
 
-*The award was approved by the ACM Publications Board in June of 2024, and so the first period of eligibility begins September 1st, 2024 and continues through August 31st, 2025, with the first award possible at the end of 2025.*
+*The award was approved by the ACM Publications Board in June 2024. The first eligibility period ran from September 1, 2024 through August 31, 2025.*
 
 # Criteria
 
@@ -22,12 +22,12 @@ Not everyone must agree that all of these criteria are met; our diverse communit
 
 # Nominations
 
-Anyone may nominate a journal submission for the award. Reviewers and Associate Editors of papers, however, are expected to nominate if they believe a paper meets the criteria above.
+Anyone may nominate an accepted paper for the award. Reviewers and Associate Editors of papers, however, are expected to nominate if they believe a paper meets the criteria above.
 
 Nominations should be sent to the editor-in-chief, and include the following:
 
 * Name and contact details of the nominator
-* The paper’s DOI
+* The paper’s DOI or manuscript ID
 * A <=250 word statement of how the nomination meets the award criteria
 
 If the nominator is a reviewer or Associate Editor, they may simply include a <=250 word nomination statement in the confidential comments to the editor.
@@ -42,7 +42,7 @@ As the TOCE Editorial Board is fluid, if someone leaves the board during its dec
 
 If any member of the selection committee has a real or perceived conflict of interest with authors of nominated papers (e.g. committee members must not share an institution with any authors of any nominated papers, must not be close collaborators with any of the authors, etc.) they will notify the EiC and be replaced with an alternate.
 
-The EiC or Acting EiC will provide the committee with a packet of the eligible published papers and their nominations. The Committee will use the criteria described above to select a nominated paper that best exemplifies the criteria. They must provide the decision to the EiC by the end of October, in time to include the winners in the process for SIGCSE Technical Symposium speaker invitations. While the award committee chair ultimately decides the process, the following steps are recommended:
+The EiC or Acting EiC will provide the committee with a packet of the eligible accepted papers and their nominations. The Committee will use the criteria described above to select the nominated paper(s) that best exemplify the criteria, up to the limit above. They must provide the decision to the EiC by the end of October, in time to include the winners in the process for SIGCSE Technical Symposium speaker invitations. While the award committee chair ultimately decides the process, the following steps are recommended:
 
 1. Committee members review the criteria on this page and meet to discuss their interpretation of the criteria
 2. Committee members independently and privately read each nominated paper in relation to the criteria, decide whether each meets the award criteria, and develop a ranking and rationale

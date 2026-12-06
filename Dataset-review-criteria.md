@@ -1,5 +1,7 @@
 Dataset submission review criteria are different from those for research submissions, but share some similarities. Read these thoroughly to avoid applying other paper categories' criteria.
 
+Dataset submissions are assigned to an Associate Editor and two reviewers. The Associate Editor makes a recommendation using the same decision categories as research submissions, and the EiC approves it.
+
 # Grounding in Prior Work
 *The submission is grounded in relevant prior work.*
 
@@ -22,7 +24,7 @@ Do critique work for...
 
 The paper should thoroughly describe the contents of the dataset. This should include any data types included, as well as the structure and format of the dataset. Soundness also includes thoughtful and meaningful descriptions of the dataset's context, including subject demographics and data collection methods. Authors should transparently discuss any limitations or biases within the participant group, and address the dataset’s generalizability.
 
-The submission must also include a supporting data statement, following the provided data statement schema. This statement should include descriptions of the dataset, the data collection process, participant demographics and contexts, and how to access the dataset. Both the data paper and the data statement should describe the dataset in enough detail to ensure that any researcher can easily understand and use it for their work.
+The submission should also include a supporting data statement, following the [data statement schema](Data-statement-schema). This statement should include descriptions of the dataset, the data collection process, participant demographics and contexts, and how to access the dataset. Both the data paper and the data statement should describe the dataset in enough detail to ensure that any researcher can easily understand and use it for their work.
 
 Soundness can also include positionality; for example, a dataset might seek to address a problem in a community, but if none of the authors are part of that community, and the data does not engage or partner with that community, the dataset’s application in that community may not be sound.
 
@@ -45,8 +47,8 @@ Do critique a paper for:
 * Not describing analysis procedures.
 * Not thoroughly addressing threats to validity.
 * Not addressing intersectionality in analyses involving identity, either methodologically or in limitations.
-* Not addressing research ethics (see McGill et al.)
-* Not engaging researcher reflexivity (see McGill et al.)
+* Not addressing research ethics (see [McGill et al.](https://dl.acm.org/doi/pdf/10.1145/3623762.3633495))
+* Not engaging researcher reflexivity (see [McGill et al.](https://dl.acm.org/doi/pdf/10.1145/3623762.3633495))
 
 # Significance
 

@@ -9,7 +9,7 @@ As a group of volunteers ourselves, the ACM TOCE editorial board is incredibly g
 Most reviewers report needing anywhere from 1 to 3 hours to read a paper and write a sufficiently detailed and insightful review. We hope the guide below helps you share your expertise with minimal overhead.
 
 > [!NOTE]  
-> ACM TOCE compensates review labor through [Reciprocal Reviews](https://reciprocal.reviews). Submissions entering the review cycle from the **1 November 2026** deadline onward are paid for in review tokens; earlier submissions are not. A completed review that meets the quality expectations below earns tokens you can spend on your own TOCE submissions. See [How am I compensated for reviewing?](#how-am-i-compensated-for-reviewing) below, and [Volunteer to review](Volunteer-to-review) to join our reviewer pool.
+> ACM TOCE compensates review labor through [Reciprocal Reviews](https://reciprocal.reviews). Every submission in review has been compensated in tokens since the November 2026 cycle, including papers that were already in review then, whose costs the journal covers. A completed review that meets the quality expectations below earns tokens you can spend on your own TOCE submissions. See [How am I compensated for reviewing?](#how-am-i-compensated-for-reviewing) below, and [Volunteer to review](Volunteer-to-review) to join our reviewer pool.
 
 # Why did we choose you?
 
@@ -233,6 +233,8 @@ When you are ready to submit your review in Manuscript Central:
 5. Submit
 
 Your AE will read your review, ensure that it is aligned with the journal's criteria and standards and is sufficiently constructive, and then your job is done. You will receive a notification on the decision on the paper after the AE has received all reviews, made a recommendation to the EiC, and the EiC has made the final decision.
+
+If you believe the paper is exemplary on all of our reviewing criteria, consider nominating it for the [ACM TOCE Distinguished Paper Award](Distinguished-Paper-Award). Reviewers are expected to nominate papers they believe meet the [award criteria](Distinguished-Paper-Award#criteria): include a nomination statement of 250 words or fewer in the _confidential comments to the editor_ field of the review form.
 
 # How am I compensated for reviewing?
 

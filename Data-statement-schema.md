@@ -5,7 +5,6 @@ The statement should include the following sections:
 # Header
 
 The header should include the following:
-* What
 * Dataset Title
 * Dataset Curator(s) [name, affiliation, role]
 * Dataset Version [version, date]

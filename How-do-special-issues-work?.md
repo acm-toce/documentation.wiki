@@ -5,7 +5,7 @@ Are you interested in proposing a special issue?
 * First, verify that your topic is in the [journal's scope](https://dl.acm.org/journal/toce/scope). The EiC receives many proposals that concern applications of computing technology to learning and teaching, but not in any way that concerns the teaching and learning of computing.
 * If your topic is in scope, write the EiC with a short (<1 page) proposal describing 1) the focus of the proposed special issue, 2) other proposed content for the special issue beyond research articles, 3) an overview of your proposed review process, 4) the timeline for key milestones of your review process, and 5) your qualifications for guest editing the special issue. For guidance, refer to this [exemplary proposal](https://github.com/acm-toce/documentation/raw/main/Examples/Theory%20Special%20Issue.docx) by Josh Tenenburg and Lauri Malmi.
 * The EiC will consider your proposal, including its relevance to the journal scope, the broader computing education research community, and the journal's capacity for overseeing special issues during the proposed timeline.
-* The EiC will forward your name to Jen Wagner (jennifer.wagner@kwglobal.com) who works with ACM Journals to check for guest editor eligibility.
+* If the EiC approves the proposal, they will forward your name to the journal administrators ([toce-admin@acm.org](mailto:toce-admin@acm.org)), who check guest editor eligibility with the ACM Journals staff.
 
 If your proposal is approved:
 

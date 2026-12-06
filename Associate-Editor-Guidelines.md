@@ -8,7 +8,7 @@ Most of the role's effort goes to #1. However, #2 and #3, while requiring less t
 
 # What are the journal's reviewing standards?
 
-All academic communities have evolving standards about rigor. The best way to understand the standards we try to uphold for ACM TOCE is to read two things:
+All academic communities have evolving standards about rigor. The best way to understand the standards we try to uphold for ACM TOCE is to read three things:
 
 - The [Author Guidelines](https://dl.acm.org/journal/toce/author-guidelines). Read these to understand how we communicate our expectations to authors. These evolve over time as the board discusses and debates new standards.
 - The [Reviewer Guidelines](https://github.com/acm-toce/documentation/wiki/Reviewer-Guidelines). Read these to understand how reviewers are guided to work with you and conduct their review.
@@ -21,33 +21,33 @@ When you first join as an AE, read these carefully. But they will change over ti
 A common question that AEs have is why they were assigned a particular paper (especially when they feel like they're being assigned too much!). Balancing AE availability, expertise, and editing commitments against submission volume is far from a science. This is how the EiC tries to balance these things for each monthly submission cycle:
 
 - First, the EiC desk rejects all papers out of scope, so we have a clean list of papers needing AE assignments
-- Next, the EiC identifies all AEs who have 3 or fewer active assignments. (Assignments can go on for months, depending on how long it is taking to get reviews, but we aspire to ensure you aren't managing more than 3 at any given time).
+- Next, the EiC identifies all AEs who have fewer than 3 active assignments and are not on leave. (Assignments can go on for months, depending on how long it is taking to get reviews, but we aspire to ensure you aren't managing more than 3 at any given time).
 - The EiC sorts this list first by the total number of submissions each AE has managed over the past 12 months, removing any AEs that have managed more than 12 from consideration. Within each group of number of submissions in the past 12 months, the EiC sorts from fewest active submissions to most.
 - Going through each submission needing assignment, in order of submission, the EiC scans the sorted AE list for the first available AE with suitable expertise and without apparent conflicts of interest.
 - After all submissions are tentatively assigned, the EiC sends assignments, with rationale for the assignment.
 
-This whole process takes about 2 hours, for the roughly 12-20 submissions we receive each month, about 5-7 minutes per submission.
+This whole process takes about 2–4 hours for the 20–40 submissions we receive each month, about 5–7 minutes per submission.
 
 If there are not enough AEs for the number of submissions needing AEs, or there are not enough AEs with expertise on a topic, the EiC begs AEs with 3 current assignments to take a 4th, and then begins another surge of AE recruiting efforts to try to address the gap.
 
 # How does Reciprocal Reviews fit in?
 
-ACM TOCE compensates review and editing labor through [Reciprocal Reviews](https://reciprocal.reviews). Submissions entering the review cycle from the **1 November 2026** deadline onward are paid for in review tokens; earlier submissions are not. Authors spend tokens to submit; reviewers, Associate Editors, and the EiC earn them. Current amounts, and the reasoning behind each, are on the [venue page](https://reciprocal.reviews/venue/acmtoce) — that page is authoritative, so this guide does not repeat the numbers.
+ACM TOCE compensates review and editing labor through [Reciprocal Reviews](https://reciprocal.reviews). Authors spend tokens to submit new manuscripts and Revise and Resubmit revisions; reviewers, Associate Editors, and the EiC earn them. Submissions that were already in review when payment began with the November 2026 cycle were brought in at no charge to their authors, and the journal covers the compensation for the work on them, so everyone working on them is still paid. Current amounts, and the reasoning behind each, are on the [venue page](https://reciprocal.reviews/venue/acmtoce) — that page is authoritative, so this guide does not repeat the numbers.
 
-Two things to understand before your first assignment:
+Three things to understand before your first assignment:
 
 - **Peer review still happens entirely in Manuscript Central.** Reciprocal Reviews never receives a manuscript or a review. It records that the work happened and moves tokens.
-- **Nothing is automatic.** No one is paid because a review arrived. Authors follow a link to pay; you follow links to credit your reviewers and to be credited yourself. If you skip these steps, your reviewers simply do not get paid, so it is your responsibility to follow through. Reviewers can request compensation if they believe you've forgotten.
-- **No submission receives an Associate Editor until they have paid**. The Editor-in-Chief will verify payment before assigning.
+- **Nothing is automatic.** No one is paid because a review arrived. Authors follow a link to pay; you follow links to credit your reviewers, and the EiC credits you. If you skip these steps, your reviewers simply do not get paid, so it is your responsibility to follow through. Reviewers can request compensation if they believe you've forgotten.
+- **No submission receives an Associate Editor until it has been paid for.** A submission must be paid in full before the 1st of the month to enter that month's cycle; otherwise it waits for the next one. The Editor-in-Chief verifies payment before assigning.
 
 Your part is small but key:
 
 1. Press **Assign** on a reviewer's row when they accept ([Step 4](#step-4-invite-reviewers)).
 2. Press **Complete** when their review meets our quality bar ([Step 6](#step-6-review-reviews)).
-3. Request compensation for your own editing ([below](#how-am-i-compensated-for-editing)). The Editor-in-Chief will do this after your recommendation is processed.
+3. Make sure you hold the Associate Editor role at the venue, so the Editor-in-Chief can pay you when they process your recommendation ([below](#how-am-i-compensated-for-editing)). Request compensation yourself only if it never arrives.
 
 > [!IMPORTANT]  
-> Volunteer for the **Associate Editor** role at [our venue](https://reciprocal.reviews/venue/acmtoce#roles) signing in with your ORCID. The form you use to request compensation for your own editing only appears to scholars who hold a role at the venue. If you have never volunteered, you will not be able to ask to be compensated.
+> Volunteer for the **Associate Editor** role at [our venue](https://reciprocal.reviews/venue/acmtoce#roles) signing in with your ORCID. The Editor-in-Chief can only pay scholars who hold a role at the venue, and the form for requesting missing compensation only appears to them. If you have never volunteered, you cannot be compensated.
 
 > [!IMPORTANT]  
 > Only a venue administrator, the Editor-in-Chief on the submission, or the holder of the role that approves reviewers can press **Assign** or **Complete**. The usual reason those buttons are missing is that **no editor has claimed the submission yet** — until one has, no assignment on it can be approved and it cannot be marked done. The page says so when that is the case. Write the EiC and ask them to claim it, rather than assuming the reviewer has already been paid.
@@ -71,7 +71,7 @@ Each of these contains some important steps. **Note**: feel free to reach out to
 
 ## Step 1. Note the submission category
 
-While most of our papers are research papers, some are book reviews, and we may have more categories in the future. We follow roughly the same process below, with minor deviations that we note below.
+While most of our papers are research papers, we also receive book reviews, dataset submissions, and opinions and editorials (see the [calls for papers](https://dl.acm.org/journal/toce/calls-for-papers)). We follow roughly the same process below, with minor deviations that we note below.
 
 ## Step 2. Read the paper
 
@@ -109,7 +109,7 @@ One possible first decision is to **Unsubmit**. Reasons to unsubmit are:
 - The paper's PDF is untagged or otherwise not accessible to screen readers. (See the [author guide](https://dl.acm.org/journal/toce/author-guidelines)'s accessibility requirements; authors may be asked to submit a tagged version before peer review.)
 - There are notable errors that seem fixable and that would streamline peer review and ensure a better peer review outcome.
 
-If you believe a paper needs to be unsubmitted, write the Editor to consult and they will unsubmit. (Note that if an unsubmitted paper is resubmitted, Manuscript Central may not notify you, so make sure to check for updates.)
+If you believe a paper needs to be unsubmitted, write the Editor to consult and they will unsubmit. (Note that if an unsubmitted paper is resubmitted, Manuscript Central may not notify you, so make sure to check for updates. An unsubmitted paper stays paid in Reciprocal Reviews; authors are not charged again when they resubmit it.)
 
 The second possible decision is `Reject without Review`. The EiC is supposed to catch these prior to assigning an AE, but sometimes the case is ambiguous and they will assign an AE to get a second opinion. These are reasons you might reject without review:
 
@@ -162,17 +162,18 @@ If neither of the above decisions are appropriate, then you'll start a peer revi
 If you've decided to review a paper, your first job is to solicit **three high quality reviews** within **1 month** of our monthly submission deadline (the 1st of each month; assignments go out in the first week). The goal is to find reviewers that can offer expert opinions on the work and do not have a conflict of interest with the author. Ideally, all three reviewers would be experts on the topic (though this is frequently not possible; it is okay to have a less experienced reviewer, such as a Ph.D. student). The expectation of three reviews comes from the [ACM Publications Board](https://www.acm.org/publications/policies/pre-publication-evaluation).
 
 > [!IMPORTANT]  
-> Before you invite anyone, check that the submission is fully paid in Reciprocal Reviews: [https://reciprocal.reviews/venue/acmtoce/submissions?filter=&lt;manuscript ID&gt;](https://reciprocal.reviews/venue/acmtoce/submissions). Nothing in Manuscript Central blocks an unpaid paper, and a submission can sit part-paid while co-authors approve their shares. If it is not paid, write the EiC rather than starting review.
+> Before you invite anyone, check that the submission is fully paid in Reciprocal Reviews: [https://reciprocal.reviews/venue/acmtoce/submissions?filter=&lt;manuscript ID&gt;](https://reciprocal.reviews/venue/acmtoce/submissions). Nothing in Manuscript Central blocks an unpaid paper, and a submission can sit part-paid while co-authors approve their shares. The EiC should not have assigned it unless it was paid in full before the 1st; if it is not paid, write the EiC rather than starting review.
 
 > [!IMPORTANT]  
 > How many reviews you need depends on the submission type:
 >
 > - **Research articles**: three.
 > - **Book reviews**: two.
+> - **Dataset submissions**: two.
 > - **Opinions and editorials**: none; the EiC evaluates these directly.
 > - **Special issues**: guest editors may set their own number.
 >
-> If you have made a genuine effort and cannot find a third reviewer, and the two reviews you have are in agreement, write to the EiC and you may proceed with two. See [Step 5](#step-5-remind-reviewers) for how to change the _# reviews required to make decision_ control.
+> If you have made a genuine effort and cannot find a third reviewer, you may proceed with two under the conditions below. See [Step 5](#step-5-remind-reviewers) for how to change the _# reviews required to make decision_ control.
 
 To begin, start by making a list of at least 6 potential reviewers, ideally more, as some might be conflicts and some might decline. Construct your list entirely in Manuscript Central so that if someone else needs to take over your work, they have access to the research you've done to find potential reviewers.
 
@@ -182,7 +183,7 @@ You can identify reviewers in many ways:
 - Suggested reviewers from the authors, which might be available in Manuscript Central
 - Authors cited in the submission
 - Suggestions from other AEs, which you can solicit on the journal's Discord #board channel
-- Our [Reciprocal Reviews volunteer list](https://reciprocal.reviews/venue/acmtoce/volunteers), which shows everyone who has volunteered to review for TOCE, their stated expertise, how many papers they are willing to take at a time, and whether they are still active. It replaces the reviewer pool spreadsheet as of November 2026. Check scholars' reviewing status to see who might be most likely to accept.
+- Our [Reciprocal Reviews volunteer list](https://reciprocal.reviews/venue/acmtoce/volunteers), which shows everyone who has volunteered to review for TOCE, their stated expertise, how many papers they are willing to take at a time, and whether they are still active. It replaced the reviewer pool spreadsheet in November 2026. Check scholars' reviewing status to see who might be most likely to accept.
 - **Bids on this submission.** Our reviewer role is open for bidding, so volunteers browse TOCE's submissions and bid on papers they want to review, seeing only the title and the expertise the authors said was needed. Open your submission in Reciprocal Reviews and check the Assignments table before you build your list. A bid is the strongest availability signal you will get. Bidders are still subject to every check below. A volunteer may also press **Declare conflict**, which removes the submission from their list; treat that as a decline and do not invite them.
 - Doing a lightweight literature review to understand the important work on the research topic
 - A senior doctoral student you advise — but only if you commit to mentoring and guiding them on their review, you are careful not to coerce them into it (intentionally or unintentionally — be mindful of your power), and you do so only occasionally.
@@ -244,7 +245,7 @@ However, these automated reminders frequently do not help. If a reviewer is more
 
 If they don't reply or submit a review within a month of when they first agreed, consider inviting another reviewer from your list, assuming that they will not ultimately submit a review.
 
-If a substantial amount of time has passed and an AE has received two thoughtful reviews, it is acceptable to make a recommendation based on only those two reviews, provided that the two reviews are in good agreement. To make a recommendation with fewer than 3 reviewers, find the "# reviews required to make decision" field, change it to 2, and then submit a recommendation to the EiC.
+If a substantial amount of time has passed and you have two thoughtful reviews, you may make a recommendation based on only those two, under the conditions in [Step 4](#step-4-invite-reviewers): the reviews are of adequate quality, they mostly agree, and you write a more substantial recommendation. To make a recommendation with fewer than 3 reviewers, find the "# reviews required to make decision" field, change it to 2, and then submit a recommendation to the EiC.
 
 If in the middle of the review process, you or an author notices an issue that should have been identified before inviting reviewers (plagiarism, anonymity), consult with the EiC about whether to continue the review process or whether the EiC needs to coordinate with the authors to potentially withdraw the paper from review. In general, anonymity issues not caught prior to review, while introducing some potential for bias toward or against the authors, is on the editorial board, not the authors, and so the paper will remain in review. This avoids punishing authors for the board's oversight.
 
@@ -303,7 +304,7 @@ A reviewer you recruited entirely outside Reciprocal Reviews will not appear in 
 
 ## Step 7. Recommend
 
-Once you receive all three reviews, within 1 week, re-read the paper and the reviews and write a meta-review, along with a recommendation to the EiC for publication. Your meta review should include:
+Once you receive all three reviews, within 2 weeks, re-read the paper and the reviews and write a meta-review, along with a recommendation to the EiC for publication. Your meta review should include:
 
 - A summary of the reviews, including both strengths and weaknesses of the submission against the evaluation criteria.
 - Your own opinion of the submission relative to the evaluation criteria, if you have sufficient expertise to weigh in.
@@ -342,24 +343,24 @@ Possible recommendations include:
 
 - `Reject`. The submission will not be acceptable without substantial revision, and should not be further reviewed.
 
-Use Manuscript Central to enter your meta-review and recommendation. Be sure to address your recommendation to the EiC, and to write about the manuscript rather than about the authors. You'll submit the recommendation to the EiC for review and approval. The EiC makes a final decision on the paper, based on the reviews and the meta-review, generally within one week of receipt of the AE’s recommendation. The EiC ultimately communicates this decision to the authors, along with the reviews and AE meta-review. If the EiC disagrees, they will engage in a discussion with you about the decision.
+Use Manuscript Central to enter your meta-review and recommendation. Be sure to address your recommendation to the EiC, and to write about the manuscript rather than about the authors. You'll submit the recommendation to the EiC for review and approval. The EiC makes a final decision on the paper, based on the reviews and the meta-review, generally within two weeks of receipt of the AE’s recommendation. The EiC ultimately communicates this decision to the authors, along with the reviews and AE meta-review. If the EiC disagrees, they will engage in a discussion with you about the decision.
 
-Your recommendation is compensated, as is the EiC's decision. You do not credit yourself: the EiC releases your compensation, and releases their own with **Mark done** on the submission, which is blocked until every reviewer assignment has been completed and cannot be undone. Completing your reviewers' assignments in [Step 6](#compensate-the-reviewer) is therefore also what unblocks your own payment. If it does not arrive, see [How am I compensated for editing?](#how-am-i-compensated-for-editing).
+Your recommendation is compensated, as is the EiC's decision. You do not credit yourself: when the EiC processes your recommendation, they assign and complete your Associate Editor role on the submission, which pays you. They then press **Mark done**, which pays the EiC, closes the submission, and cannot be undone. Mark done is blocked until every reviewer assignment has been completed, so complete your reviewers' assignments in [Step 6](#compensate-the-reviewer) promptly. If your own compensation does not arrive, see [How am I compensated for editing?](#how-am-i-compensated-for-editing).
 
 ## Step 8. Manage revisions
 
 If the authors decide to make revisions, they submit a revised manuscript along with a detailed cover letter that summarizes changes and responds to the points raised in the reviews and meta-review. Read the cover letter, review the summary of changes, and repeat the process above, defaulting to the original AE and reviewers, until either the author does not return with a satisfactory revision or the paper is accepted. Keep in mind the limit described above: a submission generally gets one round of `Revise and Resubmit`, with the sole exception of a single reviewer spot checking one narrow issue in a third round. If you need to recruit a new reviewer, return to your ranked list of potential reviewers for ideas.
 
-A revision is a **separate submission in Reciprocal Reviews**, under the new manuscript ID that Manuscript Central assigns it, linked to the original. A revision costs the author tokens too, though less than a new submission. Assign and complete re-reviewers against the _revision_ — pressing **Complete** on the original's rows credits nothing. If the author has not yet paid for the revision, ask them to before you invite re-reviewers, or your re-reviewers cannot be compensated.
+A revision is a **separate submission in Reciprocal Reviews**, under the new manuscript ID that Manuscript Central assigns it, linked to the original. A `Revise and Resubmit` revision costs the author tokens too, though less than a new submission. `Accept with Revisions` revisions, and revisions of submissions from before the November 2026 cycle, are not charged. Assign and complete re-reviewers against the _revision_ — pressing **Complete** on the original's rows credits nothing. If the author has not yet paid for a `Revise and Resubmit` revision, ask them to before you invite re-reviewers, or your re-reviewers cannot be compensated.
 
 # How am I compensated for editing?
 
-Editing is review labor, and Reciprocal Reviews compensates it: you earn tokens for each recommendation you submit to the EiC. Current amounts are on the [venue page](https://reciprocal.reviews/venue/acmtoce). Nothing about this is automatic — someone has to release it, and if nobody does, you have to ask.
+Editing is review labor, and Reciprocal Reviews compensates it: you earn tokens for each recommendation you submit to the EiC. Current amounts are on the [venue page](https://reciprocal.reviews/venue/acmtoce). The EiC releases your compensation when they process your recommendation. Nothing about this is automatic, though, so if it does not arrive after the decision goes out, ask for it.
 
 > [!IMPORTANT]  
-> **You must already be a volunteer at the TOCE venue for the request form to appear.** It is only shown to scholars who hold a role there. If you have never volunteered, go to [https://reciprocal.reviews/venue/acmtoce#roles](https://reciprocal.reviews/venue/acmtoce#roles) first, sign in with your ORCID, and volunteer for the **associate editor** role. Do that when you join the board, not on the day you want to be paid.
+> **You must already be a volunteer at the TOCE venue to be paid at all, and for the request form to appear.** It is only shown to scholars who hold a role there. If you have never volunteered, go to [https://reciprocal.reviews/venue/acmtoce#roles](https://reciprocal.reviews/venue/acmtoce#roles) first, sign in with your ORCID, and volunteer for the **associate editor** role. Do that when you join the board, not on the day you want to be paid.
 
-To request compensation:
+To request compensation that has not arrived:
 
 1. Go to the [venue page](https://reciprocal.reviews/venue/acmtoce) and scroll to the **Roles** section. The Reciprocal Reviews link in the decision email takes you there with the manuscript ID already filled in.
 2. Enter the Manuscript Central ID — it is in the subject line of the decision email.
@@ -367,7 +368,7 @@ To request compensation:
 4. Add a note if there is anything the approver should know.
 5. Submit. Reciprocal Reviews emails everyone who can approve it: a venue administrator, the EiC on that submission, and the holder of the role that approves associate editors. One of them will **Assign** and then **Complete** your assignment, releasing the tokens. If no editor has claimed the submission, that list is shorter than it looks — say so in your note, so whoever picks it up claims the paper first.
 
-This applies to desk rejects too. If you read a paper and recommended `Reject without Review`, you did editorial work and should request compensation for it.
+This applies to desk rejects too. If you read a paper and the EiC rejected it without review on your advice, you did editorial work and should be compensated; request it if it does not arrive.
 
 Associate Editors are welcome to submit to TOCE, and pay for their submissions like everyone else; the tokens you earn editing are yours to spend.
 
@@ -383,6 +384,6 @@ On occasion, the EiC will ask the board to help share the journal to the computi
 
 - Sharing calls for submissions
 - Sharing events and content related to published articles or issues
-- Amplifying tweets by the [@acmtoce Twitter](http://twitter.com/acmtoce) account
+- Amplifying posts by the journal's [Bluesky](https://bsky.app/profile/acmtoce.bsky.social) and [LinkedIn](https://www.linkedin.com/company/acmtoce/) accounts
 
 Not everyone is active on social media, but if you are, your help in disseminating the journal's activities and work is greatly appreciated!

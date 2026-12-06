@@ -5,6 +5,8 @@ Book reviews are in scope if:
 * The book being reviewed demonstrates a novel use of computing education research, and/or
 * The book opens new directions for computing education research.
 
+Book reviews should be 2,500 words or less; reviews that exceed this length should include a rationale in the cover letter. Like all TOCE submissions, book reviews are reviewed double-anonymously, so do not identify yourself in the review. Disclose your relationship to the book's author, and any other conflicts of interest (such as having written a similar book), in the cover letter.
+
 Book reviews should contain the following elements, not necessarily in the order listed (except for the first element).
 
 * A bibliographical entry that includes author(s) or editor(s), book title, publication year, and publisher. This should be the first paragraph of the review.

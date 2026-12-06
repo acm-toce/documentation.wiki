@@ -3,7 +3,7 @@ ACM TOCE is always seeking volunteers who are experts in some aspect of computin
 We manage our reviewer pool on [Reciprocal Reviews](https://reciprocal.reviews), a platform that makes reviewing labor visible and compensates it. Volunteering there tells our Associate Editors what you can review and how much you are willing to take on, and it is how you earn tokens for the reviewing you do.
 
 > [!IMPORTANT]  
-> Reciprocal Reviews replaces our reviewer pool spreadsheet as of November 2026. If you signed up on the old Google Form, please volunteer again at the link below — Associate Editors work from the Reciprocal Reviews list now, and we cannot see the old sign-ups from there.
+> Reciprocal Reviews replaced our reviewer pool spreadsheet in November 2026. If you signed up on the old Google Form, please volunteer again at the link below — Associate Editors work from the Reciprocal Reviews list now, and we cannot see the old sign-ups from there.
 
 # How do I volunteer?
 
@@ -20,7 +20,7 @@ You can pause volunteering at any time from the same page if you need a break, a
 
 Volunteering for the first time earns you a welcome grant of tokens, and each completed review earns more. A submission to TOCE costs tokens, so reviewing is how you pay for having your own work reviewed. Current amounts, and the reasoning behind each one, are shown on the [venue page](https://reciprocal.reviews/venue/acmtoce). That page is always the authoritative source, so we do not repeat the numbers here.
 
-Submissions entering the review cycle from the **1 November 2026** deadline onward are paid for in review tokens; earlier submissions are not.
+Every submission in review has been compensated in tokens since the November 2026 cycle, including papers that were already in review then, whose costs the journal covers.
 
 Your Associate Editor releases your compensation once they have read your review and confirmed it meets our [review quality expectations](Reviewer-Guidelines#understand-review-quality). It is not automatic, and it does not happen the moment you press submit. See [How am I compensated for reviewing?](Reviewer-Guidelines#how-am-i-compensated-for-reviewing) for what to do if it does not arrive.
 
