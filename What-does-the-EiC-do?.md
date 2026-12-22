@@ -47,6 +47,8 @@ But there are several other duties they have related to this. Here's a calendar 
 
 ## September
 
+- **Support the [Distinguished Paper Award](Distinguished-Paper-Award#open-call) committee**. At the beginning of the month, give the committee the list of eligible papers and the nominations received so far, then help circulate its open call for nominations, which closes by September 30.
+
 - **Solicit interest in presenting at the SIGCSE Technical Symposium**. The EiC asks the ACM journal administrator for a list of eligible papers and their corresponding authors' email addresses — papers with an `Accept` or `Accept with Revisions` decision before September 1 (see the [author guidelines](https://dl.acm.org/journal/toce/author-guidelines#sigcse) for the canonical eligibility rule) — and then solicits interest from authors in presenting at SIGCSE.
 
 ## October
